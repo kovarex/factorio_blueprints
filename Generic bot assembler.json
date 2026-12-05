@@ -12,6 +12,12 @@
     [
       {
         "entity_number": 1,
+        "name": "passive-provider-chest",
+        "position": {"x": 21.5, "y": -233.5},
+        "control_behavior": {"circuit_condition_enabled": false}
+      },
+      {
+        "entity_number": 2,
         "name": "bulk-inserter",
         "position": {"x": 21.5, "y": -232.5},
         "direction": 8,
@@ -24,12 +30,13 @@
         "quality": "legendary"
       },
       {
-        "entity_number": 2,
-        "name": "passive-provider-chest",
-        "position": {"x": 21.5, "y": -233.5},
-        "control_behavior": {"circuit_condition_enabled": false}
+        "entity_number": 3,
+        "name": "assembling-machine-3",
+        "position": {"x": 21.5, "y": -230.5},
+        "quality": "legendary",
+        "recipe": "parameter-0",
+        "recipe_quality": "normal"
       },
-      {"entity_number": 3, "name": "bulk-inserter", "position": {"x": 22.5, "y": -232.5}, "quality": "legendary"},
       {
         "entity_number": 4,
         "name": "requester-chest",
@@ -95,16 +102,9 @@
           ]
         }
       },
-      {
-        "entity_number": 5,
-        "name": "assembling-machine-3",
-        "position": {"x": 21.5, "y": -230.5},
-        "quality": "legendary",
-        "recipe": "parameter-0",
-        "recipe_quality": "normal"
-      }
+      {"entity_number": 5, "name": "bulk-inserter", "position": {"x": 22.5, "y": -232.5}, "quality": "legendary"}
     ],
-    "wires": [[1, 1, 2, 1]],
+    "wires": [[2, 1, 1, 1]],
     "parameters":
     [
       {"type": "id", "id": "parameter-0"},

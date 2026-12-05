@@ -14,15 +14,415 @@
     ],
     "entities":
     [
+      {"entity_number": 1, "name": "rail-signal", "position": {"x": 13.5, "y": 1.5}, "rail_layer": "elevated"},
+      {"entity_number": 2, "name": "elevated-straight-rail", "position": {"x": 15, "y": -3}},
+      {"entity_number": 3, "name": "elevated-straight-rail", "position": {"x": 15, "y": -1}},
+      {"entity_number": 4, "name": "elevated-straight-rail", "position": {"x": 15, "y": 1}},
+      {"entity_number": 5, "name": "elevated-straight-rail", "position": {"x": 15, "y": 3}},
+      {"entity_number": 6, "name": "rail-support", "position": {"x": 15, "y": 4}},
+      {"entity_number": 7, "name": "elevated-curved-rail-a", "position": {"x": 15, "y": 6}, "direction": 8},
       {
-        "entity_number": 1,
+        "entity_number": 8,
+        "name": "rail-signal",
+        "position": {"x": 16.5, "y": 11.5},
+        "direction": 15,
+        "rail_layer": "elevated"
+      },
+      {"entity_number": 9, "name": "elevated-curved-rail-b", "position": {"x": 17, "y": 11}, "direction": 8},
+      {"entity_number": 10, "name": "straight-rail", "position": {"x": 19, "y": 1}},
+      {"entity_number": 11, "name": "straight-rail", "position": {"x": 19, "y": 3}},
+      {"entity_number": 12, "name": "straight-rail", "position": {"x": 19, "y": 5}},
+      {"entity_number": 13, "name": "straight-rail", "position": {"x": 19, "y": 7}},
+      {"entity_number": 14, "name": "curved-rail-a", "position": {"x": 19, "y": 10}, "direction": 8},
+      {"entity_number": 15, "name": "rail-signal", "position": {"x": 20.5, "y": 8.5}, "direction": 8},
+      {"entity_number": 16, "name": "elevated-curved-rail-b", "position": {"x": 21, "y": 15}, "direction": 14},
+      {"entity_number": 17, "name": "curved-rail-b", "position": {"x": 21, "y": 15}, "direction": 8},
+      {"entity_number": 18, "name": "rail-signal", "position": {"x": 21.5, "y": 13.5}, "direction": 7},
+      {
+        "entity_number": 19,
+        "name": "locomotive",
+        "position": {"x": 23.109375, "y": 17.04296875},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.874103546142578125,
+        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+      },
+      {"entity_number": 20, "name": "curved-rail-b", "position": {"x": 25, "y": 19}, "direction": 14},
+      {"entity_number": 21, "name": "elevated-curved-rail-a", "position": {"x": 26, "y": 17}, "direction": 14},
+      {"entity_number": 22, "name": "rail-support", "position": {"x": 28, "y": 17}, "direction": 4},
+      {
+        "entity_number": 23,
+        "name": "cargo-wagon",
+        "position": {"x": 28.96875, "y": 20.484375},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.78800356388092041015625,
+        "inventory": null
+      },
+      {"entity_number": 24, "name": "elevated-straight-rail", "position": {"x": 29, "y": 17}, "direction": 4},
+      {"entity_number": 25, "name": "curved-rail-a", "position": {"x": 30, "y": 21}, "direction": 14},
+      {"entity_number": 26, "name": "straight-rail", "position": {"x": 33, "y": 21}, "direction": 4},
+      {"entity_number": 27, "name": "straight-rail", "position": {"x": 35, "y": 21}, "direction": 4},
+      {
+        "entity_number": 28,
+        "name": "cargo-wagon",
+        "position": {"x": 35.90234375, "y": 21},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.75,
+        "inventory": null
+      },
+      {"entity_number": 29, "name": "straight-rail", "position": {"x": 37, "y": 21}, "direction": 4},
+      {"entity_number": 30, "name": "rail-ramp", "position": {"x": 38, "y": 17}, "direction": 12},
+      {"entity_number": 31, "name": "straight-rail", "position": {"x": 39, "y": 21}, "direction": 4},
+      {"entity_number": 32, "name": "straight-rail", "position": {"x": 41, "y": 21}, "direction": 4},
+      {
+        "entity_number": 33,
+        "name": "cargo-wagon",
+        "position": {"x": 42.90234375, "y": 21},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.75,
+        "inventory": null
+      },
+      {"entity_number": 34, "name": "straight-rail", "position": {"x": 43, "y": 21}, "direction": 4},
+      {"entity_number": 35, "name": "straight-rail", "position": {"x": 45, "y": 21}, "direction": 4},
+      {"entity_number": 36, "name": "straight-rail", "position": {"x": 47, "y": 17}, "direction": 4},
+      {"entity_number": 37, "name": "straight-rail", "position": {"x": 47, "y": 21}, "direction": 4},
+      {"entity_number": 38, "name": "straight-rail", "position": {"x": 49, "y": 17}, "direction": 4},
+      {"entity_number": 39, "name": "straight-rail", "position": {"x": 49, "y": 21}, "direction": 4},
+      {
+        "entity_number": 40,
+        "name": "cargo-wagon",
+        "position": {"x": 49.90234375, "y": 21},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.75,
+        "inventory": null
+      },
+      {"entity_number": 41, "name": "straight-rail", "position": {"x": 51, "y": 17}, "direction": 4},
+      {"entity_number": 42, "name": "straight-rail", "position": {"x": 51, "y": 21}, "direction": 4},
+      {"entity_number": 43, "name": "straight-rail", "position": {"x": 53, "y": 17}, "direction": 4},
+      {"entity_number": 44, "name": "straight-rail", "position": {"x": 53, "y": 21}, "direction": 4},
+      {"entity_number": 45, "name": "straight-rail", "position": {"x": 55, "y": 17}, "direction": 4},
+      {"entity_number": 46, "name": "curved-rail-a", "position": {"x": 56, "y": 21}, "direction": 4},
+      {
+        "entity_number": 47,
+        "name": "locomotive",
+        "position": {"x": 56.84375, "y": 20.53125},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.214416444301605224609375,
+        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+      },
+      {"entity_number": 48, "name": "straight-rail", "position": {"x": 57, "y": 17}, "direction": 4},
+      {"entity_number": 49, "name": "rail-signal", "position": {"x": 57.5, "y": 19.5}, "direction": 3},
+      {"entity_number": 50, "name": "straight-rail", "position": {"x": 59, "y": 17}, "direction": 4},
+      {"entity_number": 51, "name": "rail-signal", "position": {"x": 59.5, "y": 18.5}, "direction": 12},
+      {"entity_number": 52, "name": "straight-rail", "position": {"x": 61, "y": 17}, "direction": 4},
+      {"entity_number": 53, "name": "half-diagonal-rail", "position": {"x": 61, "y": 19}, "direction": 4},
+      {"entity_number": 54, "name": "straight-rail", "position": {"x": 63, "y": 17}, "direction": 4},
+      {"entity_number": 55, "name": "straight-rail", "position": {"x": 65, "y": 17}, "direction": 4},
+      {
+        "entity_number": 56,
         "name": "roboport",
-        "position": {"x": 109, "y": 22},
+        "position": {"x": 65, "y": 21},
+        "quality": "legendary",
+        "request_filters": {"sections": [{"index": 1}]}
+      },
+      {"entity_number": 57, "name": "curved-rail-a", "position": {"x": 66, "y": 17}, "direction": 12},
+      {"entity_number": 58, "name": "straight-rail", "position": {"x": 67, "y": 17}, "direction": 4},
+      {"entity_number": 59, "name": "straight-rail", "position": {"x": 69, "y": 17}, "direction": 4},
+      {
+        "entity_number": 60,
+        "name": "roboport",
+        "position": {"x": 69, "y": 21},
         "quality": "legendary",
         "request_filters": {"sections": [{"index": 1}]}
       },
       {
-        "entity_number": 2,
+        "entity_number": 61,
+        "name": "locomotive",
+        "position": {"x": 71, "y": 17},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.75,
+        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+      },
+      {"entity_number": 62, "name": "straight-rail", "position": {"x": 71, "y": 17}, "direction": 4},
+      {"entity_number": 63, "name": "straight-rail", "position": {"x": 73, "y": 17}, "direction": 4},
+      {
+        "entity_number": 64,
+        "name": "roboport",
+        "position": {"x": 73, "y": 22},
+        "quality": "legendary",
+        "request_filters": {"sections": [{"index": 1}]}
+      },
+      {"entity_number": 65, "name": "small-lamp", "position": {"x": 73.5, "y": 18.5}},
+      {"entity_number": 66, "name": "small-lamp", "position": {"x": 73.5, "y": 19.5}},
+      {"entity_number": 67, "name": "straight-rail", "position": {"x": 75, "y": 17}, "direction": 4},
+      {"entity_number": 68, "name": "substation", "position": {"x": 75, "y": 19}, "quality": "legendary"},
+      {
+        "entity_number": 69,
+        "name": "bulk-inserter",
+        "position": {"x": 76.5, "y": 18.5},
+        "quality": "legendary",
+        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
+        "use_filters": true
+      },
+      {"entity_number": 70, "name": "passive-provider-chest", "position": {"x": 76.5, "y": 19.5}},
+      {"entity_number": 71, "name": "straight-rail", "position": {"x": 77, "y": 17}, "direction": 4},
+      {
+        "entity_number": 72,
+        "name": "roboport",
+        "position": {"x": 77, "y": 22},
+        "quality": "legendary",
+        "request_filters": {"sections": [{"index": 1}]}
+      },
+      {
+        "entity_number": 73,
+        "name": "bulk-inserter",
+        "position": {"x": 77.5, "y": 18.5},
+        "quality": "legendary",
+        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
+        "use_filters": true
+      },
+      {"entity_number": 74, "name": "passive-provider-chest", "position": {"x": 77.5, "y": 19.5}},
+      {
+        "entity_number": 75,
+        "name": "cargo-wagon",
+        "position": {"x": 78, "y": 17},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.75,
+        "inventory": null
+      },
+      {
+        "entity_number": 76,
+        "name": "bulk-inserter",
+        "position": {"x": 78.5, "y": 18.5},
+        "quality": "legendary",
+        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
+        "use_filters": true
+      },
+      {"entity_number": 77, "name": "passive-provider-chest", "position": {"x": 78.5, "y": 19.5}},
+      {"entity_number": 78, "name": "straight-rail", "position": {"x": 79, "y": 17}, "direction": 4},
+      {
+        "entity_number": 79,
+        "name": "bulk-inserter",
+        "position": {"x": 79.5, "y": 18.5},
+        "quality": "legendary",
+        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
+        "use_filters": true
+      },
+      {"entity_number": 80, "name": "passive-provider-chest", "position": {"x": 79.5, "y": 19.5}},
+      {"entity_number": 81, "name": "straight-rail", "position": {"x": 81, "y": 17}, "direction": 4},
+      {
+        "entity_number": 82,
+        "name": "roboport",
+        "position": {"x": 81, "y": 22},
+        "quality": "legendary",
+        "request_filters": {"sections": [{"index": 1}]}
+      },
+      {"entity_number": 83, "name": "small-lamp", "position": {"x": 81.5, "y": 18.5}},
+      {"entity_number": 84, "name": "small-lamp", "position": {"x": 81.5, "y": 19.5}},
+      {"entity_number": 85, "name": "straight-rail", "position": {"x": 83, "y": 17}, "direction": 4},
+      {
+        "entity_number": 86,
+        "name": "bulk-inserter",
+        "position": {"x": 83.5, "y": 18.5},
+        "quality": "legendary",
+        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
+        "use_filters": true
+      },
+      {"entity_number": 87, "name": "passive-provider-chest", "position": {"x": 83.5, "y": 19.5}},
+      {
+        "entity_number": 88,
+        "name": "bulk-inserter",
+        "position": {"x": 84.5, "y": 18.5},
+        "quality": "legendary",
+        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
+        "use_filters": true
+      },
+      {"entity_number": 89, "name": "passive-provider-chest", "position": {"x": 84.5, "y": 19.5}},
+      {
+        "entity_number": 90,
+        "name": "cargo-wagon",
+        "position": {"x": 85, "y": 17},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.75,
+        "inventory": null
+      },
+      {"entity_number": 91, "name": "straight-rail", "position": {"x": 85, "y": 17}, "direction": 4},
+      {
+        "entity_number": 92,
+        "name": "roboport",
+        "position": {"x": 85, "y": 22},
+        "quality": "legendary",
+        "request_filters": {"sections": [{"index": 1}]}
+      },
+      {
+        "entity_number": 93,
+        "name": "bulk-inserter",
+        "position": {"x": 85.5, "y": 18.5},
+        "quality": "legendary",
+        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
+        "use_filters": true
+      },
+      {"entity_number": 94, "name": "passive-provider-chest", "position": {"x": 85.5, "y": 19.5}},
+      {
+        "entity_number": 95,
+        "name": "bulk-inserter",
+        "position": {"x": 86.5, "y": 18.5},
+        "quality": "legendary",
+        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
+        "use_filters": true
+      },
+      {"entity_number": 96, "name": "passive-provider-chest", "position": {"x": 86.5, "y": 19.5}},
+      {"entity_number": 97, "name": "straight-rail", "position": {"x": 87, "y": 17}, "direction": 4},
+      {"entity_number": 98, "name": "small-lamp", "position": {"x": 88.5, "y": 18.5}},
+      {"entity_number": 99, "name": "small-lamp", "position": {"x": 88.5, "y": 19.5}},
+      {"entity_number": 100, "name": "straight-rail", "position": {"x": 89, "y": 17}, "direction": 4},
+      {
+        "entity_number": 101,
+        "name": "roboport",
+        "position": {"x": 89, "y": 22},
+        "quality": "legendary",
+        "request_filters": {"sections": [{"index": 1}]}
+      },
+      {
+        "entity_number": 102,
+        "name": "bulk-inserter",
+        "position": {"x": 90.5, "y": 18.5},
+        "quality": "legendary",
+        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
+        "use_filters": true
+      },
+      {"entity_number": 103, "name": "passive-provider-chest", "position": {"x": 90.5, "y": 19.5}},
+      {"entity_number": 104, "name": "straight-rail", "position": {"x": 91, "y": 17}, "direction": 4},
+      {
+        "entity_number": 105,
+        "name": "bulk-inserter",
+        "position": {"x": 91.5, "y": 18.5},
+        "quality": "legendary",
+        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
+        "use_filters": true
+      },
+      {"entity_number": 106, "name": "passive-provider-chest", "position": {"x": 91.5, "y": 19.5}},
+      {
+        "entity_number": 107,
+        "name": "cargo-wagon",
+        "position": {"x": 92, "y": 17},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.75,
+        "inventory": null
+      },
+      {
+        "entity_number": 108,
+        "name": "bulk-inserter",
+        "position": {"x": 92.5, "y": 18.5},
+        "quality": "legendary",
+        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
+        "use_filters": true
+      },
+      {"entity_number": 109, "name": "passive-provider-chest", "position": {"x": 92.5, "y": 19.5}},
+      {"entity_number": 110, "name": "straight-rail", "position": {"x": 93, "y": 17}, "direction": 4},
+      {
+        "entity_number": 111,
+        "name": "roboport",
+        "position": {"x": 93, "y": 22},
+        "quality": "legendary",
+        "request_filters": {"sections": [{"index": 1}]}
+      },
+      {
+        "entity_number": 112,
+        "name": "bulk-inserter",
+        "position": {"x": 93.5, "y": 18.5},
+        "quality": "legendary",
+        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
+        "use_filters": true
+      },
+      {"entity_number": 113, "name": "passive-provider-chest", "position": {"x": 93.5, "y": 19.5}},
+      {"entity_number": 114, "name": "straight-rail", "position": {"x": 95, "y": 17}, "direction": 4},
+      {"entity_number": 115, "name": "small-lamp", "position": {"x": 95.5, "y": 18.5}},
+      {"entity_number": 116, "name": "small-lamp", "position": {"x": 95.5, "y": 19.5}},
+      {"entity_number": 117, "name": "straight-rail", "position": {"x": 97, "y": 17}, "direction": 4},
+      {
+        "entity_number": 118,
+        "name": "roboport",
+        "position": {"x": 97, "y": 22},
+        "quality": "legendary",
+        "request_filters": {"sections": [{"index": 1}]}
+      },
+      {
+        "entity_number": 119,
+        "name": "bulk-inserter",
+        "position": {"x": 97.5, "y": 18.5},
+        "quality": "legendary",
+        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
+        "use_filters": true
+      },
+      {"entity_number": 120, "name": "passive-provider-chest", "position": {"x": 97.5, "y": 19.5}},
+      {
+        "entity_number": 121,
+        "name": "bulk-inserter",
+        "position": {"x": 98.5, "y": 18.5},
+        "quality": "legendary",
+        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
+        "use_filters": true
+      },
+      {"entity_number": 122, "name": "passive-provider-chest", "position": {"x": 98.5, "y": 19.5}},
+      {
+        "entity_number": 123,
+        "name": "cargo-wagon",
+        "position": {"x": 99, "y": 17},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.75,
+        "inventory": null
+      },
+      {"entity_number": 124, "name": "straight-rail", "position": {"x": 99, "y": 17}, "direction": 4},
+      {
+        "entity_number": 125,
+        "name": "bulk-inserter",
+        "position": {"x": 99.5, "y": 18.5},
+        "quality": "legendary",
+        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
+        "use_filters": true
+      },
+      {"entity_number": 126, "name": "passive-provider-chest", "position": {"x": 99.5, "y": 19.5}},
+      {
+        "entity_number": 127,
+        "name": "bulk-inserter",
+        "position": {"x": 100.5, "y": 18.5},
+        "quality": "legendary",
+        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
+        "use_filters": true
+      },
+      {"entity_number": 128, "name": "passive-provider-chest", "position": {"x": 100.5, "y": 19.5}},
+      {"entity_number": 129, "name": "straight-rail", "position": {"x": 101, "y": 17}, "direction": 4},
+      {
+        "entity_number": 130,
+        "name": "roboport",
+        "position": {"x": 101, "y": 22},
+        "quality": "legendary",
+        "request_filters": {"sections": [{"index": 1}]}
+      },
+      {"entity_number": 131, "name": "substation", "position": {"x": 102, "y": 19}, "quality": "legendary"},
+      {"entity_number": 132, "name": "straight-rail", "position": {"x": 103, "y": 17}, "direction": 4},
+      {"entity_number": 133, "name": "small-lamp", "position": {"x": 103.5, "y": 18.5}},
+      {"entity_number": 134, "name": "small-lamp", "position": {"x": 103.5, "y": 19.5}},
+      {"entity_number": 135, "name": "straight-rail", "position": {"x": 105, "y": 17}, "direction": 4},
+      {
+        "entity_number": 136,
+        "name": "roboport",
+        "position": {"x": 105, "y": 22},
+        "quality": "legendary",
+        "request_filters": {"sections": [{"index": 1}]}
+      },
+      {
+        "entity_number": 137,
+        "name": "locomotive",
+        "position": {"x": 106, "y": 17},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.25,
+        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+      },
+      {"entity_number": 138, "name": "straight-rail", "position": {"x": 107, "y": 17}, "direction": 4},
+      {"entity_number": 139, "name": "straight-rail", "position": {"x": 109, "y": 17}, "direction": 4},
+      {
+        "entity_number": 140,
         "name": "train-stop",
         "position": {"x": 109, "y": 19},
         "direction": 4,
@@ -30,418 +430,18 @@
         "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
         "manual_trains_limit": 2
       },
-      {"entity_number": 3, "name": "straight-rail", "position": {"x": 109, "y": 17}, "direction": 4},
-      {"entity_number": 4, "name": "straight-rail", "position": {"x": 107, "y": 17}, "direction": 4},
       {
-        "entity_number": 5,
-        "name": "locomotive",
-        "position": {"x": 106, "y": 17},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25,
-        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
-      },
-      {
-        "entity_number": 6,
+        "entity_number": 141,
         "name": "roboport",
-        "position": {"x": 105, "y": 22},
+        "position": {"x": 109, "y": 22},
         "quality": "legendary",
         "request_filters": {"sections": [{"index": 1}]}
-      },
-      {"entity_number": 7, "name": "straight-rail", "position": {"x": 105, "y": 17}, "direction": 4},
-      {"entity_number": 8, "name": "small-lamp", "position": {"x": 103.5, "y": 19.5}},
-      {"entity_number": 9, "name": "small-lamp", "position": {"x": 103.5, "y": 18.5}},
-      {"entity_number": 10, "name": "straight-rail", "position": {"x": 103, "y": 17}, "direction": 4},
-      {"entity_number": 11, "name": "substation", "position": {"x": 102, "y": 19}, "quality": "legendary"},
-      {
-        "entity_number": 12,
-        "name": "roboport",
-        "position": {"x": 101, "y": 22},
-        "quality": "legendary",
-        "request_filters": {"sections": [{"index": 1}]}
-      },
-      {"entity_number": 13, "name": "straight-rail", "position": {"x": 101, "y": 17}, "direction": 4},
-      {"entity_number": 14, "name": "passive-provider-chest", "position": {"x": 100.5, "y": 19.5}},
-      {
-        "entity_number": 15,
-        "name": "bulk-inserter",
-        "position": {"x": 100.5, "y": 18.5},
-        "quality": "legendary",
-        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
-        "use_filters": true
-      },
-      {"entity_number": 16, "name": "passive-provider-chest", "position": {"x": 99.5, "y": 19.5}},
-      {
-        "entity_number": 17,
-        "name": "bulk-inserter",
-        "position": {"x": 99.5, "y": 18.5},
-        "quality": "legendary",
-        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
-        "use_filters": true
-      },
-      {
-        "entity_number": 18,
-        "name": "cargo-wagon",
-        "position": {"x": 99, "y": 17},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.75,
-        "inventory": null
-      },
-      {"entity_number": 19, "name": "straight-rail", "position": {"x": 99, "y": 17}, "direction": 4},
-      {"entity_number": 20, "name": "passive-provider-chest", "position": {"x": 98.5, "y": 19.5}},
-      {
-        "entity_number": 21,
-        "name": "bulk-inserter",
-        "position": {"x": 98.5, "y": 18.5},
-        "quality": "legendary",
-        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
-        "use_filters": true
-      },
-      {"entity_number": 22, "name": "passive-provider-chest", "position": {"x": 97.5, "y": 19.5}},
-      {
-        "entity_number": 23,
-        "name": "bulk-inserter",
-        "position": {"x": 97.5, "y": 18.5},
-        "quality": "legendary",
-        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
-        "use_filters": true
-      },
-      {
-        "entity_number": 24,
-        "name": "roboport",
-        "position": {"x": 97, "y": 22},
-        "quality": "legendary",
-        "request_filters": {"sections": [{"index": 1}]}
-      },
-      {"entity_number": 25, "name": "straight-rail", "position": {"x": 97, "y": 17}, "direction": 4},
-      {"entity_number": 26, "name": "small-lamp", "position": {"x": 95.5, "y": 19.5}},
-      {"entity_number": 27, "name": "small-lamp", "position": {"x": 95.5, "y": 18.5}},
-      {"entity_number": 28, "name": "straight-rail", "position": {"x": 95, "y": 17}, "direction": 4},
-      {"entity_number": 29, "name": "passive-provider-chest", "position": {"x": 93.5, "y": 19.5}},
-      {
-        "entity_number": 30,
-        "name": "bulk-inserter",
-        "position": {"x": 93.5, "y": 18.5},
-        "quality": "legendary",
-        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
-        "use_filters": true
-      },
-      {
-        "entity_number": 31,
-        "name": "roboport",
-        "position": {"x": 93, "y": 22},
-        "quality": "legendary",
-        "request_filters": {"sections": [{"index": 1}]}
-      },
-      {"entity_number": 32, "name": "straight-rail", "position": {"x": 93, "y": 17}, "direction": 4},
-      {"entity_number": 33, "name": "passive-provider-chest", "position": {"x": 92.5, "y": 19.5}},
-      {
-        "entity_number": 34,
-        "name": "bulk-inserter",
-        "position": {"x": 92.5, "y": 18.5},
-        "quality": "legendary",
-        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
-        "use_filters": true
-      },
-      {
-        "entity_number": 35,
-        "name": "cargo-wagon",
-        "position": {"x": 92, "y": 17},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.75,
-        "inventory": null
-      },
-      {"entity_number": 36, "name": "passive-provider-chest", "position": {"x": 91.5, "y": 19.5}},
-      {
-        "entity_number": 37,
-        "name": "bulk-inserter",
-        "position": {"x": 91.5, "y": 18.5},
-        "quality": "legendary",
-        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
-        "use_filters": true
-      },
-      {"entity_number": 38, "name": "straight-rail", "position": {"x": 91, "y": 17}, "direction": 4},
-      {"entity_number": 39, "name": "passive-provider-chest", "position": {"x": 90.5, "y": 19.5}},
-      {
-        "entity_number": 40,
-        "name": "bulk-inserter",
-        "position": {"x": 90.5, "y": 18.5},
-        "quality": "legendary",
-        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
-        "use_filters": true
-      },
-      {
-        "entity_number": 41,
-        "name": "roboport",
-        "position": {"x": 89, "y": 22},
-        "quality": "legendary",
-        "request_filters": {"sections": [{"index": 1}]}
-      },
-      {"entity_number": 42, "name": "straight-rail", "position": {"x": 89, "y": 17}, "direction": 4},
-      {"entity_number": 43, "name": "small-lamp", "position": {"x": 88.5, "y": 19.5}},
-      {"entity_number": 44, "name": "small-lamp", "position": {"x": 88.5, "y": 18.5}},
-      {"entity_number": 45, "name": "straight-rail", "position": {"x": 87, "y": 17}, "direction": 4},
-      {"entity_number": 46, "name": "passive-provider-chest", "position": {"x": 86.5, "y": 19.5}},
-      {
-        "entity_number": 47,
-        "name": "bulk-inserter",
-        "position": {"x": 86.5, "y": 18.5},
-        "quality": "legendary",
-        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
-        "use_filters": true
-      },
-      {"entity_number": 48, "name": "passive-provider-chest", "position": {"x": 85.5, "y": 19.5}},
-      {
-        "entity_number": 49,
-        "name": "bulk-inserter",
-        "position": {"x": 85.5, "y": 18.5},
-        "quality": "legendary",
-        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
-        "use_filters": true
-      },
-      {
-        "entity_number": 50,
-        "name": "roboport",
-        "position": {"x": 85, "y": 22},
-        "quality": "legendary",
-        "request_filters": {"sections": [{"index": 1}]}
-      },
-      {
-        "entity_number": 51,
-        "name": "cargo-wagon",
-        "position": {"x": 85, "y": 17},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.75,
-        "inventory": null
-      },
-      {"entity_number": 52, "name": "straight-rail", "position": {"x": 85, "y": 17}, "direction": 4},
-      {"entity_number": 53, "name": "passive-provider-chest", "position": {"x": 84.5, "y": 19.5}},
-      {
-        "entity_number": 54,
-        "name": "bulk-inserter",
-        "position": {"x": 84.5, "y": 18.5},
-        "quality": "legendary",
-        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
-        "use_filters": true
-      },
-      {"entity_number": 55, "name": "passive-provider-chest", "position": {"x": 83.5, "y": 19.5}},
-      {
-        "entity_number": 56,
-        "name": "bulk-inserter",
-        "position": {"x": 83.5, "y": 18.5},
-        "quality": "legendary",
-        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
-        "use_filters": true
-      },
-      {"entity_number": 57, "name": "straight-rail", "position": {"x": 83, "y": 17}, "direction": 4},
-      {"entity_number": 58, "name": "small-lamp", "position": {"x": 81.5, "y": 19.5}},
-      {"entity_number": 59, "name": "small-lamp", "position": {"x": 81.5, "y": 18.5}},
-      {
-        "entity_number": 60,
-        "name": "roboport",
-        "position": {"x": 81, "y": 22},
-        "quality": "legendary",
-        "request_filters": {"sections": [{"index": 1}]}
-      },
-      {"entity_number": 61, "name": "straight-rail", "position": {"x": 81, "y": 17}, "direction": 4},
-      {"entity_number": 62, "name": "passive-provider-chest", "position": {"x": 79.5, "y": 19.5}},
-      {
-        "entity_number": 63,
-        "name": "bulk-inserter",
-        "position": {"x": 79.5, "y": 18.5},
-        "quality": "legendary",
-        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
-        "use_filters": true
-      },
-      {"entity_number": 64, "name": "straight-rail", "position": {"x": 79, "y": 17}, "direction": 4},
-      {"entity_number": 65, "name": "passive-provider-chest", "position": {"x": 78.5, "y": 19.5}},
-      {
-        "entity_number": 66,
-        "name": "bulk-inserter",
-        "position": {"x": 78.5, "y": 18.5},
-        "quality": "legendary",
-        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
-        "use_filters": true
-      },
-      {
-        "entity_number": 67,
-        "name": "cargo-wagon",
-        "position": {"x": 78, "y": 17},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.75,
-        "inventory": null
-      },
-      {"entity_number": 68, "name": "passive-provider-chest", "position": {"x": 77.5, "y": 19.5}},
-      {
-        "entity_number": 69,
-        "name": "bulk-inserter",
-        "position": {"x": 77.5, "y": 18.5},
-        "quality": "legendary",
-        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
-        "use_filters": true
-      },
-      {
-        "entity_number": 70,
-        "name": "roboport",
-        "position": {"x": 77, "y": 22},
-        "quality": "legendary",
-        "request_filters": {"sections": [{"index": 1}]}
-      },
-      {"entity_number": 71, "name": "straight-rail", "position": {"x": 77, "y": 17}, "direction": 4},
-      {"entity_number": 72, "name": "passive-provider-chest", "position": {"x": 76.5, "y": 19.5}},
-      {
-        "entity_number": 73,
-        "name": "bulk-inserter",
-        "position": {"x": 76.5, "y": 18.5},
-        "quality": "legendary",
-        "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
-        "use_filters": true
-      },
-      {"entity_number": 74, "name": "substation", "position": {"x": 75, "y": 19}, "quality": "legendary"},
-      {"entity_number": 75, "name": "straight-rail", "position": {"x": 75, "y": 17}, "direction": 4},
-      {"entity_number": 76, "name": "small-lamp", "position": {"x": 73.5, "y": 19.5}},
-      {"entity_number": 77, "name": "small-lamp", "position": {"x": 73.5, "y": 18.5}},
-      {
-        "entity_number": 78,
-        "name": "roboport",
-        "position": {"x": 73, "y": 22},
-        "quality": "legendary",
-        "request_filters": {"sections": [{"index": 1}]}
-      },
-      {"entity_number": 79, "name": "straight-rail", "position": {"x": 73, "y": 17}, "direction": 4},
-      {
-        "entity_number": 80,
-        "name": "locomotive",
-        "position": {"x": 71, "y": 17},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.75,
-        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
-      },
-      {"entity_number": 81, "name": "straight-rail", "position": {"x": 71, "y": 17}, "direction": 4},
-      {
-        "entity_number": 82,
-        "name": "roboport",
-        "position": {"x": 69, "y": 21},
-        "quality": "legendary",
-        "request_filters": {"sections": [{"index": 1}]}
-      },
-      {"entity_number": 83, "name": "straight-rail", "position": {"x": 69, "y": 17}, "direction": 4},
-      {"entity_number": 84, "name": "straight-rail", "position": {"x": 67, "y": 17}, "direction": 4},
-      {"entity_number": 85, "name": "curved-rail-a", "position": {"x": 66, "y": 17}, "direction": 12},
-      {
-        "entity_number": 86,
-        "name": "roboport",
-        "position": {"x": 65, "y": 21},
-        "quality": "legendary",
-        "request_filters": {"sections": [{"index": 1}]}
-      },
-      {"entity_number": 87, "name": "straight-rail", "position": {"x": 65, "y": 17}, "direction": 4},
-      {"entity_number": 88, "name": "straight-rail", "position": {"x": 63, "y": 17}, "direction": 4},
-      {"entity_number": 89, "name": "half-diagonal-rail", "position": {"x": 61, "y": 19}, "direction": 4},
-      {"entity_number": 90, "name": "straight-rail", "position": {"x": 61, "y": 17}, "direction": 4},
-      {"entity_number": 91, "name": "rail-signal", "position": {"x": 59.5, "y": 18.5}, "direction": 12},
-      {"entity_number": 92, "name": "straight-rail", "position": {"x": 59, "y": 17}, "direction": 4},
-      {"entity_number": 93, "name": "rail-signal", "position": {"x": 57.5, "y": 19.5}, "direction": 3},
-      {"entity_number": 94, "name": "straight-rail", "position": {"x": 57, "y": 17}, "direction": 4},
-      {
-        "entity_number": 95,
-        "name": "locomotive",
-        "position": {"x": 56.84375, "y": 20.53125},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.214416444301605224609375,
-        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
-      },
-      {"entity_number": 96, "name": "curved-rail-a", "position": {"x": 56, "y": 21}, "direction": 4},
-      {"entity_number": 97, "name": "straight-rail", "position": {"x": 55, "y": 17}, "direction": 4},
-      {"entity_number": 98, "name": "straight-rail", "position": {"x": 53, "y": 21}, "direction": 4},
-      {"entity_number": 99, "name": "straight-rail", "position": {"x": 53, "y": 17}, "direction": 4},
-      {"entity_number": 100, "name": "straight-rail", "position": {"x": 51, "y": 21}, "direction": 4},
-      {"entity_number": 101, "name": "straight-rail", "position": {"x": 51, "y": 17}, "direction": 4},
-      {
-        "entity_number": 102,
-        "name": "cargo-wagon",
-        "position": {"x": 49.90234375, "y": 21},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.75,
-        "inventory": null
-      },
-      {"entity_number": 103, "name": "straight-rail", "position": {"x": 49, "y": 21}, "direction": 4},
-      {"entity_number": 104, "name": "straight-rail", "position": {"x": 49, "y": 17}, "direction": 4},
-      {"entity_number": 105, "name": "straight-rail", "position": {"x": 47, "y": 21}, "direction": 4},
-      {"entity_number": 106, "name": "straight-rail", "position": {"x": 47, "y": 17}, "direction": 4},
-      {"entity_number": 107, "name": "straight-rail", "position": {"x": 45, "y": 21}, "direction": 4},
-      {"entity_number": 108, "name": "straight-rail", "position": {"x": 43, "y": 21}, "direction": 4},
-      {
-        "entity_number": 109,
-        "name": "cargo-wagon",
-        "position": {"x": 42.90234375, "y": 21},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.75,
-        "inventory": null
-      },
-      {"entity_number": 110, "name": "straight-rail", "position": {"x": 41, "y": 21}, "direction": 4},
-      {"entity_number": 111, "name": "straight-rail", "position": {"x": 39, "y": 21}, "direction": 4},
-      {"entity_number": 112, "name": "rail-ramp", "position": {"x": 38, "y": 17}, "direction": 12},
-      {"entity_number": 113, "name": "straight-rail", "position": {"x": 37, "y": 21}, "direction": 4},
-      {
-        "entity_number": 114,
-        "name": "cargo-wagon",
-        "position": {"x": 35.90234375, "y": 21},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.75,
-        "inventory": null
-      },
-      {"entity_number": 115, "name": "straight-rail", "position": {"x": 35, "y": 21}, "direction": 4},
-      {"entity_number": 116, "name": "straight-rail", "position": {"x": 33, "y": 21}, "direction": 4},
-      {"entity_number": 117, "name": "curved-rail-a", "position": {"x": 30, "y": 21}, "direction": 14},
-      {"entity_number": 118, "name": "elevated-straight-rail", "position": {"x": 29, "y": 17}, "direction": 4},
-      {
-        "entity_number": 119,
-        "name": "cargo-wagon",
-        "position": {"x": 28.96875, "y": 20.484375},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.78800356388092041015625,
-        "inventory": null
-      },
-      {"entity_number": 120, "name": "rail-support", "position": {"x": 28, "y": 17}, "direction": 4},
-      {"entity_number": 121, "name": "elevated-curved-rail-a", "position": {"x": 26, "y": 17}, "direction": 14},
-      {"entity_number": 122, "name": "curved-rail-b", "position": {"x": 25, "y": 19}, "direction": 14},
-      {
-        "entity_number": 123,
-        "name": "locomotive",
-        "position": {"x": 23.109375, "y": 17.04296875},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.874103546142578125,
-        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
-      },
-      {"entity_number": 124, "name": "rail-signal", "position": {"x": 21.5, "y": 13.5}, "direction": 7},
-      {"entity_number": 125, "name": "elevated-curved-rail-b", "position": {"x": 21, "y": 15}, "direction": 14},
-      {"entity_number": 126, "name": "curved-rail-b", "position": {"x": 21, "y": 15}, "direction": 8},
-      {"entity_number": 127, "name": "rail-signal", "position": {"x": 20.5, "y": 8.5}, "direction": 8},
-      {"entity_number": 128, "name": "curved-rail-a", "position": {"x": 19, "y": 10}, "direction": 8},
-      {"entity_number": 129, "name": "straight-rail", "position": {"x": 19, "y": 7}},
-      {"entity_number": 130, "name": "straight-rail", "position": {"x": 19, "y": 5}},
-      {"entity_number": 131, "name": "straight-rail", "position": {"x": 19, "y": 3}},
-      {"entity_number": 132, "name": "straight-rail", "position": {"x": 19, "y": 1}},
-      {"entity_number": 133, "name": "elevated-curved-rail-b", "position": {"x": 17, "y": 11}, "direction": 8},
-      {
-        "entity_number": 134,
-        "name": "rail-signal",
-        "position": {"x": 16.5, "y": 11.5},
-        "direction": 15,
-        "rail_layer": "elevated"
-      },
-      {"entity_number": 135, "name": "elevated-curved-rail-a", "position": {"x": 15, "y": 6}, "direction": 8},
-      {"entity_number": 136, "name": "rail-support", "position": {"x": 15, "y": 4}},
-      {"entity_number": 137, "name": "elevated-straight-rail", "position": {"x": 15, "y": 3}},
-      {"entity_number": 138, "name": "elevated-straight-rail", "position": {"x": 15, "y": 1}},
-      {"entity_number": 139, "name": "elevated-straight-rail", "position": {"x": 15, "y": -1}},
-      {"entity_number": 140, "name": "elevated-straight-rail", "position": {"x": 15, "y": -3}},
-      {"entity_number": 141, "name": "rail-signal", "position": {"x": 13.5, "y": 1.5}, "rail_layer": "elevated"}
+      }
     ],
     "schedules":
     [
       {
-        "locomotives": [5],
+        "locomotives": [137],
         "schedule":
         {
           "records":
@@ -598,7 +598,7 @@
         }
       },
       {
-        "locomotives": [80],
+        "locomotives": [61],
         "schedule":
         {
           "records":
@@ -755,7 +755,7 @@
         }
       },
       {
-        "locomotives": [95],
+        "locomotives": [47],
         "schedule":
         {
           "records": [{"station": "Item Input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
@@ -862,7 +862,7 @@
         }
       },
       {
-        "locomotives": [123],
+        "locomotives": [19],
         "schedule":
         {
           "records": [{"station": "Item Input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
@@ -971,18 +971,18 @@
     ],
     "stock_connections":
     [
-      {"stock": 119, "front": 123, "back": 114},
-      {"stock": 95, "back": 102},
-      {"stock": 102, "front": 109, "back": 95},
-      {"stock": 109, "front": 114, "back": 102},
-      {"stock": 123, "back": 119},
-      {"stock": 114, "front": 119, "back": 109},
-      {"stock": 80, "back": 67},
-      {"stock": 67, "front": 80, "back": 51},
-      {"stock": 51, "front": 67, "back": 35},
-      {"stock": 35, "front": 51, "back": 18},
-      {"stock": 18, "front": 35, "back": 5},
-      {"stock": 5, "back": 18}
+      {"stock": 23, "front": 19, "back": 28},
+      {"stock": 47, "back": 40},
+      {"stock": 40, "front": 33, "back": 47},
+      {"stock": 33, "front": 28, "back": 40},
+      {"stock": 19, "back": 23},
+      {"stock": 28, "front": 23, "back": 33},
+      {"stock": 61, "back": 75},
+      {"stock": 75, "front": 61, "back": 90},
+      {"stock": 90, "front": 75, "back": 107},
+      {"stock": 107, "front": 90, "back": 123},
+      {"stock": 123, "front": 107, "back": 137},
+      {"stock": 137, "back": 123}
     ],
     "parameters": [{"type": "id", "id": "parameter-1"}],
     "item": "blueprint",
