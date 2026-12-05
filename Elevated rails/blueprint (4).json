@@ -1,14 +1,17 @@
 {
   "index": 3,
   "id": 33,
-  "blueprint": {
+  "blueprint":
+  {
     "snap-to-grid": {"x": 32, "y": 32},
     "absolute-snapping": true,
-    "icons": [
+    "icons":
+    [
       {"signal": {"name": "rail-support"}, "index": 1},
       {"signal": {"type": "virtual", "name": "shape-curve"}, "index": 2}
     ],
-    "entities": [
+    "entities":
+    [
       {
         "entity_number": 1,
         "name": "rail-signal",

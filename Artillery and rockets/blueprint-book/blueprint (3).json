@@ -1,15 +1,18 @@
 {
   "index": 2,
   "id": 66,
-  "blueprint": {
+  "blueprint":
+  {
     "snap-to-grid": {"x": 32, "y": 32},
     "absolute-snapping": true,
     "position-relative-to-grid": {"x": 0, "y": 32},
-    "icons": [
+    "icons":
+    [
       {"signal": {"name": "laser-turret"}, "index": 1},
       {"signal": {"type": "virtual", "name": "shape-corner"}, "index": 2}
     ],
-    "entities": [
+    "entities":
+    [
       {"entity_number": 1, "name": "stone-wall", "position": {"x": -63.5, "y": 0.5}},
       {"entity_number": 2, "name": "stone-wall", "position": {"x": -63.5, "y": 1.5}},
       {"entity_number": 3, "name": "rail-signal", "position": {"x": -63.5, "y": 75.5}, "direction": 4},
@@ -39,11 +42,14 @@
         "entity_number": 20,
         "name": "requester-chest",
         "position": {"x": -59.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -71,11 +77,14 @@
         "entity_number": 25,
         "name": "requester-chest",
         "position": {"x": -58.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -119,11 +128,14 @@
         "entity_number": 46,
         "name": "requester-chest",
         "position": {"x": -53.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -153,11 +165,14 @@
         "entity_number": 53,
         "name": "requester-chest",
         "position": {"x": -52.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -222,11 +237,14 @@
         "entity_number": 89,
         "name": "requester-chest",
         "position": {"x": -43.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -254,11 +272,14 @@
         "entity_number": 94,
         "name": "requester-chest",
         "position": {"x": -42.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -300,11 +321,14 @@
         "entity_number": 113,
         "name": "requester-chest",
         "position": {"x": -37.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -332,11 +356,14 @@
         "entity_number": 118,
         "name": "requester-chest",
         "position": {"x": -36.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -387,11 +414,14 @@
         "entity_number": 146,
         "name": "requester-chest",
         "position": {"x": -27.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -419,11 +449,14 @@
         "entity_number": 151,
         "name": "requester-chest",
         "position": {"x": -26.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -465,11 +498,14 @@
         "entity_number": 170,
         "name": "requester-chest",
         "position": {"x": -21.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -497,11 +533,14 @@
         "entity_number": 175,
         "name": "requester-chest",
         "position": {"x": -20.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -558,11 +597,14 @@
         "entity_number": 203,
         "name": "requester-chest",
         "position": {"x": -11.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -590,11 +632,14 @@
         "entity_number": 208,
         "name": "requester-chest",
         "position": {"x": -10.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -636,11 +681,14 @@
         "entity_number": 227,
         "name": "requester-chest",
         "position": {"x": -5.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -668,11 +716,14 @@
         "entity_number": 232,
         "name": "requester-chest",
         "position": {"x": -4.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -722,11 +773,14 @@
         "entity_number": 259,
         "name": "requester-chest",
         "position": {"x": 4.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -754,11 +808,14 @@
         "entity_number": 264,
         "name": "requester-chest",
         "position": {"x": 5.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -800,11 +857,14 @@
         "entity_number": 283,
         "name": "requester-chest",
         "position": {"x": 10.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -832,11 +892,14 @@
         "entity_number": 288,
         "name": "requester-chest",
         "position": {"x": 11.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -908,11 +971,14 @@
         "entity_number": 319,
         "name": "requester-chest",
         "position": {"x": 20.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -940,11 +1006,14 @@
         "entity_number": 324,
         "name": "requester-chest",
         "position": {"x": 21.5, "y": 8.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -982,11 +1051,14 @@
         "entity_number": 345,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 10.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1004,11 +1076,14 @@
         "entity_number": 346,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 11.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1026,11 +1101,14 @@
         "entity_number": 347,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 20.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1048,11 +1126,14 @@
         "entity_number": 348,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 21.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1071,11 +1152,14 @@
         "entity_number": 350,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 26.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1093,11 +1177,14 @@
         "entity_number": 351,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 27.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1115,11 +1202,14 @@
         "entity_number": 352,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 36.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1137,11 +1227,14 @@
         "entity_number": 353,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 37.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1159,11 +1252,14 @@
         "entity_number": 354,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 42.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1181,11 +1277,14 @@
         "entity_number": 355,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 43.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1203,11 +1302,14 @@
         "entity_number": 356,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 52.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1225,11 +1327,14 @@
         "entity_number": 357,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 53.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1247,11 +1352,14 @@
         "entity_number": 358,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 58.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1269,11 +1377,14 @@
         "entity_number": 359,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 59.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1291,11 +1402,14 @@
         "entity_number": 360,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 68.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1313,11 +1427,14 @@
         "entity_number": 361,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 69.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1335,11 +1452,14 @@
         "entity_number": 362,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 74.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1357,11 +1477,14 @@
         "entity_number": 363,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 75.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1379,11 +1502,14 @@
         "entity_number": 364,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 84.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1401,11 +1527,14 @@
         "entity_number": 365,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 85.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1423,11 +1552,14 @@
         "entity_number": 366,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 90.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1445,11 +1577,14 @@
         "entity_number": 367,
         "name": "requester-chest",
         "position": {"x": 23.5, "y": 91.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "rocket",
@@ -1919,7 +2054,8 @@
       {"entity_number": 677, "name": "stone-wall", "position": {"x": 31.5, "y": 94.5}},
       {"entity_number": 678, "name": "stone-wall", "position": {"x": 31.5, "y": 95.5}}
     ],
-    "wires": [
+    "wires":
+    [
       [38, 5, 69, 5],
       [69, 5, 100, 5],
       [69, 5, 188, 5],

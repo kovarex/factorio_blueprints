@@ -1,11 +1,13 @@
 {
   "index": 10,
   "id": 50,
-  "blueprint": {
+  "blueprint":
+  {
     "snap-to-grid": {"x": 54, "y": 54},
     "absolute-snapping": true,
     "icons": [{"signal": {"name": "accumulator"}, "index": 1}, {"signal": {"name": "solar-panel"}, "index": 2}],
-    "entities": [
+    "entities":
+    [
       {"entity_number": 1, "name": "solar-panel", "position": {"x": 3.5, "y": 3.5}},
       {"entity_number": 2, "name": "solar-panel", "position": {"x": 6.5, "y": 3.5}},
       {"entity_number": 3, "name": "solar-panel", "position": {"x": 9.5, "y": 3.5}},
@@ -392,7 +394,8 @@
       {"entity_number": 384, "name": "solar-panel", "position": {"x": 47.5, "y": 50.5}},
       {"entity_number": 385, "name": "solar-panel", "position": {"x": 50.5, "y": 50.5}}
     ],
-    "wires": [
+    "wires":
+    [
       [38, 5, 45, 5],
       [38, 5, 184, 5],
       [45, 5, 52, 5],

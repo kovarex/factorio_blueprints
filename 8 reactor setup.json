@@ -1,12 +1,15 @@
 {
   "index": 9,
   "id": 49,
-  "blueprint": {
-    "icons": [
+  "blueprint":
+  {
+    "icons":
+    [
       {"signal": {"name": "nuclear-reactor", "quality": "legendary"}, "index": 1},
       {"signal": {"type": "virtual", "name": "signal-8"}, "index": 2}
     ],
-    "entities": [
+    "entities":
+    [
       {"entity_number": 1, "name": "substation", "position": {"x": -576, "y": -113}, "quality": "legendary"},
       {"entity_number": 2, "name": "substation", "position": {"x": -558, "y": -113}, "quality": "legendary"},
       {"entity_number": 3, "name": "substation", "position": {"x": -540, "y": -113}, "quality": "legendary"},
@@ -691,11 +694,14 @@
         "entity_number": 501,
         "name": "requester-chest",
         "position": {"x": -526.5, "y": -89.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "uranium-fuel-cell",
@@ -713,11 +719,14 @@
         "entity_number": 502,
         "name": "requester-chest",
         "position": {"x": -527.5, "y": -89.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "uranium-fuel-cell",
@@ -757,11 +766,14 @@
         "entity_number": 513,
         "name": "requester-chest",
         "position": {"x": -517.5, "y": -89.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "uranium-fuel-cell",
@@ -779,11 +791,14 @@
         "entity_number": 514,
         "name": "requester-chest",
         "position": {"x": -516.5, "y": -89.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "uranium-fuel-cell",
@@ -944,11 +959,14 @@
         "entity_number": 622,
         "name": "requester-chest",
         "position": {"x": -527.5, "y": -76.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "uranium-fuel-cell",
@@ -966,11 +984,14 @@
         "entity_number": 623,
         "name": "requester-chest",
         "position": {"x": -526.5, "y": -76.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "uranium-fuel-cell",
@@ -1010,11 +1031,14 @@
         "entity_number": 634,
         "name": "requester-chest",
         "position": {"x": -517.5, "y": -76.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "uranium-fuel-cell",
@@ -1032,11 +1056,14 @@
         "entity_number": 635,
         "name": "requester-chest",
         "position": {"x": -516.5, "y": -76.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "uranium-fuel-cell",
@@ -1732,7 +1759,8 @@
       {"entity_number": 1135, "name": "substation", "position": {"x": -486, "y": -53}, "quality": "legendary"},
       {"entity_number": 1136, "name": "substation", "position": {"x": -468, "y": -53}, "quality": "legendary"}
     ],
-    "wires": [
+    "wires":
+    [
       [1, 5, 2, 5],
       [2, 5, 3, 5],
       [3, 5, 63, 5],

@@ -1,12 +1,15 @@
 {
   "index": 1,
   "id": 60,
-  "blueprint": {
-    "icons": [
+  "blueprint":
+  {
+    "icons":
+    [
       {"signal": {"name": "train-stop"}, "index": 1},
       {"signal": {"type": "virtual", "name": "signal-everything"}, "index": 2}
     ],
-    "entities": [
+    "entities":
+    [
       {"entity_number": 1, "name": "straight-rail", "position": {"x": -151, "y": 25}},
       {"entity_number": 2, "name": "substation", "position": {"x": -153, "y": 27}},
       {
@@ -16,11 +19,14 @@
         "enable_logistics_while_moving": false,
         "orientation": 0,
         "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "nuclear-fuel"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 1, "stack": 0},
                 {"inventory": 1, "stack": 1},
                 {"inventory": 1, "stack": 2}
@@ -35,11 +41,14 @@
         "entity_number": 6,
         "name": "requester-chest",
         "position": {"x": -153.5, "y": 28.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "nuclear-fuel",
@@ -59,12 +68,16 @@
         "entity_number": 9,
         "name": "constant-combinator",
         "position": {"x": -154.5, "y": 32.5},
-        "control_behavior": {
-          "sections": {
-            "sections": [
+        "control_behavior":
+        {
+          "sections":
+          {
+            "sections":
+            [
               {
                 "index": 1,
-                "filters": [
+                "filters":
+                [
                   {
                     "index": 1,
                     "name": "laser-turret",
@@ -205,8 +218,10 @@
         "name": "arithmetic-combinator",
         "position": {"x": -153, "y": 32.5},
         "direction": 4,
-        "control_behavior": {
-          "arithmetic_conditions": {
+        "control_behavior":
+        {
+          "arithmetic_conditions":
+          {
             "first_signal": {"type": "virtual", "name": "signal-each"},
             "second_constant": -1,
             "operation": "*",
@@ -230,8 +245,10 @@
         "name": "decider-combinator",
         "position": {"x": -154.5, "y": 34},
         "direction": 8,
-        "control_behavior": {
-          "decider_conditions": {
+        "control_behavior":
+        {
+          "decider_conditions":
+          {
             "conditions": [{"first_signal": {"type": "virtual", "name": "signal-everything"}, "comparator": ">"}],
             "outputs": [{"signal": {"type": "virtual", "name": "signal-everything"}, "copy_count_from_input": false}],
             "else_outputs": []
@@ -276,8 +293,10 @@
         "name": "arithmetic-combinator",
         "position": {"x": -154.5, "y": 37},
         "direction": 8,
-        "control_behavior": {
-          "arithmetic_conditions": {
+        "control_behavior":
+        {
+          "arithmetic_conditions":
+          {
             "first_signal": {"type": "virtual", "name": "signal-each"},
             "second_constant": -1,
             "operation": "*",
@@ -289,12 +308,16 @@
         "entity_number": 22,
         "name": "constant-combinator",
         "position": {"x": -155.5, "y": 37.5},
-        "control_behavior": {
-          "sections": {
-            "sections": [
+        "control_behavior":
+        {
+          "sections":
+          {
+            "sections":
+            [
               {
                 "index": 1,
-                "filters": [
+                "filters":
+                [
                   {
                     "index": 1,
                     "type": "virtual",
@@ -321,8 +344,10 @@
         "entity_number": 23,
         "name": "decider-combinator",
         "position": {"x": -152.5, "y": 37},
-        "control_behavior": {
-          "decider_conditions": {
+        "control_behavior":
+        {
+          "decider_conditions":
+          {
             "conditions": [{"first_signal": {"type": "virtual", "name": "signal-T"}, "comparator": "≠"}],
             "outputs": [{"signal": {"type": "virtual", "name": "signal-everything"}}],
             "else_outputs": []
@@ -333,12 +358,16 @@
         "entity_number": 24,
         "name": "constant-combinator",
         "position": {"x": -153.5, "y": 37.5},
-        "control_behavior": {
-          "sections": {
-            "sections": [
+        "control_behavior":
+        {
+          "sections":
+          {
+            "sections":
+            [
               {
                 "index": 1,
-                "filters": [
+                "filters":
+                [
                   {
                     "index": 1,
                     "name": "laser-turret",
@@ -479,8 +508,10 @@
         "entity_number": 26,
         "name": "decider-combinator",
         "position": {"x": -154.5, "y": 39},
-        "control_behavior": {
-          "decider_conditions": {
+        "control_behavior":
+        {
+          "decider_conditions":
+          {
             "conditions": [{"first_signal": {"type": "virtual", "name": "signal-everything"}, "comparator": ">"}],
             "outputs": [{"signal": {"type": "virtual", "name": "signal-everything"}, "copy_count_from_input": false}],
             "else_outputs": []
@@ -491,8 +522,10 @@
         "entity_number": 27,
         "name": "arithmetic-combinator",
         "position": {"x": -152.5, "y": 39},
-        "control_behavior": {
-          "arithmetic_conditions": {
+        "control_behavior":
+        {
+          "arithmetic_conditions":
+          {
             "first_signal": {"type": "virtual", "name": "signal-each"},
             "second_constant": -1,
             "operation": "*",
@@ -505,8 +538,10 @@
         "name": "decider-combinator",
         "position": {"x": -153.5, "y": 39},
         "direction": 8,
-        "control_behavior": {
-          "decider_conditions": {
+        "control_behavior":
+        {
+          "decider_conditions":
+          {
             "conditions": [{"first_signal": {"type": "virtual", "name": "signal-anything"}, "comparator": ">"}],
             "outputs": [{"signal": {"type": "virtual", "name": "signal-S"}, "copy_count_from_input": false}],
             "else_outputs": []
@@ -519,8 +554,10 @@
         "name": "decider-combinator",
         "position": {"x": -154.5, "y": 41},
         "direction": 8,
-        "control_behavior": {
-          "decider_conditions": {
+        "control_behavior":
+        {
+          "decider_conditions":
+          {
             "conditions": [{"first_signal": {"type": "virtual", "name": "signal-anything"}, "comparator": ">"}],
             "outputs": [{"signal": {"type": "virtual", "name": "signal-S"}, "copy_count_from_input": false}],
             "else_outputs": []
@@ -533,11 +570,14 @@
         "entity_number": 32,
         "name": "requester-chest",
         "position": {"x": -153.5, "y": 41.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "nuclear-fuel",
@@ -558,11 +598,14 @@
         "enable_logistics_while_moving": false,
         "orientation": 0.5,
         "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "nuclear-fuel"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 1, "stack": 0},
                 {"inventory": 1, "stack": 1},
                 {"inventory": 1, "stack": 2}
@@ -579,7 +622,8 @@
         "name": "train-stop",
         "position": {"x": -153, "y": 45},
         "direction": 8,
-        "control_behavior": {
+        "control_behavior":
+        {
           "read_from_train": true,
           "read_stopped_train": true,
           "train_stopped_signal": {"type": "virtual", "name": "signal-T"}
@@ -589,18 +633,23 @@
       },
       {"entity_number": 38, "name": "straight-rail", "position": {"x": -151, "y": 45}}
     ],
-    "schedules": [
+    "schedules":
+    [
       {
         "locomotives": [3, 33],
-        "schedule": {
-          "records": [
+        "schedule":
+        {
+          "records":
+          [
             {
               "station": "wall supply load",
-              "wait_conditions": [
+              "wait_conditions":
+              [
                 {
                   "type": "circuit",
                   "compare_type": "and",
-                  "condition": {
+                  "condition":
+                  {
                     "first_signal": {"type": "virtual", "name": "signal-S"},
                     "constant": 0,
                     "comparator": "="
@@ -616,7 +665,8 @@
       }
     ],
     "stock_connections": [{"stock": 3, "back": 19}, {"stock": 19, "front": 3, "back": 33}, {"stock": 33, "back": 19}],
-    "wires": [
+    "wires":
+    [
       [2, 5, 35, 5],
       [9, 1, 14, 1],
       [10, 1, 24, 1],

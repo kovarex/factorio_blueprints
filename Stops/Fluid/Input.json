@@ -2,17 +2,20 @@
   "index": 0,
   "id": 18,
   "flipped_variant_id": 19,
-  "blueprint": {
+  "blueprint":
+  {
     "snap-to-grid": {"x": 32, "y": 8},
     "absolute-snapping": true,
     "position-relative-to-grid": {"x": 64, "y": 32},
-    "icons": [
+    "icons":
+    [
       {"signal": {"name": "train-stop"}, "index": 1},
       {"signal": {"name": "pipe"}, "index": 2},
       {"signal": {"type": "virtual", "name": "signal-R"}, "index": 3},
       {"signal": {"type": "virtual", "name": "signal-I"}, "index": 4}
     ],
-    "entities": [
+    "entities":
+    [
       {
         "entity_number": 1,
         "name": "train-stop",
@@ -317,34 +320,42 @@
       {"entity_number": 128, "name": "elevated-straight-rail", "position": {"x": 15, "y": -3}},
       {"entity_number": 129, "name": "rail-signal", "position": {"x": 13.5, "y": 1.5}, "rail_layer": "elevated"}
     ],
-    "schedules": [
+    "schedules":
+    [
       {
         "locomotives": [4, 70, 85, 112],
-        "schedule": {
+        "schedule":
+        {
           "records": [{"station": "Fluid input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
           "group": "Fluid train",
-          "interrupts": [
+          "interrupts":
+          [
             {
               "name": "Deliver",
-              "conditions": [
+              "conditions":
+              [
                 {
                   "type": "fluid_count",
                   "compare_type": "and",
-                  "condition": {
+                  "condition":
+                  {
                     "first_signal": {"type": "virtual", "name": "signal-fluid-parameter"},
                     "constant": 0,
                     "comparator": ">"
                   }
                 }
               ],
-              "targets": [
+              "targets":
+              [
                 {
                   "station": "[virtual-signal=signal-fluid-parameter]",
-                  "wait_conditions": [
+                  "wait_conditions":
+                  [
                     {
                       "type": "fluid_count",
                       "compare_type": "and",
-                      "condition": {
+                      "condition":
+                      {
                         "first_signal": {"type": "virtual", "name": "signal-fluid-parameter"},
                         "constant": 0,
                         "comparator": "="
@@ -357,7 +368,8 @@
             },
             {
               "name": "refuel",
-              "conditions": [
+              "conditions":
+              [
                 {
                   "type": "fuel_item_count_all",
                   "compare_type": "and",
@@ -380,10 +392,12 @@
                   "condition": {"first_signal": {"name": "artillery-shell"}, "constant": 0, "comparator": ">"}
                 }
               ],
-              "targets": [
+              "targets":
+              [
                 {
                   "station": "refuel",
-                  "wait_conditions": [
+                  "wait_conditions":
+                  [
                     {
                       "type": "fuel_item_count_all",
                       "compare_type": "and",
@@ -401,11 +415,13 @@
             },
             {
               "name": "Depo",
-              "conditions": [
+              "conditions":
+              [
                 {"type": "empty", "compare_type": "and"},
                 {"type": "destination_full_or_no_path", "compare_type": "and"}
               ],
-              "targets": [
+              "targets":
+              [
                 {"station": "Depo", "wait_conditions": [{"type": "time", "compare_type": "and", "ticks": 300}]}
               ],
               "inside_interrupt": false
@@ -414,7 +430,8 @@
         }
       }
     ],
-    "stock_connections": [
+    "stock_connections":
+    [
       {"stock": 4, "back": 12},
       {"stock": 12, "front": 4, "back": 29},
       {"stock": 29, "front": 12, "back": 44},
@@ -432,17 +449,20 @@
     "parameters": [{"type": "id", "id": "parameter-0"}],
     "item": "blueprint",
     "label": "Input",
-    "flipped_variant": {
+    "flipped_variant":
+    {
       "snap-to-grid": {"x": 32, "y": 8},
       "absolute-snapping": true,
       "position-relative-to-grid": {"x": 64, "y": 64},
-      "icons": [
+      "icons":
+      [
         {"signal": {"name": "train-stop"}, "index": 1},
         {"signal": {"name": "pipe"}, "index": 2},
         {"signal": {"type": "virtual", "name": "signal-L"}, "index": 3},
         {"signal": {"type": "virtual", "name": "signal-I"}, "index": 4}
       ],
-      "entities": [
+      "entities":
+      [
         {
           "entity_number": 1,
           "name": "train-stop",
@@ -743,34 +763,42 @@
           "rail_layer": "elevated"
         }
       ],
-      "schedules": [
+      "schedules":
+      [
         {
           "locomotives": [4, 88, 118],
-          "schedule": {
+          "schedule":
+          {
             "records": [{"station": "Fluid input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
             "group": "Fluid train",
-            "interrupts": [
+            "interrupts":
+            [
               {
                 "name": "Deliver",
-                "conditions": [
+                "conditions":
+                [
                   {
                     "type": "fluid_count",
                     "compare_type": "and",
-                    "condition": {
+                    "condition":
+                    {
                       "first_signal": {"type": "virtual", "name": "signal-fluid-parameter"},
                       "constant": 0,
                       "comparator": ">"
                     }
                   }
                 ],
-                "targets": [
+                "targets":
+                [
                   {
                     "station": "[virtual-signal=signal-fluid-parameter]",
-                    "wait_conditions": [
+                    "wait_conditions":
+                    [
                       {
                         "type": "fluid_count",
                         "compare_type": "and",
-                        "condition": {
+                        "condition":
+                        {
                           "first_signal": {"type": "virtual", "name": "signal-fluid-parameter"},
                           "constant": 0,
                           "comparator": "="
@@ -783,7 +811,8 @@
               },
               {
                 "name": "refuel",
-                "conditions": [
+                "conditions":
+                [
                   {
                     "type": "fuel_item_count_all",
                     "compare_type": "and",
@@ -806,10 +835,12 @@
                     "condition": {"first_signal": {"name": "artillery-shell"}, "constant": 0, "comparator": ">"}
                   }
                 ],
-                "targets": [
+                "targets":
+                [
                   {
                     "station": "refuel",
-                    "wait_conditions": [
+                    "wait_conditions":
+                    [
                       {
                         "type": "fuel_item_count_all",
                         "compare_type": "and",
@@ -827,11 +858,13 @@
               },
               {
                 "name": "Depo",
-                "conditions": [
+                "conditions":
+                [
                   {"type": "empty", "compare_type": "and"},
                   {"type": "destination_full_or_no_path", "compare_type": "and"}
                 ],
-                "targets": [
+                "targets":
+                [
                   {"station": "Depo", "wait_conditions": [{"type": "time", "compare_type": "and", "ticks": 300}]}
                 ],
                 "inside_interrupt": false
@@ -841,31 +874,38 @@
         },
         {
           "locomotives": [74],
-          "schedule": {
+          "schedule":
+          {
             "records": [{"station": "Fluid input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
             "group": "Fluid train",
-            "interrupts": [
+            "interrupts":
+            [
               {
                 "name": "Deliver",
-                "conditions": [
+                "conditions":
+                [
                   {
                     "type": "fluid_count",
                     "compare_type": "and",
-                    "condition": {
+                    "condition":
+                    {
                       "first_signal": {"type": "virtual", "name": "signal-fluid-parameter"},
                       "constant": 0,
                       "comparator": ">"
                     }
                   }
                 ],
-                "targets": [
+                "targets":
+                [
                   {
                     "station": "[virtual-signal=signal-fluid-parameter]",
-                    "wait_conditions": [
+                    "wait_conditions":
+                    [
                       {
                         "type": "fluid_count",
                         "compare_type": "and",
-                        "condition": {
+                        "condition":
+                        {
                           "first_signal": {"type": "virtual", "name": "signal-fluid-parameter"},
                           "constant": 0,
                           "comparator": "="
@@ -878,7 +918,8 @@
               },
               {
                 "name": "refuel",
-                "conditions": [
+                "conditions":
+                [
                   {
                     "type": "fuel_item_count_all",
                     "compare_type": "and",
@@ -901,10 +942,12 @@
                     "condition": {"first_signal": {"name": "artillery-shell"}, "constant": 0, "comparator": ">"}
                   }
                 ],
-                "targets": [
+                "targets":
+                [
                   {
                     "station": "refuel",
-                    "wait_conditions": [
+                    "wait_conditions":
+                    [
                       {
                         "type": "fuel_item_count_all",
                         "compare_type": "and",
@@ -922,11 +965,13 @@
               },
               {
                 "name": "Depo",
-                "conditions": [
+                "conditions":
+                [
                   {"type": "empty", "compare_type": "and"},
                   {"type": "destination_full_or_no_path", "compare_type": "and"}
                 ],
-                "targets": [
+                "targets":
+                [
                   {"station": "Depo", "wait_conditions": [{"type": "time", "compare_type": "and", "ticks": 300}]}
                 ],
                 "inside_interrupt": false
@@ -935,7 +980,8 @@
           }
         }
       ],
-      "stock_connections": [
+      "stock_connections":
+      [
         {"stock": 101, "front": 106, "back": 97},
         {"stock": 111, "front": 118, "back": 106},
         {"stock": 106, "front": 111, "back": 101},

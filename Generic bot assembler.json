@@ -1,18 +1,22 @@
 {
   "index": 8,
   "id": 48,
-  "blueprint": {
-    "icons": [
+  "blueprint":
+  {
+    "icons":
+    [
       {"signal": {"name": "assembling-machine-3", "quality": "legendary"}, "index": 1},
       {"signal": {"name": "parameter-0"}, "index": 2}
     ],
-    "entities": [
+    "entities":
+    [
       {
         "entity_number": 1,
         "name": "bulk-inserter",
         "position": {"x": 21.5, "y": -232.5},
         "direction": 8,
-        "control_behavior": {
+        "control_behavior":
+        {
           "circuit_enabled": true,
           "circuit_condition": {"first_signal": {"name": "parameter-0"}, "constant": 99, "comparator": "<"},
           "stack_control_input_signal": null
@@ -30,11 +34,14 @@
         "entity_number": 4,
         "name": "requester-chest",
         "position": {"x": 22.5, "y": -233.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "parameter-1",
@@ -98,7 +105,8 @@
       }
     ],
     "wires": [[1, 1, 2, 1]],
-    "parameters": [
+    "parameters":
+    [
       {"type": "id", "id": "parameter-0"},
       {"type": "id", "id": "parameter-1", "ingredient-of": "parameter-0"},
       {"type": "number", "number": "1", "formula": "20 * p0_i1 / p0_t", "dependent": true},

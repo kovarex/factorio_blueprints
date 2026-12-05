@@ -1,14 +1,17 @@
 {
   "index": 1,
   "id": 25,
-  "blueprint": {
+  "blueprint":
+  {
     "snap-to-grid": {"x": 32, "y": 32},
     "absolute-snapping": true,
-    "icons": [
+    "icons":
+    [
       {"signal": {"name": "rail"}, "index": 1},
       {"signal": {"type": "virtual", "name": "shape-curve"}, "index": 2}
     ],
-    "entities": [
+    "entities":
+    [
       {"entity_number": 1, "name": "curved-rail-a", "position": {"x": 26, "y": 13}, "direction": 12},
       {"entity_number": 2, "name": "straight-rail", "position": {"x": 29, "y": 13}, "direction": 4},
       {"entity_number": 3, "name": "straight-rail", "position": {"x": 31, "y": 13}, "direction": 4},

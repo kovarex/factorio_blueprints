@@ -2,15 +2,18 @@
   "index": 0,
   "id": 1,
   "flipped_variant_id": 2,
-  "blueprint": {
+  "blueprint":
+  {
     "snap-to-grid": {"x": 32, "y": 32},
     "absolute-snapping": true,
-    "icons": [
+    "icons":
+    [
       {"signal": {"name": "rail-ramp"}, "index": 1},
       {"signal": {"name": "rail"}, "index": 2},
       {"signal": {"type": "virtual", "name": "signal-R"}, "index": 3}
     ],
-    "entities": [
+    "entities":
+    [
       {"entity_number": 1, "name": "rail-signal", "position": {"x": 11.5, "y": 0.5}},
       {"entity_number": 2, "name": "curved-rail-a", "position": {"x": 13, "y": 2}, "direction": 8},
       {"entity_number": 3, "name": "curved-rail-a", "position": {"x": 15, "y": 8}},
@@ -41,15 +44,18 @@
     ],
     "item": "blueprint",
     "label": "Connector",
-    "flipped_variant": {
+    "flipped_variant":
+    {
       "snap-to-grid": {"x": 32, "y": 32},
       "absolute-snapping": true,
-      "icons": [
+      "icons":
+      [
         {"signal": {"name": "rail"}, "index": 1},
         {"signal": {"name": "rail-ramp"}, "index": 2},
         {"signal": {"type": "virtual", "name": "signal-L"}, "index": 3}
       ],
-      "entities": [
+      "entities":
+      [
         {"entity_number": 1, "name": "straight-rail", "position": {"x": 13, "y": 1}},
         {"entity_number": 2, "name": "straight-rail", "position": {"x": 19, "y": 1}},
         {"entity_number": 3, "name": "rail-signal", "position": {"x": 20.5, "y": 0.5}, "direction": 8},

@@ -1,14 +1,17 @@
 {
   "index": 4,
   "id": 39,
-  "blueprint": {
-    "icons": [
+  "blueprint":
+  {
+    "icons":
+    [
       {"signal": {"type": "quality", "name": "legendary"}, "index": 1},
       {"signal": {"type": "quality", "name": "legendary"}, "index": 2},
       {"signal": {"name": "electromagnetic-plant"}, "index": 3},
       {"signal": {"type": "virtual", "name": "signal-2"}, "index": 4}
     ],
-    "entities": [
+    "entities":
+    [
       {"entity_number": 1, "name": "stone-wall", "position": {"x": 793.5, "y": 3035.5}},
       {"entity_number": 2, "name": "stone-wall", "position": {"x": 795.5, "y": 3035.5}},
       {"entity_number": 3, "name": "stone-wall", "position": {"x": 794.5, "y": 3035.5}},
@@ -153,11 +156,14 @@
         "quality": "legendary",
         "recipe": "parameter-0",
         "recipe_quality": "normal",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -338,11 +344,14 @@
         "quality": "legendary",
         "recipe": "parameter-0",
         "recipe_quality": "normal",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -438,11 +447,14 @@
         "quality": "legendary",
         "recipe": "parameter-0",
         "recipe_quality": "normal",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -546,11 +558,14 @@
         "quality": "legendary",
         "recipe": "parameter-0",
         "recipe_quality": "normal",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -701,11 +716,14 @@
         "quality": "legendary",
         "recipe": "parameter-0",
         "recipe_quality": "uncommon",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -875,11 +893,14 @@
         "quality": "legendary",
         "recipe": "parameter-0",
         "recipe_quality": "uncommon",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -988,11 +1009,14 @@
         "quality": "legendary",
         "recipe": "parameter-0",
         "recipe_quality": "uncommon",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1087,11 +1111,14 @@
         "quality": "legendary",
         "recipe": "parameter-0",
         "recipe_quality": "uncommon",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1191,11 +1218,14 @@
         "position": {"x": 798, "y": 3070},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1261,11 +1291,14 @@
         "quality": "legendary",
         "recipe": "parameter-0",
         "recipe_quality": "rare",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1300,11 +1333,14 @@
         "position": {"x": 798, "y": 3072},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1357,11 +1393,14 @@
         "position": {"x": 798, "y": 3074},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1427,11 +1466,14 @@
         "quality": "legendary",
         "recipe": "parameter-0",
         "recipe_quality": "epic",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1458,11 +1500,14 @@
         "position": {"x": 798, "y": 3076},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1521,11 +1566,14 @@
         "position": {"x": 798, "y": 3078},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1562,11 +1610,14 @@
         "quality": "legendary",
         "recipe": "parameter-0",
         "recipe_quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1599,11 +1650,14 @@
         "position": {"x": 798, "y": 3080},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1644,11 +1698,14 @@
         "position": {"x": 798, "y": 3082},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1691,11 +1748,14 @@
         "position": {"x": 798, "y": 3084},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1761,11 +1821,14 @@
         "position": {"x": 798, "y": 3086},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1794,9 +1857,11 @@
         "name": "stack-inserter",
         "position": {"x": 807.5, "y": 3087.5},
         "direction": 4,
-        "control_behavior": {
+        "control_behavior":
+        {
           "circuit_enabled": true,
-          "circuit_condition": {
+          "circuit_condition":
+          {
             "first_signal": {"type": "virtual", "name": "signal-check"},
             "constant": 1,
             "comparator": "="
@@ -1810,19 +1875,24 @@
         "entity_number": 560,
         "name": "requester-chest",
         "position": {"x": 808.5, "y": 3087.5},
-        "control_behavior": {
+        "control_behavior":
+        {
           "circuit_condition_enabled": true,
-          "circuit_condition": {
+          "circuit_condition":
+          {
             "first_signal": {"name": "parameter-0", "quality": "legendary"},
             "constant": 200,
             "comparator": "<"
           }
         },
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "parameter-0",
@@ -1865,9 +1935,11 @@
         "name": "stack-inserter",
         "position": {"x": 808.5, "y": 3086.5},
         "direction": 8,
-        "control_behavior": {
+        "control_behavior":
+        {
           "circuit_enabled": true,
-          "circuit_condition": {
+          "circuit_condition":
+          {
             "first_signal": {"type": "virtual", "name": "signal-check"},
             "constant": 1,
             "comparator": "="
@@ -1883,8 +1955,10 @@
         "name": "arithmetic-combinator",
         "position": {"x": 809.5, "y": 3087},
         "direction": 8,
-        "control_behavior": {
-          "arithmetic_conditions": {
+        "control_behavior":
+        {
+          "arithmetic_conditions":
+          {
             "first_signal": {"type": "virtual", "name": "signal-each"},
             "second_constant": 1,
             "operation": "*",
@@ -1915,11 +1989,14 @@
         "position": {"x": 798, "y": 3088},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1959,8 +2036,10 @@
         "name": "decider-combinator",
         "position": {"x": 809.5, "y": 3089},
         "direction": 8,
-        "control_behavior": {
-          "decider_conditions": {
+        "control_behavior":
+        {
+          "decider_conditions":
+          {
             "conditions": [{"first_signal": {"type": "virtual", "name": "signal-X"}, "constant": 250}],
             "outputs": [{"signal": {"type": "virtual", "name": "signal-check"}, "copy_count_from_input": false}],
             "else_outputs": []
@@ -1972,16 +2051,19 @@
         "entity_number": 589,
         "name": "bulk-inserter",
         "position": {"x": 808.5, "y": 3088.5},
-        "control_behavior": {
+        "control_behavior":
+        {
           "circuit_enabled": true,
-          "circuit_condition": {
+          "circuit_condition":
+          {
             "first_signal": {"type": "virtual", "name": "signal-check"},
             "constant": 1,
             "comparator": "="
           }
         },
         "quality": "legendary",
-        "filters": [
+        "filters":
+        [
           {"index": 1, "name": "parameter-0", "quality": "rare", "comparator": "="},
           {"index": 2, "name": "parameter-0", "quality": "epic", "comparator": "="}
         ],
@@ -2010,11 +2092,14 @@
         "position": {"x": 798, "y": 3090},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -2042,7 +2127,8 @@
       {"entity_number": 618, "name": "stone-wall", "position": {"x": 813.5, "y": 3090.5}},
       {"entity_number": 619, "name": "stone-wall", "position": {"x": 812.5, "y": 3091.5}}
     ],
-    "wires": [
+    "wires":
+    [
       [137, 5, 304, 5],
       [304, 5, 580, 5],
       [535, 1, 562, 1],
@@ -2055,7 +2141,8 @@
       [562, 3, 587, 1],
       [587, 3, 589, 1]
     ],
-    "parameters": [
+    "parameters":
+    [
       {"type": "id", "name": "The desired item", "id": "parameter-0"},
       {"type": "id", "id": "parameter-1", "ingredient-of": "parameter-0"},
       {"type": "id", "id": "parameter-2", "ingredient-of": "parameter-0"},

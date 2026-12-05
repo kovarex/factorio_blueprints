@@ -1,11 +1,13 @@
 {
   "index": 0,
   "id": 30,
-  "blueprint": {
+  "blueprint":
+  {
     "snap-to-grid": {"x": 32, "y": 32},
     "absolute-snapping": true,
     "icons": [{"signal": {"name": "rail-ramp"}, "index": 1}, {"signal": {"name": "rail"}, "index": 2}],
-    "entities": [
+    "entities":
+    [
       {"entity_number": 1, "name": "elevated-straight-rail", "position": {"x": 13, "y": 1}},
       {"entity_number": 2, "name": "rail-support", "position": {"x": 13, "y": 0}},
       {"entity_number": 3, "name": "elevated-straight-rail", "position": {"x": 19, "y": 1}},

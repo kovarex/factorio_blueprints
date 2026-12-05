@@ -1,12 +1,15 @@
 {
   "index": 7,
   "id": 40,
-  "blueprint": {
-    "icons": [
+  "blueprint":
+  {
+    "icons":
+    [
       {"signal": {"name": "turbo-transport-belt"}, "index": 1},
       {"signal": {"name": "turbo-splitter"}, "index": 2}
     ],
-    "entities": [
+    "entities":
+    [
       {"entity_number": 1, "name": "turbo-splitter", "position": {"x": 72, "y": -282.5}, "direction": 8},
       {"entity_number": 2, "name": "turbo-splitter", "position": {"x": 74, "y": -282.5}, "direction": 8},
       {"entity_number": 3, "name": "turbo-transport-belt", "position": {"x": 71.5, "y": -280.5}, "direction": 8},

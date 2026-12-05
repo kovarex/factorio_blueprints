@@ -1,12 +1,15 @@
 {
   "index": 2,
   "id": 54,
-  "blueprint": {
-    "icons": [
+  "blueprint":
+  {
+    "icons":
+    [
       {"signal": {"name": "artillery-wagon"}, "index": 1},
       {"signal": {"type": "virtual", "name": "signal-everything"}, "index": 2}
     ],
-    "entities": [
+    "entities":
+    [
       {
         "entity_number": 1,
         "name": "locomotive",
@@ -14,7 +17,8 @@
         "enable_logistics_while_moving": false,
         "orientation": 0,
         "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "nuclear-fuel"},
             "items": {"in_inventory": [{"inventory": 1, "stack": 1}, {"inventory": 1, "stack": 2}]}
@@ -27,11 +31,14 @@
         "entity_number": 4,
         "name": "requester-chest",
         "position": {"x": -143.5, "y": 9.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "nuclear-fuel",
@@ -51,11 +58,14 @@
         "entity_number": 7,
         "name": "requester-chest",
         "position": {"x": -143.5, "y": 13.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "artillery-shell",
@@ -75,11 +85,14 @@
         "entity_number": 10,
         "name": "requester-chest",
         "position": {"x": -143.5, "y": 14.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "artillery-shell",
@@ -99,11 +112,14 @@
         "entity_number": 13,
         "name": "requester-chest",
         "position": {"x": -143.5, "y": 15.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "artillery-shell",
@@ -134,11 +150,14 @@
         "entity_number": 20,
         "name": "requester-chest",
         "position": {"x": -143.5, "y": 21.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "artillery-shell",
@@ -156,11 +175,14 @@
         "entity_number": 21,
         "name": "requester-chest",
         "position": {"x": -143.5, "y": 20.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "artillery-shell",
@@ -188,11 +210,14 @@
         "entity_number": 25,
         "name": "requester-chest",
         "position": {"x": -143.5, "y": 22.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "artillery-shell",
@@ -213,11 +238,14 @@
         "entity_number": 29,
         "name": "requester-chest",
         "position": {"x": -143.5, "y": 27.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "artillery-shell",
@@ -244,11 +272,14 @@
         "entity_number": 32,
         "name": "requester-chest",
         "position": {"x": -143.5, "y": 29.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "artillery-shell",
@@ -268,11 +299,14 @@
         "entity_number": 35,
         "name": "requester-chest",
         "position": {"x": -143.5, "y": 28.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "artillery-shell",
@@ -294,11 +328,14 @@
         "entity_number": 40,
         "name": "requester-chest",
         "position": {"x": -143.5, "y": 35.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "artillery-shell",
@@ -317,11 +354,14 @@
         "entity_number": 42,
         "name": "requester-chest",
         "position": {"x": -143.5, "y": 34.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "artillery-shell",
@@ -348,11 +388,14 @@
         "entity_number": 45,
         "name": "requester-chest",
         "position": {"x": -143.5, "y": 36.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "artillery-shell",
@@ -374,11 +417,14 @@
         "entity_number": 50,
         "name": "requester-chest",
         "position": {"x": -143.5, "y": 41.5},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "nuclear-fuel",
@@ -399,7 +445,8 @@
         "enable_logistics_while_moving": false,
         "orientation": 0.5,
         "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "nuclear-fuel"},
             "items": {"in_inventory": [{"inventory": 1, "stack": 1}, {"inventory": 1, "stack": 2}]}
@@ -414,7 +461,8 @@
         "name": "train-stop",
         "position": {"x": -143, "y": 45},
         "direction": 8,
-        "control_behavior": {
+        "control_behavior":
+        {
           "read_from_train": true,
           "read_stopped_train": true,
           "train_stopped_signal": {"type": "virtual", "name": "signal-T"}
@@ -424,11 +472,14 @@
       },
       {"entity_number": 56, "name": "straight-rail", "position": {"x": -141, "y": 45}}
     ],
-    "schedules": [
+    "schedules":
+    [
       {
         "locomotives": [1, 51],
-        "schedule": {
-          "records": [
+        "schedule":
+        {
+          "records":
+          [
             {
               "station": "[item=artillery-wagon] resupply",
               "wait_conditions": [{"type": "full", "compare_type": "and"}]
@@ -442,7 +493,8 @@
         }
       }
     ],
-    "stock_connections": [
+    "stock_connections":
+    [
       {"stock": 1, "back": 14},
       {"stock": 14, "front": 22, "back": 1},
       {"stock": 22, "front": 30, "back": 14},

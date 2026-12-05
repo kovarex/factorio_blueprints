@@ -2,17 +2,20 @@
   "index": 1,
   "id": 3,
   "flipped_variant_id": 4,
-  "blueprint": {
+  "blueprint":
+  {
     "snap-to-grid": {"x": 32, "y": 8},
     "absolute-snapping": true,
     "position-relative-to-grid": {"x": 96, "y": 0},
-    "icons": [
+    "icons":
+    [
       {"signal": {"name": "train-stop"}, "index": 1},
       {"signal": {"type": "virtual", "name": "signal-R"}, "index": 2},
       {"signal": {"type": "virtual", "name": "signal-D"}, "index": 3},
       {"signal": {"type": "virtual", "name": "signal-E"}, "index": 4}
     ],
-    "entities": [
+    "entities":
+    [
       {"entity_number": 1, "name": "curved-rail-a", "position": {"x": 56, "y": 21}, "direction": 4},
       {"entity_number": 2, "name": "straight-rail", "position": {"x": 53, "y": 21}, "direction": 4},
       {"entity_number": 3, "name": "straight-rail", "position": {"x": 51, "y": 21}, "direction": 4},
@@ -103,17 +106,20 @@
     ],
     "item": "blueprint",
     "label": "Depo",
-    "flipped_variant": {
+    "flipped_variant":
+    {
       "snap-to-grid": {"x": 32, "y": 8},
       "absolute-snapping": true,
       "position-relative-to-grid": {"x": 32, "y": 32},
-      "icons": [
+      "icons":
+      [
         {"signal": {"name": "train-stop"}, "index": 1},
         {"signal": {"type": "virtual", "name": "signal-D"}, "index": 2},
         {"signal": {"type": "virtual", "name": "signal-E"}, "index": 3},
         {"signal": {"type": "virtual", "name": "signal-P"}, "index": 4}
       ],
-      "entities": [
+      "entities":
+      [
         {"entity_number": 1, "name": "elevated-straight-rail", "position": {"x": 17, "y": -3}},
         {"entity_number": 2, "name": "elevated-straight-rail", "position": {"x": 17, "y": -1}},
         {"entity_number": 3, "name": "straight-rail", "position": {"x": 13, "y": 1}},

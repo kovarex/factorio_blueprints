@@ -1,10 +1,12 @@
 {
   "index": 11,
   "id": 67,
-  "blueprint_book": {
+  "blueprint_book":
+  {
     "item": "blueprint-book",
     "label": "Trains",
-    "icons": [
+    "icons":
+    [
       {"signal": {"name": "locomotive"}, "index": 1},
       {"signal": {"name": "locomotive"}, "index": 2},
       {"signal": {"name": "locomotive"}, "index": 3},

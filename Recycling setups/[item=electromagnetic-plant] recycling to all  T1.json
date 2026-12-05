@@ -1,14 +1,17 @@
 {
   "index": 2,
   "id": 37,
-  "blueprint": {
-    "icons": [
+  "blueprint":
+  {
+    "icons":
+    [
       {"signal": {"type": "quality", "name": "legendary"}, "index": 1},
       {"signal": {"type": "quality", "name": "epic"}, "index": 2},
       {"signal": {"name": "electromagnetic-plant"}, "index": 3},
       {"signal": {"type": "virtual", "name": "signal-1"}, "index": 4}
     ],
-    "entities": [
+    "entities":
+    [
       {"entity_number": 1, "name": "stone-wall", "position": {"x": -288.5, "y": -320.5}},
       {"entity_number": 2, "name": "stone-wall", "position": {"x": -288.5, "y": -321.5}},
       {"entity_number": 3, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -320.5}, "direction": 4},
@@ -183,11 +186,14 @@
         "quality": "legendary",
         "recipe": "parameter-0",
         "recipe_quality": "normal",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -358,11 +364,14 @@
         "quality": "legendary",
         "recipe": "parameter-0",
         "recipe_quality": "normal",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -455,11 +464,14 @@
         "quality": "legendary",
         "recipe": "parameter-0",
         "recipe_quality": "normal",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -560,11 +572,14 @@
         "quality": "legendary",
         "recipe": "parameter-0",
         "recipe_quality": "normal",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -694,11 +709,14 @@
         "quality": "legendary",
         "recipe": "parameter-0",
         "recipe_quality": "uncommon",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -742,11 +760,14 @@
         "position": {"x": -284, "y": -299},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -812,11 +833,14 @@
         "position": {"x": -284, "y": -297},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -883,11 +907,14 @@
         "quality": "legendary",
         "recipe": "parameter-0",
         "recipe_quality": "rare",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -914,11 +941,14 @@
         "position": {"x": -284, "y": -295},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -970,11 +1000,14 @@
         "position": {"x": -284, "y": -293},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1041,11 +1074,14 @@
         "quality": "legendary",
         "recipe": "parameter-0",
         "recipe_quality": "epic",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1079,11 +1115,14 @@
         "position": {"x": -284, "y": -291},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1119,11 +1158,14 @@
         "position": {"x": -284, "y": -289},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1166,11 +1208,14 @@
         "quality": "legendary",
         "recipe": "parameter-0",
         "recipe_quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1195,11 +1240,14 @@
         "position": {"x": -284, "y": -287},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1234,11 +1282,14 @@
         "position": {"x": -284, "y": -285},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1288,11 +1339,14 @@
         "position": {"x": -284, "y": -283},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1374,11 +1428,14 @@
         "position": {"x": -284, "y": -281},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1408,19 +1465,24 @@
         "entity_number": 428,
         "name": "buffer-chest",
         "position": {"x": -279.5, "y": -280.5},
-        "control_behavior": {
+        "control_behavior":
+        {
           "circuit_condition_enabled": false,
-          "circuit_condition": {
+          "circuit_condition":
+          {
             "first_signal": {"type": "virtual", "name": "signal-X"},
             "constant": 40,
             "comparator": "<"
           }
         },
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "parameter-0",
@@ -1439,9 +1501,12 @@
         "name": "decider-combinator",
         "position": {"x": -278.5, "y": -281},
         "direction": 8,
-        "control_behavior": {
-          "decider_conditions": {
-            "conditions": [
+        "control_behavior":
+        {
+          "decider_conditions":
+          {
+            "conditions":
+            [
               {"first_signal": {"type": "virtual", "name": "signal-X"}, "constant": 160},
               {"first_signal": {"name": "parameter-0"}, "constant": 212, "comparator": ">", "compare_type": "and"}
             ],
@@ -1461,19 +1526,24 @@
         "entity_number": 431,
         "name": "buffer-chest",
         "position": {"x": -277.5, "y": -280.5},
-        "control_behavior": {
+        "control_behavior":
+        {
           "circuit_condition_enabled": false,
-          "circuit_condition": {
+          "circuit_condition":
+          {
             "first_signal": {"type": "virtual", "name": "signal-X"},
             "constant": 40,
             "comparator": "<"
           }
         },
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "parameter-0",
@@ -1492,9 +1562,12 @@
         "name": "decider-combinator",
         "position": {"x": -276.5, "y": -281},
         "direction": 8,
-        "control_behavior": {
-          "decider_conditions": {
-            "conditions": [
+        "control_behavior":
+        {
+          "decider_conditions":
+          {
+            "conditions":
+            [
               {"first_signal": {"type": "virtual", "name": "signal-X"}, "constant": 190},
               {
                 "first_signal": {"name": "parameter-0", "quality": "uncommon"},
@@ -1519,19 +1592,24 @@
         "entity_number": 434,
         "name": "buffer-chest",
         "position": {"x": -275.5, "y": -280.5},
-        "control_behavior": {
+        "control_behavior":
+        {
           "circuit_condition_enabled": false,
-          "circuit_condition": {
+          "circuit_condition":
+          {
             "first_signal": {"type": "virtual", "name": "signal-X"},
             "constant": 40,
             "comparator": "<"
           }
         },
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "parameter-0",
@@ -1550,9 +1628,12 @@
         "name": "decider-combinator",
         "position": {"x": -274.5, "y": -281},
         "direction": 8,
-        "control_behavior": {
-          "decider_conditions": {
-            "conditions": [
+        "control_behavior":
+        {
+          "decider_conditions":
+          {
+            "conditions":
+            [
               {"first_signal": {"type": "virtual", "name": "signal-X"}, "constant": 220},
               {
                 "first_signal": {"name": "parameter-0", "quality": "rare"},
@@ -1570,7 +1651,8 @@
         "entity_number": 436,
         "name": "bulk-inserter",
         "position": {"x": -273.5, "y": -281.5},
-        "control_behavior": {
+        "control_behavior":
+        {
           "circuit_enabled": true,
           "circuit_condition": {"comparator": ">"},
           "stack_control_input_signal": null
@@ -1582,9 +1664,12 @@
         "name": "decider-combinator",
         "position": {"x": -272.5, "y": -281},
         "direction": 8,
-        "control_behavior": {
-          "decider_conditions": {
-            "conditions": [
+        "control_behavior":
+        {
+          "decider_conditions":
+          {
+            "conditions":
+            [
               {"first_signal": {"type": "virtual", "name": "signal-X"}, "constant": 250},
               {
                 "first_signal": {"name": "parameter-0", "quality": "epic"},
@@ -1603,11 +1688,14 @@
         "name": "buffer-chest",
         "position": {"x": -273.5, "y": -280.5},
         "control_behavior": {"circuit_condition_enabled": false, "circuit_condition": {"comparator": ">"}},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "parameter-0",
@@ -1625,9 +1713,11 @@
         "entity_number": 439,
         "name": "bulk-inserter",
         "position": {"x": -271.5, "y": -281.5},
-        "control_behavior": {
+        "control_behavior":
+        {
           "circuit_enabled": true,
-          "circuit_condition": {
+          "circuit_condition":
+          {
             "first_signal": {"name": "parameter-0", "quality": "legendary"},
             "constant": 200,
             "comparator": "<"
@@ -1642,11 +1732,14 @@
         "name": "buffer-chest",
         "position": {"x": -271.5, "y": -280.5},
         "control_behavior": {"circuit_condition_enabled": false},
-        "request_filters": {
-          "sections": [
+        "request_filters":
+        {
+          "sections":
+          [
             {
               "index": 1,
-              "filters": [
+              "filters":
+              [
                 {
                   "index": 1,
                   "name": "parameter-0",
@@ -1667,8 +1760,10 @@
         "name": "arithmetic-combinator",
         "position": {"x": -269.5, "y": -282},
         "direction": 8,
-        "control_behavior": {
-          "arithmetic_conditions": {
+        "control_behavior":
+        {
+          "arithmetic_conditions":
+          {
             "first_signal": {"type": "virtual", "name": "signal-each"},
             "second_constant": 1,
             "operation": "*",
@@ -1686,11 +1781,14 @@
         "position": {"x": -284, "y": -279},
         "direction": 12,
         "quality": "legendary",
-        "items": [
+        "items":
+        [
           {
             "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items": {
-              "in_inventory": [
+            "items":
+            {
+              "in_inventory":
+              [
                 {"inventory": 4, "stack": 0},
                 {"inventory": 4, "stack": 1},
                 {"inventory": 4, "stack": 2},
@@ -1715,9 +1813,11 @@
         "entity_number": 455,
         "name": "stack-inserter",
         "position": {"x": -279.5, "y": -279.5},
-        "control_behavior": {
+        "control_behavior":
+        {
           "circuit_enabled": true,
-          "circuit_condition": {
+          "circuit_condition":
+          {
             "first_signal": {"type": "virtual", "name": "signal-check"},
             "constant": 1,
             "comparator": "="
@@ -1730,9 +1830,11 @@
         "entity_number": 456,
         "name": "stack-inserter",
         "position": {"x": -277.5, "y": -279.5},
-        "control_behavior": {
+        "control_behavior":
+        {
           "circuit_enabled": true,
-          "circuit_condition": {
+          "circuit_condition":
+          {
             "first_signal": {"type": "virtual", "name": "signal-check"},
             "constant": 1,
             "comparator": "="
@@ -1748,9 +1850,11 @@
         "entity_number": 460,
         "name": "stack-inserter",
         "position": {"x": -275.5, "y": -279.5},
-        "control_behavior": {
+        "control_behavior":
+        {
           "circuit_enabled": true,
-          "circuit_condition": {
+          "circuit_condition":
+          {
             "first_signal": {"type": "virtual", "name": "signal-check"},
             "constant": 1,
             "comparator": "="
@@ -1764,9 +1868,11 @@
         "entity_number": 462,
         "name": "stack-inserter",
         "position": {"x": -273.5, "y": -279.5},
-        "control_behavior": {
+        "control_behavior":
+        {
           "circuit_enabled": true,
-          "circuit_condition": {
+          "circuit_condition":
+          {
             "first_signal": {"type": "virtual", "name": "signal-check"},
             "constant": 1,
             "comparator": "="
@@ -1807,7 +1913,8 @@
       {"entity_number": 486, "name": "stone-wall", "position": {"x": -268.5, "y": -277.5}},
       {"entity_number": 487, "name": "stone-wall", "position": {"x": -269.5, "y": -277.5}}
     ],
-    "wires": [
+    "wires":
+    [
       [187, 5, 384, 5],
       [416, 1, 444, 1],
       [428, 1, 429, 1],
@@ -1825,7 +1932,8 @@
       [439, 1, 441, 1],
       [444, 1, 464, 1]
     ],
-    "parameters": [
+    "parameters":
+    [
       {"type": "id", "name": "The desired item", "id": "parameter-0"},
       {"type": "id", "id": "parameter-1", "ingredient-of": "parameter-0"},
       {"type": "id", "id": "parameter-2", "ingredient-of": "parameter-0"},

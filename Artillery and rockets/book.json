@@ -1,7 +1,8 @@
 {
   "index": 5,
   "id": 59,
-  "blueprint_book": {
+  "blueprint_book":
+  {
     "item": "blueprint-book",
     "label": "Artillery and rockets",
     "icons": [{"signal": {"name": "artillery-wagon"}, "index": 1}, {"signal": {"name": "rocket-turret"}, "index": 2}],

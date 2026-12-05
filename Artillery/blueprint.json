@@ -1,16 +1,19 @@
 {
   "index": 1,
   "id": 53,
-  "blueprint": {
+  "blueprint":
+  {
     "snap-to-grid": {"x": 32, "y": 32},
     "absolute-snapping": true,
-    "icons": [
+    "icons":
+    [
       {"signal": {"name": "locomotive"}, "index": 1},
       {"signal": {"name": "cargo-wagon"}, "index": 2},
       {"signal": {"name": "stone-wall"}, "index": 3},
       {"signal": {"name": "laser-turret"}, "index": 4}
     ],
-    "entities": [
+    "entities":
+    [
       {"entity_number": 1, "name": "stone-wall", "position": {"x": 0.5, "y": 5.5}},
       {"entity_number": 2, "name": "stone-wall", "position": {"x": 0.5, "y": 6.5}},
       {"entity_number": 3, "name": "stone-wall", "position": {"x": 0.5, "y": 7.5}},
@@ -434,7 +437,8 @@
         "entity_number": 414,
         "name": "roboport",
         "position": {"x": 51, "y": 16},
-        "control_behavior": {
+        "control_behavior":
+        {
           "read_items_mode": 0,
           "read_robot_stats": true,
           "available_logistic_output_signal": null,
@@ -469,7 +473,8 @@
         "name": "bulk-inserter",
         "position": {"x": 53.5, "y": 16.5},
         "direction": 4,
-        "control_behavior": {
+        "control_behavior":
+        {
           "circuit_enabled": true,
           "circuit_condition": {"first_signal": {"name": "construction-robot"}, "constant": 50, "comparator": "<"},
           "stack_control_input_signal": null
@@ -496,7 +501,8 @@
         "direction": 8,
         "control_behavior": {"circuit_set_filters": true, "stack_control_input_signal": null},
         "quality": "legendary",
-        "filters": [
+        "filters":
+        [
           {"index": 1, "name": "bulk-inserter", "quality": "legendary", "comparator": "="},
           {"index": 2, "name": "big-electric-pole", "quality": "normal", "comparator": "="},
           {"index": 3, "name": "substation", "quality": "legendary", "comparator": "="},
@@ -535,8 +541,10 @@
         "name": "arithmetic-combinator",
         "position": {"x": 56, "y": 15.5},
         "direction": 4,
-        "control_behavior": {
-          "arithmetic_conditions": {
+        "control_behavior":
+        {
+          "arithmetic_conditions":
+          {
             "first_signal": {"type": "virtual", "name": "signal-each"},
             "second_constant": -2,
             "operation": "*",
@@ -549,8 +557,10 @@
         "name": "arithmetic-combinator",
         "position": {"x": 56, "y": 16.5},
         "direction": 4,
-        "control_behavior": {
-          "arithmetic_conditions": {
+        "control_behavior":
+        {
+          "arithmetic_conditions":
+          {
             "first_signal": {"type": "virtual", "name": "signal-each"},
             "second_constant": -1,
             "operation": "*",
@@ -565,12 +575,16 @@
         "name": "constant-combinator",
         "position": {"x": 56.5, "y": 17.5},
         "direction": 4,
-        "control_behavior": {
-          "sections": {
-            "sections": [
+        "control_behavior":
+        {
+          "sections":
+          {
+            "sections":
+            [
               {
                 "index": 1,
-                "filters": [
+                "filters":
+                [
                   {
                     "index": 1,
                     "name": "laser-turret",
@@ -763,9 +777,12 @@
         "name": "decider-combinator",
         "position": {"x": 58, "y": 15.5},
         "direction": 4,
-        "control_behavior": {
-          "decider_conditions": {
-            "conditions": [
+        "control_behavior":
+        {
+          "decider_conditions":
+          {
+            "conditions":
+            [
               {
                 "first_signal": {"type": "virtual", "name": "signal-everything"},
                 "comparator": "≤",
@@ -788,8 +805,10 @@
         "name": "decider-combinator",
         "position": {"x": 58, "y": 16.5},
         "direction": 4,
-        "control_behavior": {
-          "decider_conditions": {
+        "control_behavior":
+        {
+          "decider_conditions":
+          {
             "conditions": [{"first_signal": {"type": "virtual", "name": "signal-anything"}, "comparator": ">"}],
             "outputs": [{"signal": {"type": "virtual", "name": "signal-check"}, "copy_count_from_input": false}],
             "else_outputs": []
@@ -849,9 +868,11 @@
         "name": "train-stop",
         "position": {"x": 63, "y": 15},
         "direction": 4,
-        "control_behavior": {
+        "control_behavior":
+        {
           "circuit_enabled": true,
-          "circuit_condition": {
+          "circuit_condition":
+          {
             "first_signal": {"type": "virtual", "name": "signal-check"},
             "constant": 1,
             "comparator": "="
@@ -869,9 +890,11 @@
         "name": "train-stop",
         "position": {"x": 63, "y": 21},
         "direction": 4,
-        "control_behavior": {
+        "control_behavior":
+        {
           "circuit_enabled": true,
-          "circuit_condition": {
+          "circuit_condition":
+          {
             "first_signal": {"type": "virtual", "name": "signal-check"},
             "constant": 1,
             "comparator": "="
@@ -973,7 +996,8 @@
       {"entity_number": 611, "name": "stone-wall", "position": {"x": 69.5, "y": 25.5}},
       {"entity_number": 612, "name": "stone-wall", "position": {"x": 69.5, "y": 26.5}}
     ],
-    "wires": [
+    "wires":
+    [
       [86, 5, 158, 5],
       [158, 5, 226, 5],
       [158, 5, 390, 5],

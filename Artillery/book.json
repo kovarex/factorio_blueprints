@@ -1,7 +1,8 @@
 {
   "index": 4,
   "id": 51,
-  "blueprint_book": {
+  "blueprint_book":
+  {
     "item": "blueprint-book",
     "label": "Artillery",
     "icons": [{"signal": {"name": "artillery-wagon"}, "index": 1}],

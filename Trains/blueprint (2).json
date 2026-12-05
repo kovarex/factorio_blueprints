@@ -1,9 +1,11 @@
 {
   "index": 2,
   "id": 70,
-  "blueprint": {
+  "blueprint":
+  {
     "icons": [{"signal": {"name": "locomotive"}, "index": 1}, {"signal": {"name": "fluid-wagon"}, "index": 2}],
-    "entities": [
+    "entities":
+    [
       {
         "entity_number": 1,
         "name": "locomotive",
@@ -49,16 +51,20 @@
         "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
       }
     ],
-    "schedules": [
+    "schedules":
+    [
       {
         "locomotives": [1, 6],
-        "schedule": {
+        "schedule":
+        {
           "records": [{"station": "fluid input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
           "group": "fluid trains",
-          "interrupts": [
+          "interrupts":
+          [
             {
               "name": "refuel",
-              "conditions": [
+              "conditions":
+              [
                 {
                   "type": "fuel_item_count_all",
                   "compare_type": "and",
@@ -71,10 +77,12 @@
                 },
                 {"type": "empty", "compare_type": "and"}
               ],
-              "targets": [
+              "targets":
+              [
                 {
                   "station": "refuel",
-                  "wait_conditions": [
+                  "wait_conditions":
+                  [
                     {
                       "type": "fuel_item_count_all",
                       "compare_type": "and",
@@ -87,25 +95,30 @@
             },
             {
               "name": "[fluid=crude-oil] processing",
-              "conditions": [
+              "conditions":
+              [
                 {
                   "type": "fluid_count",
                   "compare_type": "and",
-                  "condition": {
+                  "condition":
+                  {
                     "first_signal": {"type": "fluid", "name": "crude-oil"},
                     "constant": 0,
                     "comparator": ">"
                   }
                 }
               ],
-              "targets": [
+              "targets":
+              [
                 {
                   "station": "[fluid=crude-oil] processing",
-                  "wait_conditions": [
+                  "wait_conditions":
+                  [
                     {
                       "type": "fluid_count",
                       "compare_type": "and",
-                      "condition": {
+                      "condition":
+                      {
                         "first_signal": {"type": "fluid", "name": "crude-oil"},
                         "constant": 0,
                         "comparator": "="
@@ -118,21 +131,25 @@
             },
             {
               "name": "[fluid=water] processing",
-              "conditions": [
+              "conditions":
+              [
                 {
                   "type": "fluid_count",
                   "compare_type": "and",
                   "condition": {"first_signal": {"type": "fluid", "name": "water"}, "constant": 0, "comparator": ">"}
                 }
               ],
-              "targets": [
+              "targets":
+              [
                 {
                   "station": "[fluid=water] processing",
-                  "wait_conditions": [
+                  "wait_conditions":
+                  [
                     {
                       "type": "fluid_count",
                       "compare_type": "and",
-                      "condition": {
+                      "condition":
+                      {
                         "first_signal": {"type": "fluid", "name": "water"},
                         "constant": 0,
                         "comparator": "="
@@ -145,25 +162,30 @@
             },
             {
               "name": "[fluid=petroleum-gas] processing",
-              "conditions": [
+              "conditions":
+              [
                 {
                   "type": "fluid_count",
                   "compare_type": "and",
-                  "condition": {
+                  "condition":
+                  {
                     "first_signal": {"type": "fluid", "name": "petroleum-gas"},
                     "constant": 0,
                     "comparator": ">"
                   }
                 }
               ],
-              "targets": [
+              "targets":
+              [
                 {
                   "station": "[fluid=petroleum-gas] processing",
-                  "wait_conditions": [
+                  "wait_conditions":
+                  [
                     {
                       "type": "fluid_count",
                       "compare_type": "and",
-                      "condition": {
+                      "condition":
+                      {
                         "first_signal": {"type": "fluid", "name": "petroleum-gas"},
                         "constant": 0,
                         "comparator": "="
@@ -176,25 +198,30 @@
             },
             {
               "name": "[fluid=sulfuric-acid]",
-              "conditions": [
+              "conditions":
+              [
                 {
                   "type": "fluid_count",
                   "compare_type": "and",
-                  "condition": {
+                  "condition":
+                  {
                     "first_signal": {"type": "fluid", "name": "sulfuric-acid"},
                     "constant": 0,
                     "comparator": ">"
                   }
                 }
               ],
-              "targets": [
+              "targets":
+              [
                 {
                   "station": "[fluid=sulfuric-acid]",
-                  "wait_conditions": [
+                  "wait_conditions":
+                  [
                     {
                       "type": "fluid_count",
                       "compare_type": "and",
-                      "condition": {
+                      "condition":
+                      {
                         "first_signal": {"type": "fluid", "name": "sulfuric-acid"},
                         "constant": 0,
                         "comparator": "="
@@ -209,7 +236,8 @@
         }
       }
     ],
-    "stock_connections": [
+    "stock_connections":
+    [
       {"stock": 1, "back": 2},
       {"stock": 2, "front": 3, "back": 1},
       {"stock": 3, "front": 4, "back": 2},
