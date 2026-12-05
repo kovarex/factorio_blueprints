@@ -1,0 +1,951 @@
+{
+  "index": 1,
+  "id": 20,
+  "flipped_variant_id": 21,
+  "blueprint": {
+    "snap-to-grid": {"x": 32, "y": 8},
+    "absolute-snapping": true,
+    "position-relative-to-grid": {"x": 64, "y": 0},
+    "icons": [
+      {"signal": {"name": "train-stop"}, "index": 1},
+      {"signal": {"name": "pipe"}, "index": 2},
+      {"signal": {"type": "virtual", "name": "signal-R"}, "index": 3},
+      {"signal": {"type": "virtual", "name": "signal-O"}, "index": 4}
+    ],
+    "entities": [
+      {"entity_number": 1, "name": "rail-signal", "position": {"x": 13.5, "y": 1.5}, "rail_layer": "elevated"},
+      {"entity_number": 2, "name": "elevated-straight-rail", "position": {"x": 15, "y": -3}},
+      {"entity_number": 3, "name": "elevated-straight-rail", "position": {"x": 15, "y": -1}},
+      {"entity_number": 4, "name": "elevated-straight-rail", "position": {"x": 15, "y": 1}},
+      {"entity_number": 5, "name": "elevated-straight-rail", "position": {"x": 15, "y": 3}},
+      {"entity_number": 6, "name": "rail-support", "position": {"x": 15, "y": 4}},
+      {"entity_number": 7, "name": "elevated-curved-rail-a", "position": {"x": 15, "y": 6}, "direction": 8},
+      {
+        "entity_number": 8,
+        "name": "rail-signal",
+        "position": {"x": 16.5, "y": 11.5},
+        "direction": 15,
+        "rail_layer": "elevated"
+      },
+      {"entity_number": 9, "name": "elevated-curved-rail-b", "position": {"x": 17, "y": 11}, "direction": 8},
+      {"entity_number": 10, "name": "straight-rail", "position": {"x": 19, "y": 1}},
+      {"entity_number": 11, "name": "straight-rail", "position": {"x": 19, "y": 3}},
+      {"entity_number": 12, "name": "straight-rail", "position": {"x": 19, "y": 5}},
+      {"entity_number": 13, "name": "straight-rail", "position": {"x": 19, "y": 7}},
+      {"entity_number": 14, "name": "curved-rail-a", "position": {"x": 19, "y": 10}, "direction": 8},
+      {"entity_number": 15, "name": "rail-signal", "position": {"x": 20.5, "y": 0.5}, "direction": 8},
+      {"entity_number": 16, "name": "elevated-curved-rail-b", "position": {"x": 21, "y": 15}, "direction": 14},
+      {"entity_number": 17, "name": "curved-rail-b", "position": {"x": 21, "y": 15}, "direction": 8},
+      {
+        "entity_number": 18,
+        "name": "locomotive",
+        "position": {"x": 21.46484375, "y": 15.109375},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.896701514720916748046875,
+        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+      },
+      {"entity_number": 19, "name": "rail-signal", "position": {"x": 21.5, "y": 13.5}, "direction": 7},
+      {"entity_number": 20, "name": "curved-rail-b", "position": {"x": 25, "y": 19}, "direction": 14},
+      {"entity_number": 21, "name": "elevated-curved-rail-a", "position": {"x": 26, "y": 17}, "direction": 14},
+      {
+        "entity_number": 22,
+        "name": "fluid-wagon",
+        "position": {"x": 26.58984375, "y": 19.578125},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.3251906931400299072265625
+      },
+      {"entity_number": 23, "name": "rail-support", "position": {"x": 28, "y": 17}, "direction": 4},
+      {"entity_number": 24, "name": "elevated-straight-rail", "position": {"x": 29, "y": 17}, "direction": 4},
+      {"entity_number": 25, "name": "curved-rail-a", "position": {"x": 30, "y": 21}, "direction": 14},
+      {"entity_number": 26, "name": "straight-rail", "position": {"x": 33, "y": 21}, "direction": 4},
+      {
+        "entity_number": 27,
+        "name": "fluid-wagon",
+        "position": {"x": 33.3125, "y": 20.9921875},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.2506217062473297119140625
+      },
+      {"entity_number": 28, "name": "straight-rail", "position": {"x": 35, "y": 21}, "direction": 4},
+      {"entity_number": 29, "name": "straight-rail", "position": {"x": 37, "y": 21}, "direction": 4},
+      {"entity_number": 30, "name": "rail-ramp", "position": {"x": 38, "y": 17}, "direction": 12},
+      {"entity_number": 31, "name": "straight-rail", "position": {"x": 39, "y": 21}, "direction": 4},
+      {
+        "entity_number": 32,
+        "name": "fluid-wagon",
+        "position": {"x": 40.3125, "y": 21},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.25
+      },
+      {"entity_number": 33, "name": "straight-rail", "position": {"x": 41, "y": 21}, "direction": 4},
+      {"entity_number": 34, "name": "straight-rail", "position": {"x": 43, "y": 21}, "direction": 4},
+      {"entity_number": 35, "name": "straight-rail", "position": {"x": 45, "y": 21}, "direction": 4},
+      {"entity_number": 36, "name": "straight-rail", "position": {"x": 47, "y": 17}, "direction": 4},
+      {"entity_number": 37, "name": "straight-rail", "position": {"x": 47, "y": 21}, "direction": 4},
+      {
+        "entity_number": 38,
+        "name": "fluid-wagon",
+        "position": {"x": 47.3125, "y": 21},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.25
+      },
+      {"entity_number": 39, "name": "straight-rail", "position": {"x": 49, "y": 17}, "direction": 4},
+      {"entity_number": 40, "name": "straight-rail", "position": {"x": 49, "y": 21}, "direction": 4},
+      {"entity_number": 41, "name": "straight-rail", "position": {"x": 51, "y": 17}, "direction": 4},
+      {"entity_number": 42, "name": "straight-rail", "position": {"x": 51, "y": 21}, "direction": 4},
+      {"entity_number": 43, "name": "straight-rail", "position": {"x": 53, "y": 17}, "direction": 4},
+      {"entity_number": 44, "name": "straight-rail", "position": {"x": 53, "y": 21}, "direction": 4},
+      {
+        "entity_number": 45,
+        "name": "locomotive",
+        "position": {"x": 54.30859375, "y": 20.8984375},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.24189485609531402587890625,
+        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+      },
+      {"entity_number": 46, "name": "straight-rail", "position": {"x": 55, "y": 17}, "direction": 4},
+      {"entity_number": 47, "name": "curved-rail-a", "position": {"x": 56, "y": 21}, "direction": 4},
+      {"entity_number": 48, "name": "straight-rail", "position": {"x": 57, "y": 17}, "direction": 4},
+      {"entity_number": 49, "name": "rail-signal", "position": {"x": 57.5, "y": 19.5}, "direction": 3},
+      {"entity_number": 50, "name": "straight-rail", "position": {"x": 59, "y": 17}, "direction": 4},
+      {"entity_number": 51, "name": "rail-signal", "position": {"x": 59.5, "y": 18.5}, "direction": 12},
+      {"entity_number": 52, "name": "straight-rail", "position": {"x": 61, "y": 17}, "direction": 4},
+      {"entity_number": 53, "name": "half-diagonal-rail", "position": {"x": 61, "y": 19}, "direction": 4},
+      {"entity_number": 54, "name": "straight-rail", "position": {"x": 63, "y": 17}, "direction": 4},
+      {"entity_number": 55, "name": "straight-rail", "position": {"x": 65, "y": 17}, "direction": 4},
+      {"entity_number": 56, "name": "curved-rail-a", "position": {"x": 66, "y": 17}, "direction": 12},
+      {"entity_number": 57, "name": "straight-rail", "position": {"x": 67, "y": 17}, "direction": 4},
+      {"entity_number": 58, "name": "straight-rail", "position": {"x": 69, "y": 17}, "direction": 4},
+      {"entity_number": 59, "name": "straight-rail", "position": {"x": 71, "y": 17}, "direction": 4},
+      {
+        "entity_number": 60,
+        "name": "locomotive",
+        "position": {"x": 71, "y": 17},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.75,
+        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+      },
+      {"entity_number": 61, "name": "straight-rail", "position": {"x": 73, "y": 17}, "direction": 4},
+      {"entity_number": 62, "name": "straight-rail", "position": {"x": 75, "y": 17}, "direction": 4},
+      {"entity_number": 63, "name": "substation", "position": {"x": 75, "y": 19}, "quality": "legendary"},
+      {
+        "entity_number": 64,
+        "name": "pump",
+        "position": {"x": 76.5, "y": 19},
+        "quality": "legendary",
+        "fluid_filter": "parameter-0"
+      },
+      {"entity_number": 65, "name": "pipe", "position": {"x": 76.5, "y": 20.5}},
+      {"entity_number": 66, "name": "straight-rail", "position": {"x": 77, "y": 17}, "direction": 4},
+      {"entity_number": 67, "name": "pipe", "position": {"x": 77.5, "y": 20.5}},
+      {
+        "entity_number": 68,
+        "name": "fluid-wagon",
+        "position": {"x": 78, "y": 17},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.25
+      },
+      {
+        "entity_number": 69,
+        "name": "pump",
+        "position": {"x": 78.5, "y": 19},
+        "quality": "legendary",
+        "fluid_filter": "parameter-0"
+      },
+      {"entity_number": 70, "name": "pipe", "position": {"x": 78.5, "y": 20.5}},
+      {"entity_number": 71, "name": "straight-rail", "position": {"x": 79, "y": 17}, "direction": 4},
+      {"entity_number": 72, "name": "pipe", "position": {"x": 79.5, "y": 20.5}},
+      {
+        "entity_number": 73,
+        "name": "pump",
+        "position": {"x": 80.5, "y": 19},
+        "quality": "legendary",
+        "fluid_filter": "parameter-0"
+      },
+      {"entity_number": 74, "name": "pipe", "position": {"x": 80.5, "y": 20.5}},
+      {"entity_number": 75, "name": "straight-rail", "position": {"x": 81, "y": 17}, "direction": 4},
+      {"entity_number": 76, "name": "small-lamp", "position": {"x": 81.5, "y": 18.5}},
+      {"entity_number": 77, "name": "small-lamp", "position": {"x": 81.5, "y": 19.5}},
+      {"entity_number": 78, "name": "pipe", "position": {"x": 81.5, "y": 20.5}},
+      {
+        "entity_number": 79,
+        "name": "pump",
+        "position": {"x": 82.5, "y": 19},
+        "quality": "legendary",
+        "fluid_filter": "parameter-0"
+      },
+      {"entity_number": 80, "name": "pipe", "position": {"x": 82.5, "y": 20.5}},
+      {"entity_number": 81, "name": "straight-rail", "position": {"x": 83, "y": 17}, "direction": 4},
+      {"entity_number": 82, "name": "pipe", "position": {"x": 83.5, "y": 20.5}},
+      {
+        "entity_number": 83,
+        "name": "pump",
+        "position": {"x": 84.5, "y": 19},
+        "quality": "legendary",
+        "fluid_filter": "parameter-0"
+      },
+      {"entity_number": 84, "name": "pipe", "position": {"x": 84.5, "y": 20.5}},
+      {"entity_number": 85, "name": "straight-rail", "position": {"x": 85, "y": 17}, "direction": 4},
+      {
+        "entity_number": 86,
+        "name": "fluid-wagon",
+        "position": {"x": 85, "y": 17},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.25
+      },
+      {"entity_number": 87, "name": "pipe", "position": {"x": 85.5, "y": 20.5}},
+      {
+        "entity_number": 88,
+        "name": "pump",
+        "position": {"x": 86.5, "y": 19},
+        "quality": "legendary",
+        "fluid_filter": "parameter-0"
+      },
+      {"entity_number": 89, "name": "pipe", "position": {"x": 86.5, "y": 20.5}},
+      {"entity_number": 90, "name": "straight-rail", "position": {"x": 87, "y": 17}, "direction": 4},
+      {"entity_number": 91, "name": "pipe", "position": {"x": 87.5, "y": 20.5}},
+      {"entity_number": 92, "name": "substation", "position": {"x": 88, "y": 19}, "quality": "legendary"},
+      {"entity_number": 93, "name": "pipe", "position": {"x": 88.5, "y": 20.5}},
+      {"entity_number": 94, "name": "straight-rail", "position": {"x": 89, "y": 17}, "direction": 4},
+      {
+        "entity_number": 95,
+        "name": "pump",
+        "position": {"x": 89.5, "y": 19},
+        "quality": "legendary",
+        "fluid_filter": "parameter-0"
+      },
+      {"entity_number": 96, "name": "pipe", "position": {"x": 89.5, "y": 20.5}},
+      {"entity_number": 97, "name": "pipe", "position": {"x": 90.5, "y": 20.5}},
+      {"entity_number": 98, "name": "storage-tank", "position": {"x": 90.5, "y": 22.5}, "direction": 4},
+      {"entity_number": 99, "name": "straight-rail", "position": {"x": 91, "y": 17}, "direction": 4},
+      {
+        "entity_number": 100,
+        "name": "pump",
+        "position": {"x": 91.5, "y": 19},
+        "quality": "legendary",
+        "fluid_filter": "parameter-0"
+      },
+      {"entity_number": 101, "name": "pipe", "position": {"x": 91.5, "y": 20.5}},
+      {
+        "entity_number": 102,
+        "name": "fluid-wagon",
+        "position": {"x": 92, "y": 17},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.25
+      },
+      {"entity_number": 103, "name": "pipe", "position": {"x": 92.5, "y": 20.5}},
+      {"entity_number": 104, "name": "straight-rail", "position": {"x": 93, "y": 17}, "direction": 4},
+      {
+        "entity_number": 105,
+        "name": "pump",
+        "position": {"x": 93.5, "y": 19},
+        "quality": "legendary",
+        "fluid_filter": "parameter-0"
+      },
+      {"entity_number": 106, "name": "pipe", "position": {"x": 93.5, "y": 20.5}},
+      {"entity_number": 107, "name": "storage-tank", "position": {"x": 93.5, "y": 22.5}, "direction": 4},
+      {"entity_number": 108, "name": "pipe", "position": {"x": 94.5, "y": 20.5}},
+      {"entity_number": 109, "name": "straight-rail", "position": {"x": 95, "y": 17}, "direction": 4},
+      {"entity_number": 110, "name": "small-lamp", "position": {"x": 95.5, "y": 18.5}},
+      {"entity_number": 111, "name": "small-lamp", "position": {"x": 95.5, "y": 19.5}},
+      {"entity_number": 112, "name": "pipe", "position": {"x": 95.5, "y": 20.5}},
+      {
+        "entity_number": 113,
+        "name": "pump",
+        "position": {"x": 96.5, "y": 19},
+        "quality": "legendary",
+        "fluid_filter": "parameter-0"
+      },
+      {"entity_number": 114, "name": "pipe", "position": {"x": 96.5, "y": 20.5}},
+      {"entity_number": 115, "name": "storage-tank", "position": {"x": 96.5, "y": 22.5}, "direction": 4},
+      {"entity_number": 116, "name": "straight-rail", "position": {"x": 97, "y": 17}, "direction": 4},
+      {"entity_number": 117, "name": "pipe", "position": {"x": 97.5, "y": 20.5}},
+      {
+        "entity_number": 118,
+        "name": "pump",
+        "position": {"x": 98.5, "y": 19},
+        "quality": "legendary",
+        "fluid_filter": "parameter-0"
+      },
+      {"entity_number": 119, "name": "pipe", "position": {"x": 98.5, "y": 20.5}},
+      {"entity_number": 120, "name": "straight-rail", "position": {"x": 99, "y": 17}, "direction": 4},
+      {
+        "entity_number": 121,
+        "name": "fluid-wagon",
+        "position": {"x": 99, "y": 17},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.25
+      },
+      {"entity_number": 122, "name": "pipe", "position": {"x": 99.5, "y": 20.5}},
+      {"entity_number": 123, "name": "storage-tank", "position": {"x": 99.5, "y": 22.5}, "direction": 4},
+      {
+        "entity_number": 124,
+        "name": "pump",
+        "position": {"x": 100.5, "y": 19},
+        "quality": "legendary",
+        "fluid_filter": "parameter-0"
+      },
+      {"entity_number": 125, "name": "pipe", "position": {"x": 100.5, "y": 20.5}},
+      {"entity_number": 126, "name": "straight-rail", "position": {"x": 101, "y": 17}, "direction": 4},
+      {"entity_number": 127, "name": "straight-rail", "position": {"x": 103, "y": 17}, "direction": 4},
+      {"entity_number": 128, "name": "substation", "position": {"x": 103, "y": 19}, "quality": "legendary"},
+      {"entity_number": 129, "name": "straight-rail", "position": {"x": 105, "y": 17}, "direction": 4},
+      {
+        "entity_number": 130,
+        "name": "locomotive",
+        "position": {"x": 106, "y": 17},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.25,
+        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+      },
+      {"entity_number": 131, "name": "straight-rail", "position": {"x": 107, "y": 17}, "direction": 4},
+      {"entity_number": 132, "name": "straight-rail", "position": {"x": 109, "y": 17}, "direction": 4},
+      {
+        "entity_number": 133,
+        "name": "train-stop",
+        "position": {"x": 109, "y": 19},
+        "direction": 4,
+        "station": "[item=parameter-0]",
+        "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
+        "manual_trains_limit": 2
+      }
+    ],
+    "schedules": [
+      {
+        "locomotives": [18, 60, 130],
+        "schedule": {
+          "records": [{"station": "Fluid input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
+          "group": "Fluid train",
+          "interrupts": [
+            {
+              "name": "Deliver",
+              "conditions": [
+                {
+                  "type": "fluid_count",
+                  "compare_type": "and",
+                  "condition": {
+                    "first_signal": {"type": "virtual", "name": "signal-fluid-parameter"},
+                    "constant": 0,
+                    "comparator": ">"
+                  }
+                }
+              ],
+              "targets": [
+                {
+                  "station": "[virtual-signal=signal-fluid-parameter]",
+                  "wait_conditions": [
+                    {
+                      "type": "fluid_count",
+                      "compare_type": "and",
+                      "condition": {
+                        "first_signal": {"type": "virtual", "name": "signal-fluid-parameter"},
+                        "constant": 0,
+                        "comparator": "="
+                      }
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "refuel",
+              "conditions": [
+                {
+                  "type": "fuel_item_count_all",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 60, "comparator": "<"}
+                },
+                {
+                  "type": "fuel_item_count_any",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 2, "comparator": "<"}
+                },
+                {"type": "empty", "compare_type": "and"},
+                {
+                  "type": "fuel_item_count_any",
+                  "compare_type": "or",
+                  "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 2, "comparator": "<"}
+                },
+                {
+                  "type": "item_count",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "artillery-shell"}, "constant": 0, "comparator": ">"}
+                }
+              ],
+              "targets": [
+                {
+                  "station": "refuel",
+                  "wait_conditions": [
+                    {
+                      "type": "fuel_item_count_all",
+                      "compare_type": "and",
+                      "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 3, "comparator": "="}
+                    },
+                    {
+                      "type": "fuel_item_count_all",
+                      "compare_type": "or",
+                      "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 60, "comparator": "="}
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "Depo",
+              "conditions": [
+                {"type": "empty", "compare_type": "and"},
+                {"type": "destination_full_or_no_path", "compare_type": "and"}
+              ],
+              "targets": [
+                {"station": "Depo", "wait_conditions": [{"type": "time", "compare_type": "and", "ticks": 300}]}
+              ],
+              "inside_interrupt": false
+            }
+          ]
+        }
+      },
+      {
+        "locomotives": [45],
+        "schedule": {
+          "records": [{"station": "Fluid input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
+          "group": "Fluid train",
+          "interrupts": [
+            {
+              "name": "Deliver",
+              "conditions": [
+                {
+                  "type": "fluid_count",
+                  "compare_type": "and",
+                  "condition": {
+                    "first_signal": {"type": "virtual", "name": "signal-fluid-parameter"},
+                    "constant": 0,
+                    "comparator": ">"
+                  }
+                }
+              ],
+              "targets": [
+                {
+                  "station": "[virtual-signal=signal-fluid-parameter]",
+                  "wait_conditions": [
+                    {
+                      "type": "fluid_count",
+                      "compare_type": "and",
+                      "condition": {
+                        "first_signal": {"type": "virtual", "name": "signal-fluid-parameter"},
+                        "constant": 0,
+                        "comparator": "="
+                      }
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "refuel",
+              "conditions": [
+                {
+                  "type": "fuel_item_count_any",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 2, "comparator": "<"}
+                },
+                {"type": "empty", "compare_type": "and"},
+                {
+                  "type": "fuel_item_count_any",
+                  "compare_type": "or",
+                  "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 2, "comparator": "<"}
+                },
+                {
+                  "type": "item_count",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "artillery-shell"}, "constant": 0, "comparator": ">"}
+                }
+              ],
+              "targets": [
+                {
+                  "station": "refuel",
+                  "wait_conditions": [
+                    {
+                      "type": "fuel_item_count_all",
+                      "compare_type": "and",
+                      "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 3, "comparator": "="}
+                    },
+                    {
+                      "type": "fuel_item_count_all",
+                      "compare_type": "or",
+                      "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 60, "comparator": "="}
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "Depo",
+              "conditions": [
+                {"type": "empty", "compare_type": "and"},
+                {"type": "destination_full_or_no_path", "compare_type": "and"},
+                {"type": "not_at_station", "compare_type": "and", "station": "Depo"}
+              ],
+              "targets": [{"station": "Depo"}],
+              "inside_interrupt": false
+            }
+          ]
+        }
+      }
+    ],
+    "stock_connections": [
+      {"stock": 130, "back": 121},
+      {"stock": 121, "front": 130, "back": 102},
+      {"stock": 102, "front": 121, "back": 86},
+      {"stock": 86, "front": 102, "back": 68},
+      {"stock": 68, "front": 86, "back": 60},
+      {"stock": 60, "back": 68},
+      {"stock": 38, "front": 45, "back": 32},
+      {"stock": 32, "front": 38, "back": 27},
+      {"stock": 27, "front": 32, "back": 22},
+      {"stock": 22, "front": 27, "back": 18},
+      {"stock": 18, "back": 22},
+      {"stock": 45, "back": 38}
+    ],
+    "wires": [[63, 5, 92, 5], [92, 5, 128, 5]],
+    "parameters": [{"type": "id", "id": "parameter-0"}],
+    "item": "blueprint",
+    "label": "Output",
+    "flipped_variant": {
+      "snap-to-grid": {"x": 32, "y": 8},
+      "absolute-snapping": true,
+      "icons": [
+        {"signal": {"name": "train-stop"}, "index": 1},
+        {"signal": {"name": "pipe"}, "index": 2},
+        {"signal": {"type": "virtual", "name": "signal-L"}, "index": 3},
+        {"signal": {"type": "virtual", "name": "signal-O"}, "index": 4}
+      ],
+      "entities": [
+        {
+          "entity_number": 1,
+          "name": "train-stop",
+          "position": {"x": -77, "y": 15},
+          "direction": 12,
+          "station": "Fluid input",
+          "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
+          "manual_trains_limit": 2
+        },
+        {"entity_number": 2, "name": "straight-rail", "position": {"x": -77, "y": 17}, "direction": 4},
+        {"entity_number": 3, "name": "straight-rail", "position": {"x": -75, "y": 17}, "direction": 4},
+        {
+          "entity_number": 4,
+          "name": "locomotive",
+          "position": {"x": -74, "y": 17},
+          "enable_logistics_while_moving": false,
+          "orientation": 0.75,
+          "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+        },
+        {"entity_number": 5, "name": "straight-rail", "position": {"x": -73, "y": 17}, "direction": 4},
+        {"entity_number": 6, "name": "small-lamp", "position": {"x": -71.5, "y": 14.5}},
+        {"entity_number": 7, "name": "small-lamp", "position": {"x": -71.5, "y": 15.5}},
+        {"entity_number": 8, "name": "straight-rail", "position": {"x": -71, "y": 17}, "direction": 4},
+        {"entity_number": 9, "name": "substation", "position": {"x": -70, "y": 15}, "quality": "legendary"},
+        {"entity_number": 10, "name": "straight-rail", "position": {"x": -69, "y": 17}, "direction": 4},
+        {"entity_number": 11, "name": "pipe", "position": {"x": -68.5, "y": 13.5}},
+        {
+          "entity_number": 12,
+          "name": "pump",
+          "position": {"x": -68.5, "y": 15},
+          "direction": 8,
+          "quality": "legendary"
+        },
+        {"entity_number": 13, "name": "pipe", "position": {"x": -67.5, "y": 13.5}},
+        {"entity_number": 14, "name": "straight-rail", "position": {"x": -67, "y": 17}, "direction": 4},
+        {
+          "entity_number": 15,
+          "name": "fluid-wagon",
+          "position": {"x": -67, "y": 17},
+          "enable_logistics_while_moving": false,
+          "orientation": 0.25
+        },
+        {"entity_number": 16, "name": "storage-tank", "position": {"x": -66.5, "y": 11.5}, "direction": 4},
+        {"entity_number": 17, "name": "pipe", "position": {"x": -66.5, "y": 13.5}},
+        {
+          "entity_number": 18,
+          "name": "pump",
+          "position": {"x": -66.5, "y": 15},
+          "direction": 8,
+          "quality": "legendary"
+        },
+        {"entity_number": 19, "name": "pipe", "position": {"x": -65.5, "y": 13.5}},
+        {"entity_number": 20, "name": "straight-rail", "position": {"x": -65, "y": 17}, "direction": 4},
+        {"entity_number": 21, "name": "pipe", "position": {"x": -64.5, "y": 13.5}},
+        {
+          "entity_number": 22,
+          "name": "pump",
+          "position": {"x": -64.5, "y": 15},
+          "direction": 8,
+          "quality": "legendary"
+        },
+        {"entity_number": 23, "name": "storage-tank", "position": {"x": -63.5, "y": 11.5}, "direction": 4},
+        {"entity_number": 24, "name": "pipe", "position": {"x": -63.5, "y": 13.5}},
+        {"entity_number": 25, "name": "small-lamp", "position": {"x": -63.5, "y": 14.5}},
+        {"entity_number": 26, "name": "small-lamp", "position": {"x": -63.5, "y": 15.5}},
+        {"entity_number": 27, "name": "straight-rail", "position": {"x": -63, "y": 17}, "direction": 4},
+        {"entity_number": 28, "name": "pipe", "position": {"x": -62.5, "y": 13.5}},
+        {"entity_number": 29, "name": "pipe", "position": {"x": -61.5, "y": 13.5}},
+        {
+          "entity_number": 30,
+          "name": "pump",
+          "position": {"x": -61.5, "y": 15},
+          "direction": 8,
+          "quality": "legendary"
+        },
+        {"entity_number": 31, "name": "straight-rail", "position": {"x": -61, "y": 17}, "direction": 4},
+        {"entity_number": 32, "name": "storage-tank", "position": {"x": -60.5, "y": 11.5}, "direction": 4},
+        {"entity_number": 33, "name": "pipe", "position": {"x": -60.5, "y": 13.5}},
+        {
+          "entity_number": 34,
+          "name": "fluid-wagon",
+          "position": {"x": -60, "y": 17},
+          "enable_logistics_while_moving": false,
+          "orientation": 0.25
+        },
+        {"entity_number": 35, "name": "pipe", "position": {"x": -59.5, "y": 13.5}},
+        {
+          "entity_number": 36,
+          "name": "pump",
+          "position": {"x": -59.5, "y": 15},
+          "direction": 8,
+          "quality": "legendary"
+        },
+        {"entity_number": 37, "name": "straight-rail", "position": {"x": -59, "y": 17}, "direction": 4},
+        {"entity_number": 38, "name": "pipe", "position": {"x": -58.5, "y": 13.5}},
+        {"entity_number": 39, "name": "pipe", "position": {"x": -57.5, "y": 13.5}},
+        {
+          "entity_number": 40,
+          "name": "pump",
+          "position": {"x": -57.5, "y": 15},
+          "direction": 8,
+          "quality": "legendary"
+        },
+        {"entity_number": 41, "name": "straight-rail", "position": {"x": -57, "y": 17}, "direction": 4},
+        {"entity_number": 42, "name": "pipe", "position": {"x": -56.5, "y": 13.5}},
+        {"entity_number": 43, "name": "substation", "position": {"x": -56, "y": 15}, "quality": "legendary"},
+        {"entity_number": 44, "name": "pipe", "position": {"x": -55.5, "y": 13.5}},
+        {"entity_number": 45, "name": "straight-rail", "position": {"x": -55, "y": 17}, "direction": 4},
+        {"entity_number": 46, "name": "pipe", "position": {"x": -54.5, "y": 13.5}},
+        {
+          "entity_number": 47,
+          "name": "pump",
+          "position": {"x": -54.5, "y": 15},
+          "direction": 8,
+          "quality": "legendary"
+        },
+        {"entity_number": 48, "name": "pipe", "position": {"x": -53.5, "y": 13.5}},
+        {"entity_number": 49, "name": "straight-rail", "position": {"x": -53, "y": 17}, "direction": 4},
+        {
+          "entity_number": 50,
+          "name": "fluid-wagon",
+          "position": {"x": -53, "y": 17},
+          "enable_logistics_while_moving": false,
+          "orientation": 0.25
+        },
+        {"entity_number": 51, "name": "pipe", "position": {"x": -52.5, "y": 13.5}},
+        {
+          "entity_number": 52,
+          "name": "pump",
+          "position": {"x": -52.5, "y": 15},
+          "direction": 8,
+          "quality": "legendary"
+        },
+        {"entity_number": 53, "name": "pipe", "position": {"x": -51.5, "y": 13.5}},
+        {"entity_number": 54, "name": "straight-rail", "position": {"x": -51, "y": 17}, "direction": 4},
+        {"entity_number": 55, "name": "pipe", "position": {"x": -50.5, "y": 13.5}},
+        {
+          "entity_number": 56,
+          "name": "pump",
+          "position": {"x": -50.5, "y": 15},
+          "direction": 8,
+          "quality": "legendary"
+        },
+        {"entity_number": 57, "name": "pipe", "position": {"x": -49.5, "y": 13.5}},
+        {"entity_number": 58, "name": "small-lamp", "position": {"x": -49.5, "y": 14.5}},
+        {"entity_number": 59, "name": "small-lamp", "position": {"x": -49.5, "y": 15.5}},
+        {"entity_number": 60, "name": "straight-rail", "position": {"x": -49, "y": 17}, "direction": 4},
+        {"entity_number": 61, "name": "pipe", "position": {"x": -48.5, "y": 13.5}},
+        {"entity_number": 62, "name": "pipe", "position": {"x": -47.5, "y": 13.5}},
+        {
+          "entity_number": 63,
+          "name": "pump",
+          "position": {"x": -47.5, "y": 15},
+          "direction": 8,
+          "quality": "legendary"
+        },
+        {"entity_number": 64, "name": "straight-rail", "position": {"x": -47, "y": 17}, "direction": 4},
+        {"entity_number": 65, "name": "pipe", "position": {"x": -46.5, "y": 13.5}},
+        {
+          "entity_number": 66,
+          "name": "fluid-wagon",
+          "position": {"x": -46, "y": 17},
+          "enable_logistics_while_moving": false,
+          "orientation": 0.25
+        },
+        {"entity_number": 67, "name": "pipe", "position": {"x": -45.5, "y": 13.5}},
+        {
+          "entity_number": 68,
+          "name": "pump",
+          "position": {"x": -45.5, "y": 15},
+          "direction": 8,
+          "quality": "legendary"
+        },
+        {"entity_number": 69, "name": "straight-rail", "position": {"x": -45, "y": 17}, "direction": 4},
+        {"entity_number": 70, "name": "pipe", "position": {"x": -44.5, "y": 13.5}},
+        {"entity_number": 71, "name": "pipe", "position": {"x": -43.5, "y": 13.5}},
+        {
+          "entity_number": 72,
+          "name": "pump",
+          "position": {"x": -43.5, "y": 15},
+          "direction": 8,
+          "quality": "legendary"
+        },
+        {"entity_number": 73, "name": "straight-rail", "position": {"x": -43, "y": 17}, "direction": 4},
+        {"entity_number": 74, "name": "substation", "position": {"x": -42, "y": 15}, "quality": "legendary"},
+        {"entity_number": 75, "name": "straight-rail", "position": {"x": -41, "y": 17}, "direction": 4},
+        {"entity_number": 76, "name": "straight-rail", "position": {"x": -39, "y": 17}, "direction": 4},
+        {
+          "entity_number": 77,
+          "name": "locomotive",
+          "position": {"x": -39, "y": 17},
+          "enable_logistics_while_moving": false,
+          "orientation": 0.25,
+          "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+        },
+        {"entity_number": 78, "name": "straight-rail", "position": {"x": -37, "y": 17}, "direction": 4},
+        {"entity_number": 79, "name": "straight-rail", "position": {"x": -35, "y": 17}, "direction": 4},
+        {"entity_number": 80, "name": "curved-rail-a", "position": {"x": -34, "y": 17}, "direction": 6},
+        {"entity_number": 81, "name": "straight-rail", "position": {"x": -33, "y": 17}, "direction": 4},
+        {"entity_number": 82, "name": "straight-rail", "position": {"x": -31, "y": 17}, "direction": 4},
+        {"entity_number": 83, "name": "straight-rail", "position": {"x": -29, "y": 17}, "direction": 4},
+        {"entity_number": 84, "name": "half-diagonal-rail", "position": {"x": -29, "y": 19}, "direction": 6},
+        {"entity_number": 85, "name": "rail-signal", "position": {"x": -27.5, "y": 18.5}, "direction": 12},
+        {"entity_number": 86, "name": "straight-rail", "position": {"x": -27, "y": 17}, "direction": 4},
+        {"entity_number": 87, "name": "rail-signal", "position": {"x": -25.5, "y": 19.5}, "direction": 5},
+        {"entity_number": 88, "name": "straight-rail", "position": {"x": -25, "y": 17}, "direction": 4},
+        {"entity_number": 89, "name": "curved-rail-a", "position": {"x": -24, "y": 21}, "direction": 14},
+        {"entity_number": 90, "name": "straight-rail", "position": {"x": -23, "y": 17}, "direction": 4},
+        {
+          "entity_number": 91,
+          "name": "locomotive",
+          "position": {"x": -21.28125, "y": 17},
+          "enable_logistics_while_moving": false,
+          "orientation": 0.75,
+          "items": [
+            {
+              "id": {"name": "nuclear-fuel"},
+              "items": {"in_inventory": [{"inventory": 1, "stack": 0}, {"inventory": 1, "stack": 1}]}
+            }
+          ]
+        },
+        {"entity_number": 92, "name": "straight-rail", "position": {"x": -21, "y": 17}, "direction": 4},
+        {"entity_number": 93, "name": "straight-rail", "position": {"x": -21, "y": 21}, "direction": 4},
+        {"entity_number": 94, "name": "straight-rail", "position": {"x": -19, "y": 17}, "direction": 4},
+        {"entity_number": 95, "name": "straight-rail", "position": {"x": -19, "y": 21}, "direction": 4},
+        {"entity_number": 96, "name": "straight-rail", "position": {"x": -17, "y": 17}, "direction": 4},
+        {"entity_number": 97, "name": "straight-rail", "position": {"x": -17, "y": 21}, "direction": 4},
+        {"entity_number": 98, "name": "straight-rail", "position": {"x": -15, "y": 17}, "direction": 4},
+        {"entity_number": 99, "name": "straight-rail", "position": {"x": -15, "y": 21}, "direction": 4},
+        {
+          "entity_number": 100,
+          "name": "fluid-wagon",
+          "position": {"x": -14.27734375, "y": 17},
+          "enable_logistics_while_moving": false,
+          "orientation": 0.25
+        },
+        {"entity_number": 101, "name": "straight-rail", "position": {"x": -13, "y": 21}, "direction": 4},
+        {"entity_number": 102, "name": "straight-rail", "position": {"x": -11, "y": 21}, "direction": 4},
+        {"entity_number": 103, "name": "straight-rail", "position": {"x": -9, "y": 21}, "direction": 4},
+        {
+          "entity_number": 104,
+          "name": "fluid-wagon",
+          "position": {"x": -7.5234375, "y": 17},
+          "enable_logistics_while_moving": false,
+          "orientation": 0.25
+        },
+        {"entity_number": 105, "name": "straight-rail", "position": {"x": -7, "y": 21}, "direction": 4},
+        {"entity_number": 106, "name": "rail-ramp", "position": {"x": -6, "y": 17}, "direction": 4},
+        {"entity_number": 107, "name": "straight-rail", "position": {"x": -5, "y": 21}, "direction": 4},
+        {"entity_number": 108, "name": "straight-rail", "position": {"x": -3, "y": 21}, "direction": 4},
+        {"entity_number": 109, "name": "straight-rail", "position": {"x": -1, "y": 21}, "direction": 4},
+        {
+          "entity_number": 110,
+          "name": "fluid-wagon",
+          "position": {"x": -0.9921875, "y": 17},
+          "enable_logistics_while_moving": false,
+          "orientation": 0.25
+        },
+        {"entity_number": 111, "name": "curved-rail-a", "position": {"x": 2, "y": 21}, "direction": 4},
+        {"entity_number": 112, "name": "elevated-straight-rail", "position": {"x": 3, "y": 17}, "direction": 4},
+        {"entity_number": 113, "name": "rail-support", "position": {"x": 4, "y": 17}, "direction": 4},
+        {
+          "entity_number": 114,
+          "name": "fluid-wagon",
+          "position": {"x": 5.92578125, "y": 16.703125},
+          "enable_logistics_while_moving": false,
+          "orientation": 0.22602675855159759521484375
+        },
+        {"entity_number": 115, "name": "elevated-curved-rail-a", "position": {"x": 6, "y": 17}, "direction": 4},
+        {"entity_number": 116, "name": "curved-rail-b", "position": {"x": 7, "y": 19}, "direction": 4},
+        {"entity_number": 117, "name": "rail-signal", "position": {"x": 10.5, "y": 13.5}, "direction": 1},
+        {"entity_number": 118, "name": "curved-rail-b", "position": {"x": 11, "y": 15}, "direction": 10},
+        {"entity_number": 119, "name": "elevated-curved-rail-b", "position": {"x": 11, "y": 15}, "direction": 4},
+        {"entity_number": 120, "name": "rail-signal", "position": {"x": 11.5, "y": 7.5}},
+        {
+          "entity_number": 121,
+          "name": "locomotive",
+          "position": {"x": 12.05859375, "y": 13.79296875},
+          "enable_logistics_while_moving": false,
+          "orientation": 0.1350595951080322265625,
+          "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 1}]}}]
+        },
+        {"entity_number": 122, "name": "straight-rail", "position": {"x": 13, "y": 1}},
+        {"entity_number": 123, "name": "straight-rail", "position": {"x": 13, "y": 3}},
+        {"entity_number": 124, "name": "straight-rail", "position": {"x": 13, "y": 5}},
+        {"entity_number": 125, "name": "straight-rail", "position": {"x": 13, "y": 7}},
+        {"entity_number": 126, "name": "curved-rail-a", "position": {"x": 13, "y": 10}, "direction": 10},
+        {"entity_number": 127, "name": "elevated-curved-rail-b", "position": {"x": 15, "y": 11}, "direction": 10},
+        {
+          "entity_number": 128,
+          "name": "rail-signal",
+          "position": {"x": 15.5, "y": 11.5},
+          "direction": 9,
+          "rail_layer": "elevated"
+        },
+        {"entity_number": 129, "name": "elevated-straight-rail", "position": {"x": 17, "y": -3}},
+        {"entity_number": 130, "name": "elevated-straight-rail", "position": {"x": 17, "y": -1}},
+        {"entity_number": 131, "name": "elevated-straight-rail", "position": {"x": 17, "y": 1}},
+        {"entity_number": 132, "name": "elevated-straight-rail", "position": {"x": 17, "y": 3}},
+        {"entity_number": 133, "name": "rail-support", "position": {"x": 17, "y": 4}},
+        {"entity_number": 134, "name": "elevated-curved-rail-a", "position": {"x": 17, "y": 6}, "direction": 10},
+        {
+          "entity_number": 135,
+          "name": "rail-signal",
+          "position": {"x": 18.5, "y": 1.5},
+          "direction": 8,
+          "rail_layer": "elevated"
+        }
+      ],
+      "schedules": [
+        {
+          "locomotives": [4, 77, 91, 121],
+          "schedule": {
+            "records": [{"station": "Fluid input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
+            "group": "Fluid train",
+            "interrupts": [
+              {
+                "name": "Deliver",
+                "conditions": [
+                  {
+                    "type": "fluid_count",
+                    "compare_type": "and",
+                    "condition": {
+                      "first_signal": {"type": "virtual", "name": "signal-fluid-parameter"},
+                      "constant": 0,
+                      "comparator": ">"
+                    }
+                  }
+                ],
+                "targets": [
+                  {
+                    "station": "[virtual-signal=signal-fluid-parameter]",
+                    "wait_conditions": [
+                      {
+                        "type": "fluid_count",
+                        "compare_type": "and",
+                        "condition": {
+                          "first_signal": {"type": "virtual", "name": "signal-fluid-parameter"},
+                          "constant": 0,
+                          "comparator": "="
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "inside_interrupt": false
+              },
+              {
+                "name": "refuel",
+                "conditions": [
+                  {
+                    "type": "fuel_item_count_all",
+                    "compare_type": "and",
+                    "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 60, "comparator": "<"}
+                  },
+                  {
+                    "type": "fuel_item_count_any",
+                    "compare_type": "and",
+                    "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 2, "comparator": "<"}
+                  },
+                  {"type": "empty", "compare_type": "and"},
+                  {
+                    "type": "fuel_item_count_any",
+                    "compare_type": "or",
+                    "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 2, "comparator": "<"}
+                  },
+                  {
+                    "type": "item_count",
+                    "compare_type": "and",
+                    "condition": {"first_signal": {"name": "artillery-shell"}, "constant": 0, "comparator": ">"}
+                  }
+                ],
+                "targets": [
+                  {
+                    "station": "refuel",
+                    "wait_conditions": [
+                      {
+                        "type": "fuel_item_count_all",
+                        "compare_type": "and",
+                        "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 3, "comparator": "="}
+                      },
+                      {
+                        "type": "fuel_item_count_all",
+                        "compare_type": "or",
+                        "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 60, "comparator": "="}
+                      }
+                    ]
+                  }
+                ],
+                "inside_interrupt": false
+              },
+              {
+                "name": "Depo",
+                "conditions": [
+                  {"type": "empty", "compare_type": "and"},
+                  {"type": "destination_full_or_no_path", "compare_type": "and"}
+                ],
+                "targets": [
+                  {"station": "Depo", "wait_conditions": [{"type": "time", "compare_type": "and", "ticks": 300}]}
+                ],
+                "inside_interrupt": false
+              }
+            ]
+          }
+        }
+      ],
+      "stock_connections": [
+        {"stock": 4, "back": 15},
+        {"stock": 15, "front": 34, "back": 4},
+        {"stock": 34, "front": 50, "back": 15},
+        {"stock": 50, "front": 66, "back": 34},
+        {"stock": 66, "front": 77, "back": 50},
+        {"stock": 77, "back": 66},
+        {"stock": 91, "back": 100},
+        {"stock": 100, "front": 104, "back": 91},
+        {"stock": 104, "front": 110, "back": 100},
+        {"stock": 110, "front": 114, "back": 104},
+        {"stock": 114, "front": 121, "back": 110},
+        {"stock": 121, "back": 114}
+      ],
+      "wires": [[9, 5, 43, 5], [43, 5, 74, 5]],
+      "item": "blueprint",
+      "label": "Fluid output"
+    }
+  }
+}

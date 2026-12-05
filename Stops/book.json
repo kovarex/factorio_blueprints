@@ -1,0 +1,10 @@
+{
+  "index": 0,
+  "id": 0,
+  "blueprint_book": {
+    "item": "blueprint-book",
+    "label": "Stops",
+    "icons": [{"signal": {"name": "train-stop"}, "index": 1}],
+    "active_index": 4
+  }
+}

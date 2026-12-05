@@ -1,0 +1,643 @@
+{
+  "index": 1,
+  "id": 60,
+  "blueprint": {
+    "icons": [
+      {"signal": {"name": "train-stop"}, "index": 1},
+      {"signal": {"type": "virtual", "name": "signal-everything"}, "index": 2}
+    ],
+    "entities": [
+      {"entity_number": 1, "name": "straight-rail", "position": {"x": -151, "y": 25}},
+      {"entity_number": 2, "name": "substation", "position": {"x": -153, "y": 27}},
+      {
+        "entity_number": 3,
+        "name": "locomotive",
+        "position": {"x": -151, "y": 27.99609375},
+        "enable_logistics_while_moving": false,
+        "orientation": 0,
+        "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
+        "items": [
+          {
+            "id": {"name": "nuclear-fuel"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 1, "stack": 0},
+                {"inventory": 1, "stack": 1},
+                {"inventory": 1, "stack": 2}
+              ]
+            }
+          }
+        ]
+      },
+      {"entity_number": 4, "name": "straight-rail", "position": {"x": -151, "y": 27}},
+      {"entity_number": 5, "name": "bulk-inserter", "position": {"x": -152.5, "y": 28.5}, "direction": 12},
+      {
+        "entity_number": 6,
+        "name": "requester-chest",
+        "position": {"x": -153.5, "y": 28.5},
+        "request_filters": {
+          "sections": [
+            {
+              "index": 1,
+              "filters": [
+                {
+                  "index": 1,
+                  "name": "nuclear-fuel",
+                  "quality": "normal",
+                  "comparator": "=",
+                  "count": 6,
+                  "import_from": "nauvis"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {"entity_number": 7, "name": "straight-rail", "position": {"x": -151, "y": 29}},
+      {"entity_number": 8, "name": "straight-rail", "position": {"x": -151, "y": 31}},
+      {
+        "entity_number": 9,
+        "name": "constant-combinator",
+        "position": {"x": -154.5, "y": 32.5},
+        "control_behavior": {
+          "sections": {
+            "sections": [
+              {
+                "index": 1,
+                "filters": [
+                  {
+                    "index": 1,
+                    "name": "laser-turret",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 150,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 2,
+                    "name": "stone-wall",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 400,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 3,
+                    "name": "rail",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 100,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 4,
+                    "name": "rail-ramp",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 10,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 5,
+                    "name": "rail-support",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 10,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 6,
+                    "name": "substation",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 50,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 7,
+                    "name": "big-electric-pole",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 50,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 8,
+                    "name": "medium-electric-pole",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 50,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 9,
+                    "name": "rail-signal",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 50,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 10,
+                    "name": "gate",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 50,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 11,
+                    "name": "radar",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 10,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 12,
+                    "name": "roboport",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 10,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 13,
+                    "name": "repair-pack",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 100,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 14,
+                    "name": "construction-robot",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 50,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 15,
+                    "name": "artillery-turret",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 1,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 16,
+                    "name": "small-lamp",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 100,
+                    "import_from": "nauvis"
+                  }
+                ],
+                "group": "Artillery supplies"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "entity_number": 10,
+        "name": "arithmetic-combinator",
+        "position": {"x": -153, "y": 32.5},
+        "direction": 4,
+        "control_behavior": {
+          "arithmetic_conditions": {
+            "first_signal": {"type": "virtual", "name": "signal-each"},
+            "second_constant": -1,
+            "operation": "*",
+            "output_signal": {"type": "virtual", "name": "signal-each"}
+          }
+        }
+      },
+      {"entity_number": 11, "name": "active-provider-chest", "position": {"x": -153.5, "y": 33.5}},
+      {
+        "entity_number": 12,
+        "name": "fast-inserter",
+        "position": {"x": -152.5, "y": 33.5},
+        "direction": 4,
+        "control_behavior": {"circuit_set_filters": true, "stack_control_input_signal": null},
+        "use_filters": true,
+        "override_stack_size": 1
+      },
+      {"entity_number": 13, "name": "straight-rail", "position": {"x": -151, "y": 33}},
+      {
+        "entity_number": 14,
+        "name": "decider-combinator",
+        "position": {"x": -154.5, "y": 34},
+        "direction": 8,
+        "control_behavior": {
+          "decider_conditions": {
+            "conditions": [{"first_signal": {"type": "virtual", "name": "signal-everything"}, "comparator": ">"}],
+            "outputs": [{"signal": {"type": "virtual", "name": "signal-everything"}, "copy_count_from_input": false}],
+            "else_outputs": []
+          }
+        }
+      },
+      {"entity_number": 15, "name": "active-provider-chest", "position": {"x": -153.5, "y": 35.5}},
+      {
+        "entity_number": 16,
+        "name": "bulk-inserter",
+        "position": {"x": -152.5, "y": 35.5},
+        "direction": 4,
+        "control_behavior": {"circuit_set_filters": true, "stack_control_input_signal": null},
+        "use_filters": true
+      },
+      {
+        "entity_number": 17,
+        "name": "bulk-inserter",
+        "position": {"x": -152.5, "y": 34.5},
+        "direction": 12,
+        "control_behavior": {"circuit_set_filters": true, "stack_control_input_signal": null},
+        "use_filters": true
+      },
+      {
+        "entity_number": 18,
+        "name": "requester-chest",
+        "position": {"x": -153.5, "y": 34.5},
+        "control_behavior": {"read_contents": false, "set_requests": true, "circuit_condition_enabled": false},
+        "request_filters": {"sections": [{"index": 1}]}
+      },
+      {
+        "entity_number": 19,
+        "name": "cargo-wagon",
+        "position": {"x": -151, "y": 35},
+        "enable_logistics_while_moving": false,
+        "orientation": 0,
+        "inventory": null
+      },
+      {"entity_number": 20, "name": "straight-rail", "position": {"x": -151, "y": 35}},
+      {
+        "entity_number": 21,
+        "name": "arithmetic-combinator",
+        "position": {"x": -154.5, "y": 37},
+        "direction": 8,
+        "control_behavior": {
+          "arithmetic_conditions": {
+            "first_signal": {"type": "virtual", "name": "signal-each"},
+            "second_constant": -1,
+            "operation": "*",
+            "output_signal": {"type": "virtual", "name": "signal-each"}
+          }
+        }
+      },
+      {
+        "entity_number": 22,
+        "name": "constant-combinator",
+        "position": {"x": -155.5, "y": 37.5},
+        "control_behavior": {
+          "sections": {
+            "sections": [
+              {
+                "index": 1,
+                "filters": [
+                  {
+                    "index": 1,
+                    "type": "virtual",
+                    "name": "signal-S",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": -1
+                  },
+                  {
+                    "index": 2,
+                    "type": "virtual",
+                    "name": "signal-T",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": -1
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "entity_number": 23,
+        "name": "decider-combinator",
+        "position": {"x": -152.5, "y": 37},
+        "control_behavior": {
+          "decider_conditions": {
+            "conditions": [{"first_signal": {"type": "virtual", "name": "signal-T"}, "comparator": "≠"}],
+            "outputs": [{"signal": {"type": "virtual", "name": "signal-everything"}}],
+            "else_outputs": []
+          }
+        }
+      },
+      {
+        "entity_number": 24,
+        "name": "constant-combinator",
+        "position": {"x": -153.5, "y": 37.5},
+        "control_behavior": {
+          "sections": {
+            "sections": [
+              {
+                "index": 1,
+                "filters": [
+                  {
+                    "index": 1,
+                    "name": "laser-turret",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 150,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 2,
+                    "name": "stone-wall",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 400,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 3,
+                    "name": "rail",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 100,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 4,
+                    "name": "rail-ramp",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 10,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 5,
+                    "name": "rail-support",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 10,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 6,
+                    "name": "substation",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 50,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 7,
+                    "name": "big-electric-pole",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 50,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 8,
+                    "name": "medium-electric-pole",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 50,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 9,
+                    "name": "rail-signal",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 50,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 10,
+                    "name": "gate",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 50,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 11,
+                    "name": "radar",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 10,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 12,
+                    "name": "roboport",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 10,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 13,
+                    "name": "repair-pack",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 100,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 14,
+                    "name": "construction-robot",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 50,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 15,
+                    "name": "artillery-turret",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 1,
+                    "import_from": "nauvis"
+                  },
+                  {
+                    "index": 16,
+                    "name": "small-lamp",
+                    "quality": "normal",
+                    "comparator": "=",
+                    "count": 100,
+                    "import_from": "nauvis"
+                  }
+                ],
+                "group": "Artillery supplies"
+              }
+            ]
+          }
+        }
+      },
+      {"entity_number": 25, "name": "straight-rail", "position": {"x": -151, "y": 37}},
+      {
+        "entity_number": 26,
+        "name": "decider-combinator",
+        "position": {"x": -154.5, "y": 39},
+        "control_behavior": {
+          "decider_conditions": {
+            "conditions": [{"first_signal": {"type": "virtual", "name": "signal-everything"}, "comparator": ">"}],
+            "outputs": [{"signal": {"type": "virtual", "name": "signal-everything"}, "copy_count_from_input": false}],
+            "else_outputs": []
+          }
+        }
+      },
+      {
+        "entity_number": 27,
+        "name": "arithmetic-combinator",
+        "position": {"x": -152.5, "y": 39},
+        "control_behavior": {
+          "arithmetic_conditions": {
+            "first_signal": {"type": "virtual", "name": "signal-each"},
+            "second_constant": -1,
+            "operation": "*",
+            "output_signal": {"type": "virtual", "name": "signal-each"}
+          }
+        }
+      },
+      {
+        "entity_number": 28,
+        "name": "decider-combinator",
+        "position": {"x": -153.5, "y": 39},
+        "direction": 8,
+        "control_behavior": {
+          "decider_conditions": {
+            "conditions": [{"first_signal": {"type": "virtual", "name": "signal-anything"}, "comparator": ">"}],
+            "outputs": [{"signal": {"type": "virtual", "name": "signal-S"}, "copy_count_from_input": false}],
+            "else_outputs": []
+          }
+        }
+      },
+      {"entity_number": 29, "name": "straight-rail", "position": {"x": -151, "y": 39}},
+      {
+        "entity_number": 30,
+        "name": "decider-combinator",
+        "position": {"x": -154.5, "y": 41},
+        "direction": 8,
+        "control_behavior": {
+          "decider_conditions": {
+            "conditions": [{"first_signal": {"type": "virtual", "name": "signal-anything"}, "comparator": ">"}],
+            "outputs": [{"signal": {"type": "virtual", "name": "signal-S"}, "copy_count_from_input": false}],
+            "else_outputs": []
+          }
+        },
+        "player_description": "Send stop when there is an excess."
+      },
+      {"entity_number": 31, "name": "bulk-inserter", "position": {"x": -152.5, "y": 41.5}, "direction": 12},
+      {
+        "entity_number": 32,
+        "name": "requester-chest",
+        "position": {"x": -153.5, "y": 41.5},
+        "request_filters": {
+          "sections": [
+            {
+              "index": 1,
+              "filters": [
+                {
+                  "index": 1,
+                  "name": "nuclear-fuel",
+                  "quality": "normal",
+                  "comparator": "=",
+                  "count": 6,
+                  "import_from": "nauvis"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "entity_number": 33,
+        "name": "locomotive",
+        "position": {"x": -151, "y": 41.99609375},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.5,
+        "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
+        "items": [
+          {
+            "id": {"name": "nuclear-fuel"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 1, "stack": 0},
+                {"inventory": 1, "stack": 1},
+                {"inventory": 1, "stack": 2}
+              ]
+            }
+          }
+        ]
+      },
+      {"entity_number": 34, "name": "straight-rail", "position": {"x": -151, "y": 41}},
+      {"entity_number": 35, "name": "substation", "position": {"x": -153, "y": 43}},
+      {"entity_number": 36, "name": "straight-rail", "position": {"x": -151, "y": 43}},
+      {
+        "entity_number": 37,
+        "name": "train-stop",
+        "position": {"x": -153, "y": 45},
+        "direction": 8,
+        "control_behavior": {
+          "read_from_train": true,
+          "read_stopped_train": true,
+          "train_stopped_signal": {"type": "virtual", "name": "signal-T"}
+        },
+        "station": "wall supply load",
+        "manual_trains_limit": 2
+      },
+      {"entity_number": 38, "name": "straight-rail", "position": {"x": -151, "y": 45}}
+    ],
+    "schedules": [
+      {
+        "locomotives": [3, 33],
+        "schedule": {
+          "records": [
+            {
+              "station": "wall supply load",
+              "wait_conditions": [
+                {
+                  "type": "circuit",
+                  "compare_type": "and",
+                  "condition": {
+                    "first_signal": {"type": "virtual", "name": "signal-S"},
+                    "constant": 0,
+                    "comparator": "="
+                  }
+                },
+                {"type": "time", "compare_type": "and", "ticks": 300}
+              ]
+            },
+            {"station": "wall supply", "wait_conditions": [{"type": "inactivity", "compare_type": "and", "ticks": 60}]}
+          ],
+          "group": "wall supply train"
+        }
+      }
+    ],
+    "stock_connections": [{"stock": 3, "back": 19}, {"stock": 19, "front": 3, "back": 33}, {"stock": 33, "back": 19}],
+    "wires": [
+      [2, 5, 35, 5],
+      [9, 1, 14, 1],
+      [10, 1, 24, 1],
+      [10, 3, 12, 1],
+      [14, 3, 21, 1],
+      [16, 1, 26, 3],
+      [17, 1, 23, 3],
+      [18, 2, 24, 2],
+      [21, 3, 26, 3],
+      [22, 1, 26, 3],
+      [23, 1, 24, 1],
+      [24, 1, 27, 3],
+      [24, 1, 28, 1],
+      [26, 1, 35, 1],
+      [26, 3, 30, 1],
+      [27, 1, 35, 1],
+      [28, 3, 35, 1],
+      [30, 3, 37, 1],
+      [35, 1, 37, 1]
+    ],
+    "item": "blueprint",
+    "label": "wall resupply"
+  }
+}

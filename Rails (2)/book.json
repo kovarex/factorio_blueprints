@@ -1,0 +1,13 @@
+{
+  "index": 3,
+  "id": 41,
+  "blueprint_book": {
+    "item": "blueprint-book",
+    "label": "Rails",
+    "icons": [
+      {"signal": {"type": "virtual", "name": "signal-2"}, "index": 1},
+      {"signal": {"name": "rail"}, "index": 2}
+    ],
+    "active_index": 3
+  }
+}

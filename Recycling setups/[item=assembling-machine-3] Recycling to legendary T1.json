@@ -1,0 +1,1550 @@
+{
+  "index": 1,
+  "id": 36,
+  "blueprint": {
+    "icons": [
+      {"signal": {"type": "quality", "name": "legendary"}, "index": 1},
+      {"signal": {"type": "quality", "name": "legendary"}, "index": 2},
+      {"signal": {"name": "assembling-machine-3"}, "index": 3},
+      {"signal": {"type": "virtual", "name": "signal-1"}, "index": 4}
+    ],
+    "entities": [
+      {"entity_number": 1, "name": "stone-wall", "position": {"x": 547.5, "y": 2771.5}},
+      {"entity_number": 2, "name": "stone-wall", "position": {"x": 546.5, "y": 2771.5}},
+      {"entity_number": 3, "name": "stone-wall", "position": {"x": 549.5, "y": 2771.5}},
+      {"entity_number": 4, "name": "stone-wall", "position": {"x": 548.5, "y": 2771.5}},
+      {"entity_number": 5, "name": "stone-wall", "position": {"x": 551.5, "y": 2771.5}},
+      {"entity_number": 6, "name": "stone-wall", "position": {"x": 550.5, "y": 2771.5}},
+      {"entity_number": 7, "name": "stone-wall", "position": {"x": 553.5, "y": 2771.5}},
+      {"entity_number": 8, "name": "stone-wall", "position": {"x": 552.5, "y": 2771.5}},
+      {"entity_number": 9, "name": "stone-wall", "position": {"x": 555.5, "y": 2771.5}},
+      {"entity_number": 10, "name": "stone-wall", "position": {"x": 554.5, "y": 2771.5}},
+      {"entity_number": 11, "name": "stone-wall", "position": {"x": 557.5, "y": 2771.5}},
+      {"entity_number": 12, "name": "stone-wall", "position": {"x": 556.5, "y": 2771.5}},
+      {"entity_number": 13, "name": "stone-wall", "position": {"x": 559.5, "y": 2771.5}},
+      {"entity_number": 14, "name": "stone-wall", "position": {"x": 558.5, "y": 2771.5}},
+      {"entity_number": 15, "name": "stone-wall", "position": {"x": 561.5, "y": 2771.5}},
+      {"entity_number": 16, "name": "stone-wall", "position": {"x": 560.5, "y": 2771.5}},
+      {"entity_number": 17, "name": "stone-wall", "position": {"x": 563.5, "y": 2771.5}},
+      {"entity_number": 18, "name": "stone-wall", "position": {"x": 562.5, "y": 2771.5}},
+      {"entity_number": 19, "name": "stone-wall", "position": {"x": 565.5, "y": 2771.5}},
+      {"entity_number": 20, "name": "stone-wall", "position": {"x": 564.5, "y": 2771.5}},
+      {"entity_number": 21, "name": "stone-wall", "position": {"x": 566.5, "y": 2771.5}},
+      {"entity_number": 22, "name": "stone-wall", "position": {"x": 546.5, "y": 2773.5}},
+      {"entity_number": 23, "name": "stone-wall", "position": {"x": 546.5, "y": 2772.5}},
+      {"entity_number": 24, "name": "turbo-transport-belt", "position": {"x": 549.5, "y": 2773.5}},
+      {"entity_number": 25, "name": "turbo-transport-belt", "position": {"x": 549.5, "y": 2772.5}, "direction": 4},
+      {"entity_number": 26, "name": "turbo-transport-belt", "position": {"x": 551.5, "y": 2772.5}, "direction": 4},
+      {"entity_number": 27, "name": "turbo-transport-belt", "position": {"x": 550.5, "y": 2772.5}, "direction": 4},
+      {"entity_number": 28, "name": "turbo-transport-belt", "position": {"x": 553.5, "y": 2773.5}},
+      {"entity_number": 29, "name": "turbo-transport-belt", "position": {"x": 553.5, "y": 2772.5}, "direction": 4},
+      {
+        "entity_number": 30,
+        "name": "turbo-underground-belt",
+        "position": {"x": 552.5, "y": 2772.5},
+        "direction": 4,
+        "type": "input"
+      },
+      {
+        "entity_number": 31,
+        "name": "turbo-underground-belt",
+        "position": {"x": 555.5, "y": 2773.5},
+        "direction": 4,
+        "type": "input"
+      },
+      {"entity_number": 32, "name": "turbo-transport-belt", "position": {"x": 555.5, "y": 2772.5}, "direction": 4},
+      {"entity_number": 33, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2772.5}, "direction": 4},
+      {"entity_number": 34, "name": "turbo-transport-belt", "position": {"x": 557.5, "y": 2773.5}, "direction": 4},
+      {"entity_number": 35, "name": "turbo-transport-belt", "position": {"x": 556.5, "y": 2773.5}, "direction": 4},
+      {"entity_number": 36, "name": "turbo-transport-belt", "position": {"x": 557.5, "y": 2772.5}, "direction": 4},
+      {"entity_number": 37, "name": "turbo-transport-belt", "position": {"x": 556.5, "y": 2772.5}, "direction": 4},
+      {
+        "entity_number": 38,
+        "name": "turbo-underground-belt",
+        "position": {"x": 559.5, "y": 2773.5},
+        "direction": 8,
+        "type": "input"
+      },
+      {"entity_number": 39, "name": "turbo-transport-belt", "position": {"x": 558.5, "y": 2773.5}, "direction": 8},
+      {"entity_number": 40, "name": "turbo-transport-belt", "position": {"x": 559.5, "y": 2772.5}, "direction": 8},
+      {"entity_number": 41, "name": "turbo-transport-belt", "position": {"x": 558.5, "y": 2772.5}, "direction": 4},
+      {
+        "entity_number": 42,
+        "name": "bulk-inserter",
+        "position": {"x": 560.5, "y": 2773.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 43,
+        "name": "turbo-underground-belt",
+        "position": {"x": 563.5, "y": 2772.5},
+        "direction": 4,
+        "type": "output"
+      },
+      {"entity_number": 44, "name": "small-lamp", "position": {"x": 562.5, "y": 2772.5}},
+      {
+        "entity_number": 45,
+        "name": "turbo-underground-belt",
+        "position": {"x": 565.5, "y": 2773.5},
+        "direction": 8,
+        "type": "input"
+      },
+      {
+        "entity_number": 46,
+        "name": "bulk-inserter",
+        "position": {"x": 564.5, "y": 2773.5},
+        "direction": 4,
+        "quality": "legendary"
+      },
+      {"entity_number": 47, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2772.5}, "direction": 8},
+      {"entity_number": 48, "name": "turbo-transport-belt", "position": {"x": 564.5, "y": 2772.5}, "direction": 4},
+      {"entity_number": 49, "name": "stone-wall", "position": {"x": 566.5, "y": 2773.5}},
+      {"entity_number": 50, "name": "stone-wall", "position": {"x": 566.5, "y": 2772.5}},
+      {"entity_number": 51, "name": "stone-wall", "position": {"x": 546.5, "y": 2775.5}},
+      {"entity_number": 52, "name": "stone-wall", "position": {"x": 546.5, "y": 2774.5}},
+      {
+        "entity_number": 53,
+        "name": "stack-inserter",
+        "position": {"x": 548.5, "y": 2775.5},
+        "direction": 8,
+        "quality": "legendary"
+      },
+      {"entity_number": 54, "name": "turbo-transport-belt", "position": {"x": 549.5, "y": 2774.5}},
+      {"entity_number": 55, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2774.5}, "direction": 4},
+      {
+        "entity_number": 56,
+        "name": "stack-inserter",
+        "position": {"x": 550.5, "y": 2775.5},
+        "direction": 8,
+        "quality": "legendary"
+      },
+      {"entity_number": 57, "name": "turbo-transport-belt", "position": {"x": 550.5, "y": 2774.5}, "direction": 12},
+      {
+        "entity_number": 58,
+        "name": "stack-inserter",
+        "position": {"x": 552.5, "y": 2775.5},
+        "direction": 8,
+        "quality": "legendary"
+      },
+      {"entity_number": 59, "name": "turbo-transport-belt", "position": {"x": 553.5, "y": 2774.5}},
+      {"entity_number": 60, "name": "turbo-transport-belt", "position": {"x": 552.5, "y": 2774.5}, "direction": 4},
+      {
+        "entity_number": 61,
+        "name": "bulk-inserter",
+        "position": {"x": 555.5, "y": 2775.5},
+        "direction": 8,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 62,
+        "name": "stack-inserter",
+        "position": {"x": 554.5, "y": 2775.5},
+        "direction": 8,
+        "quality": "legendary"
+      },
+      {"entity_number": 63, "name": "turbo-transport-belt", "position": {"x": 555.5, "y": 2774.5}, "direction": 4},
+      {"entity_number": 64, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2774.5}, "direction": 12},
+      {
+        "entity_number": 65,
+        "name": "bulk-inserter",
+        "position": {"x": 557.5, "y": 2775.5},
+        "direction": 8,
+        "quality": "legendary"
+      },
+      {"entity_number": 66, "name": "turbo-transport-belt", "position": {"x": 557.5, "y": 2774.5}, "direction": 12},
+      {"entity_number": 67, "name": "turbo-transport-belt", "position": {"x": 556.5, "y": 2774.5}},
+      {"entity_number": 68, "name": "turbo-transport-belt", "position": {"x": 559.5, "y": 2775.5}, "direction": 8},
+      {"entity_number": 69, "name": "turbo-transport-belt", "position": {"x": 559.5, "y": 2774.5}, "direction": 8},
+      {"entity_number": 70, "name": "turbo-transport-belt", "position": {"x": 558.5, "y": 2774.5}, "direction": 4},
+      {
+        "entity_number": 71,
+        "name": "bulk-inserter",
+        "position": {"x": 560.5, "y": 2775.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 72,
+        "name": "assembling-machine-3",
+        "position": {"x": 562.5, "y": 2774.5},
+        "quality": "legendary",
+        "recipe": "parameter-0",
+        "recipe_quality": "normal",
+        "items": [
+          {
+            "id": {"name": "quality-module-3", "quality": "legendary"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 4, "stack": 0},
+                {"inventory": 4, "stack": 1},
+                {"inventory": 4, "stack": 2},
+                {"inventory": 4, "stack": 3}
+              ]
+            }
+          }
+        ]
+      },
+      {"entity_number": 73, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2775.5}, "direction": 12},
+      {"entity_number": 74, "name": "turbo-transport-belt", "position": {"x": 564.5, "y": 2775.5}, "direction": 8},
+      {"entity_number": 75, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2774.5}, "direction": 8},
+      {
+        "entity_number": 76,
+        "name": "bulk-inserter",
+        "position": {"x": 564.5, "y": 2774.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {"entity_number": 77, "name": "stone-wall", "position": {"x": 566.5, "y": 2775.5}},
+      {"entity_number": 78, "name": "stone-wall", "position": {"x": 566.5, "y": 2774.5}},
+      {"entity_number": 79, "name": "stone-wall", "position": {"x": 546.5, "y": 2777.5}},
+      {"entity_number": 80, "name": "small-lamp", "position": {"x": 547.5, "y": 2776.5}},
+      {"entity_number": 81, "name": "stone-wall", "position": {"x": 546.5, "y": 2776.5}},
+      {
+        "entity_number": 82,
+        "name": "bulk-inserter",
+        "position": {"x": 548.5, "y": 2777.5},
+        "direction": 8,
+        "quality": "legendary"
+      },
+      {"entity_number": 83, "name": "steel-chest", "position": {"x": 548.5, "y": 2776.5}},
+      {
+        "entity_number": 84,
+        "name": "bulk-inserter",
+        "position": {"x": 550.5, "y": 2777.5},
+        "direction": 8,
+        "quality": "legendary"
+      },
+      {"entity_number": 85, "name": "steel-chest", "position": {"x": 550.5, "y": 2776.5}},
+      {
+        "entity_number": 86,
+        "name": "bulk-inserter",
+        "position": {"x": 552.5, "y": 2777.5},
+        "direction": 8,
+        "quality": "legendary"
+      },
+      {"entity_number": 87, "name": "steel-chest", "position": {"x": 552.5, "y": 2776.5}},
+      {
+        "entity_number": 88,
+        "name": "bulk-inserter",
+        "position": {"x": 555.5, "y": 2777.5},
+        "direction": 8,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 89,
+        "name": "bulk-inserter",
+        "position": {"x": 554.5, "y": 2777.5},
+        "direction": 8,
+        "quality": "legendary"
+      },
+      {"entity_number": 90, "name": "steel-chest", "position": {"x": 555.5, "y": 2776.5}},
+      {"entity_number": 91, "name": "steel-chest", "position": {"x": 554.5, "y": 2776.5}},
+      {
+        "entity_number": 92,
+        "name": "bulk-inserter",
+        "position": {"x": 557.5, "y": 2777.5},
+        "direction": 8,
+        "quality": "legendary"
+      },
+      {"entity_number": 93, "name": "steel-chest", "position": {"x": 557.5, "y": 2776.5}},
+      {"entity_number": 94, "name": "small-lamp", "position": {"x": 556.5, "y": 2776.5}},
+      {"entity_number": 95, "name": "turbo-transport-belt", "position": {"x": 558.5, "y": 2777.5}, "direction": 8},
+      {"entity_number": 96, "name": "turbo-transport-belt", "position": {"x": 559.5, "y": 2776.5}, "direction": 12},
+      {"entity_number": 97, "name": "turbo-transport-belt", "position": {"x": 558.5, "y": 2776.5}, "direction": 8},
+      {
+        "entity_number": 98,
+        "name": "bulk-inserter",
+        "position": {"x": 560.5, "y": 2776.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 99,
+        "name": "assembling-machine-3",
+        "position": {"x": 562.5, "y": 2777.5},
+        "quality": "legendary",
+        "recipe": "parameter-0",
+        "recipe_quality": "normal",
+        "items": [
+          {
+            "id": {"name": "quality-module-3", "quality": "legendary"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 4, "stack": 0},
+                {"inventory": 4, "stack": 1},
+                {"inventory": 4, "stack": 2},
+                {"inventory": 4, "stack": 3}
+              ]
+            }
+          }
+        ]
+      },
+      {"entity_number": 100, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2777.5}},
+      {
+        "entity_number": 101,
+        "name": "bulk-inserter",
+        "position": {"x": 564.5, "y": 2777.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {"entity_number": 102, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2776.5}, "direction": 12},
+      {
+        "entity_number": 103,
+        "name": "turbo-underground-belt",
+        "position": {"x": 564.5, "y": 2776.5},
+        "direction": 8,
+        "type": "input"
+      },
+      {"entity_number": 104, "name": "stone-wall", "position": {"x": 566.5, "y": 2777.5}},
+      {"entity_number": 105, "name": "stone-wall", "position": {"x": 566.5, "y": 2776.5}},
+      {"entity_number": 106, "name": "turbo-transport-belt", "position": {"x": 547.5, "y": 2779.5}},
+      {"entity_number": 107, "name": "stone-wall", "position": {"x": 546.5, "y": 2779.5}},
+      {"entity_number": 108, "name": "turbo-transport-belt", "position": {"x": 547.5, "y": 2778.5}, "direction": 4},
+      {"entity_number": 109, "name": "stone-wall", "position": {"x": 546.5, "y": 2778.5}},
+      {
+        "entity_number": 110,
+        "name": "turbo-splitter",
+        "position": {"x": 549.5, "y": 2779},
+        "direction": 4,
+        "filter": {"name": "parameter-2", "quality": "normal", "comparator": "="},
+        "output_priority": "left"
+      },
+      {"entity_number": 111, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2779.5}, "direction": 4},
+      {"entity_number": 112, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2778.5}},
+      {
+        "entity_number": 113,
+        "name": "turbo-splitter",
+        "position": {"x": 551.5, "y": 2779},
+        "direction": 4,
+        "filter": {"name": "parameter-3", "quality": "normal", "comparator": "="},
+        "output_priority": "left"
+      },
+      {"entity_number": 114, "name": "turbo-transport-belt", "position": {"x": 550.5, "y": 2779.5}, "direction": 4},
+      {"entity_number": 115, "name": "turbo-transport-belt", "position": {"x": 550.5, "y": 2778.5}},
+      {
+        "entity_number": 116,
+        "name": "turbo-splitter",
+        "position": {"x": 553.5, "y": 2779},
+        "direction": 4,
+        "filter": {"name": "parameter-4", "quality": "normal", "comparator": "="},
+        "output_priority": "left"
+      },
+      {"entity_number": 117, "name": "turbo-transport-belt", "position": {"x": 552.5, "y": 2779.5}, "direction": 4},
+      {"entity_number": 118, "name": "turbo-transport-belt", "position": {"x": 552.5, "y": 2778.5}},
+      {
+        "entity_number": 119,
+        "name": "turbo-splitter",
+        "position": {"x": 555.5, "y": 2779},
+        "direction": 4,
+        "filter": {"name": "parameter-5", "quality": "normal", "comparator": "="},
+        "output_priority": "left"
+      },
+      {"entity_number": 120, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2779.5}, "direction": 4},
+      {"entity_number": 121, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2778.5}},
+      {"entity_number": 122, "name": "turbo-transport-belt", "position": {"x": 557.5, "y": 2779.5}},
+      {"entity_number": 123, "name": "turbo-transport-belt", "position": {"x": 556.5, "y": 2779.5}, "direction": 4},
+      {"entity_number": 124, "name": "turbo-transport-belt", "position": {"x": 557.5, "y": 2778.5}},
+      {
+        "entity_number": 125,
+        "name": "turbo-underground-belt",
+        "position": {"x": 559.5, "y": 2779.5},
+        "direction": 8,
+        "type": "input"
+      },
+      {"entity_number": 126, "name": "turbo-transport-belt", "position": {"x": 558.5, "y": 2779.5}, "direction": 8},
+      {
+        "entity_number": 127,
+        "name": "turbo-underground-belt",
+        "position": {"x": 559.5, "y": 2778.5},
+        "direction": 8,
+        "type": "output"
+      },
+      {"entity_number": 128, "name": "turbo-transport-belt", "position": {"x": 558.5, "y": 2778.5}, "direction": 8},
+      {
+        "entity_number": 129,
+        "name": "bulk-inserter",
+        "position": {"x": 560.5, "y": 2779.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 130,
+        "name": "bulk-inserter",
+        "position": {"x": 560.5, "y": 2778.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 131,
+        "name": "turbo-underground-belt",
+        "position": {"x": 565.5, "y": 2779.5},
+        "direction": 8,
+        "type": "input"
+      },
+      {
+        "entity_number": 132,
+        "name": "bulk-inserter",
+        "position": {"x": 564.5, "y": 2779.5},
+        "direction": 4,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 133,
+        "name": "turbo-underground-belt",
+        "position": {"x": 565.5, "y": 2778.5},
+        "direction": 8,
+        "type": "output"
+      },
+      {
+        "entity_number": 134,
+        "name": "bulk-inserter",
+        "position": {"x": 564.5, "y": 2778.5},
+        "direction": 4,
+        "quality": "legendary"
+      },
+      {"entity_number": 135, "name": "stone-wall", "position": {"x": 566.5, "y": 2779.5}},
+      {"entity_number": 136, "name": "stone-wall", "position": {"x": 566.5, "y": 2778.5}},
+      {"entity_number": 137, "name": "turbo-transport-belt", "position": {"x": 547.5, "y": 2781.5}},
+      {"entity_number": 138, "name": "stone-wall", "position": {"x": 546.5, "y": 2781.5}},
+      {"entity_number": 139, "name": "stone-wall", "position": {"x": 546.5, "y": 2780.5}},
+      {"entity_number": 140, "name": "turbo-transport-belt", "position": {"x": 549.5, "y": 2781.5}, "direction": 4},
+      {"entity_number": 141, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2781.5}, "direction": 4},
+      {
+        "entity_number": 142,
+        "name": "turbo-splitter",
+        "position": {"x": 548, "y": 2780.5},
+        "filter": {"name": "parameter-1", "quality": "normal", "comparator": "="},
+        "output_priority": "left"
+      },
+      {
+        "entity_number": 143,
+        "name": "turbo-underground-belt",
+        "position": {"x": 550.5, "y": 2781.5},
+        "direction": 4,
+        "type": "input"
+      },
+      {
+        "entity_number": 144,
+        "name": "turbo-underground-belt",
+        "position": {"x": 555.5, "y": 2781.5},
+        "direction": 4,
+        "type": "output"
+      },
+      {"entity_number": 145, "name": "turbo-transport-belt", "position": {"x": 556.5, "y": 2781.5}, "direction": 8},
+      {"entity_number": 146, "name": "turbo-transport-belt", "position": {"x": 559.5, "y": 2781.5}, "direction": 8},
+      {"entity_number": 147, "name": "turbo-transport-belt", "position": {"x": 558.5, "y": 2781.5}, "direction": 4},
+      {"entity_number": 148, "name": "turbo-transport-belt", "position": {"x": 558.5, "y": 2780.5}, "direction": 8},
+      {
+        "entity_number": 149,
+        "name": "bulk-inserter",
+        "position": {"x": 560.5, "y": 2781.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 150,
+        "name": "assembling-machine-3",
+        "position": {"x": 562.5, "y": 2780.5},
+        "quality": "legendary",
+        "recipe": "parameter-0",
+        "recipe_quality": "normal",
+        "items": [
+          {
+            "id": {"name": "quality-module-3", "quality": "legendary"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 4, "stack": 0},
+                {"inventory": 4, "stack": 1},
+                {"inventory": 4, "stack": 2},
+                {"inventory": 4, "stack": 3}
+              ]
+            }
+          }
+        ]
+      },
+      {"entity_number": 151, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2781.5}, "direction": 12},
+      {
+        "entity_number": 152,
+        "name": "turbo-underground-belt",
+        "position": {"x": 564.5, "y": 2781.5},
+        "direction": 8,
+        "type": "output"
+      },
+      {"entity_number": 153, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2780.5}, "direction": 8},
+      {
+        "entity_number": 154,
+        "name": "bulk-inserter",
+        "position": {"x": 564.5, "y": 2780.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {"entity_number": 155, "name": "stone-wall", "position": {"x": 566.5, "y": 2781.5}},
+      {"entity_number": 156, "name": "stone-wall", "position": {"x": 566.5, "y": 2780.5}},
+      {"entity_number": 157, "name": "turbo-transport-belt", "position": {"x": 547.5, "y": 2783.5}},
+      {"entity_number": 158, "name": "stone-wall", "position": {"x": 546.5, "y": 2783.5}},
+      {"entity_number": 159, "name": "turbo-transport-belt", "position": {"x": 547.5, "y": 2782.5}},
+      {"entity_number": 160, "name": "stone-wall", "position": {"x": 546.5, "y": 2782.5}},
+      {"entity_number": 161, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2783.5}},
+      {"entity_number": 162, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2782.5}},
+      {
+        "entity_number": 163,
+        "name": "roboport",
+        "position": {"x": 553, "y": 2783},
+        "quality": "legendary",
+        "request_filters": {"sections": [{"index": 1}]}
+      },
+      {"entity_number": 164, "name": "turbo-transport-belt", "position": {"x": 556.5, "y": 2783.5}, "direction": 8},
+      {"entity_number": 165, "name": "turbo-transport-belt", "position": {"x": 556.5, "y": 2782.5}, "direction": 8},
+      {"entity_number": 166, "name": "substation", "position": {"x": 558, "y": 2783}, "quality": "legendary"},
+      {"entity_number": 167, "name": "turbo-transport-belt", "position": {"x": 559.5, "y": 2782.5}, "direction": 8},
+      {
+        "entity_number": 168,
+        "name": "bulk-inserter",
+        "position": {"x": 560.5, "y": 2782.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 169,
+        "name": "assembling-machine-3",
+        "position": {"x": 562.5, "y": 2783.5},
+        "quality": "legendary",
+        "recipe": "parameter-0",
+        "recipe_quality": "normal",
+        "items": [
+          {
+            "id": {"name": "quality-module-3", "quality": "legendary"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 4, "stack": 0},
+                {"inventory": 4, "stack": 1},
+                {"inventory": 4, "stack": 2},
+                {"inventory": 4, "stack": 3}
+              ]
+            }
+          }
+        ]
+      },
+      {"entity_number": 170, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2783.5}},
+      {
+        "entity_number": 171,
+        "name": "bulk-inserter",
+        "position": {"x": 564.5, "y": 2783.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {"entity_number": 172, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2782.5}, "direction": 12},
+      {
+        "entity_number": 173,
+        "name": "turbo-underground-belt",
+        "position": {"x": 564.5, "y": 2782.5},
+        "direction": 8,
+        "type": "input"
+      },
+      {"entity_number": 174, "name": "stone-wall", "position": {"x": 566.5, "y": 2783.5}},
+      {"entity_number": 175, "name": "stone-wall", "position": {"x": 566.5, "y": 2782.5}},
+      {"entity_number": 176, "name": "stone-wall", "position": {"x": 546.5, "y": 2785.5}},
+      {"entity_number": 177, "name": "turbo-transport-belt", "position": {"x": 547.5, "y": 2784.5}},
+      {"entity_number": 178, "name": "stone-wall", "position": {"x": 546.5, "y": 2784.5}},
+      {
+        "entity_number": 179,
+        "name": "turbo-splitter",
+        "position": {"x": 548, "y": 2785.5},
+        "filter": {"quality": "normal", "comparator": "="},
+        "output_priority": "left"
+      },
+      {"entity_number": 180, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2784.5}},
+      {
+        "entity_number": 181,
+        "name": "turbo-splitter",
+        "position": {"x": 557, "y": 2785.5},
+        "direction": 8,
+        "filter": {"quality": "uncommon", "comparator": "="},
+        "output_priority": "left"
+      },
+      {"entity_number": 182, "name": "turbo-transport-belt", "position": {"x": 556.5, "y": 2784.5}, "direction": 8},
+      {"entity_number": 183, "name": "steel-chest", "position": {"x": 559.5, "y": 2785.5}},
+      {
+        "entity_number": 184,
+        "name": "bulk-inserter",
+        "position": {"x": 558.5, "y": 2785.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 185,
+        "name": "turbo-underground-belt",
+        "position": {"x": 559.5, "y": 2784.5},
+        "direction": 8,
+        "type": "output"
+      },
+      {
+        "entity_number": 186,
+        "name": "bulk-inserter",
+        "position": {"x": 560.5, "y": 2785.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 187,
+        "name": "bulk-inserter",
+        "position": {"x": 560.5, "y": 2784.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 188,
+        "name": "turbo-underground-belt",
+        "position": {"x": 564.5, "y": 2785.5},
+        "direction": 8,
+        "type": "output"
+      },
+      {
+        "entity_number": 189,
+        "name": "turbo-underground-belt",
+        "position": {"x": 565.5, "y": 2784.5},
+        "direction": 8,
+        "type": "output"
+      },
+      {
+        "entity_number": 190,
+        "name": "bulk-inserter",
+        "position": {"x": 564.5, "y": 2784.5},
+        "direction": 4,
+        "quality": "legendary"
+      },
+      {"entity_number": 191, "name": "stone-wall", "position": {"x": 566.5, "y": 2785.5}},
+      {"entity_number": 192, "name": "stone-wall", "position": {"x": 566.5, "y": 2784.5}},
+      {"entity_number": 193, "name": "turbo-transport-belt", "position": {"x": 547.5, "y": 2787.5}, "direction": 4},
+      {"entity_number": 194, "name": "stone-wall", "position": {"x": 546.5, "y": 2787.5}},
+      {"entity_number": 195, "name": "turbo-underground-belt", "position": {"x": 547.5, "y": 2786.5}, "type": "output"},
+      {"entity_number": 196, "name": "stone-wall", "position": {"x": 546.5, "y": 2786.5}},
+      {"entity_number": 197, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2787.5}},
+      {"entity_number": 198, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2786.5}},
+      {
+        "entity_number": 199,
+        "name": "recycler",
+        "position": {"x": 551, "y": 2786},
+        "direction": 12,
+        "quality": "legendary",
+        "items": [
+          {
+            "id": {"name": "quality-module-3", "quality": "legendary"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 4, "stack": 0},
+                {"inventory": 4, "stack": 1},
+                {"inventory": 4, "stack": 2},
+                {"inventory": 4, "stack": 3}
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "entity_number": 200,
+        "name": "bulk-inserter",
+        "position": {"x": 553.5, "y": 2786.5},
+        "direction": 4,
+        "quality": "legendary"
+      },
+      {"entity_number": 201, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2787.5}},
+      {"entity_number": 202, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2786.5}},
+      {"entity_number": 203, "name": "turbo-transport-belt", "position": {"x": 557.5, "y": 2787.5}, "direction": 4},
+      {"entity_number": 204, "name": "turbo-transport-belt", "position": {"x": 556.5, "y": 2787.5}, "direction": 8},
+      {"entity_number": 205, "name": "turbo-transport-belt", "position": {"x": 557.5, "y": 2786.5}, "direction": 8},
+      {"entity_number": 206, "name": "turbo-transport-belt", "position": {"x": 556.5, "y": 2786.5}, "direction": 8},
+      {"entity_number": 207, "name": "steel-chest", "position": {"x": 559.5, "y": 2787.5}},
+      {
+        "entity_number": 208,
+        "name": "bulk-inserter",
+        "position": {"x": 558.5, "y": 2787.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {"entity_number": 209, "name": "steel-chest", "position": {"x": 559.5, "y": 2786.5}},
+      {
+        "entity_number": 210,
+        "name": "bulk-inserter",
+        "position": {"x": 558.5, "y": 2786.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 211,
+        "name": "bulk-inserter",
+        "position": {"x": 560.5, "y": 2787.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 212,
+        "name": "bulk-inserter",
+        "position": {"x": 560.5, "y": 2786.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 213,
+        "name": "assembling-machine-3",
+        "position": {"x": 562.5, "y": 2786.5},
+        "quality": "legendary",
+        "recipe": "parameter-0",
+        "recipe_quality": "uncommon",
+        "items": [
+          {
+            "id": {"name": "quality-module-3", "quality": "legendary"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 4, "stack": 0},
+                {"inventory": 4, "stack": 1},
+                {"inventory": 4, "stack": 2},
+                {"inventory": 4, "stack": 3}
+              ]
+            }
+          }
+        ]
+      },
+      {"entity_number": 214, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2787.5}, "direction": 8},
+      {
+        "entity_number": 215,
+        "name": "bulk-inserter",
+        "position": {"x": 564.5, "y": 2787.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {"entity_number": 216, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2786.5}, "direction": 8},
+      {"entity_number": 217, "name": "turbo-transport-belt", "position": {"x": 564.5, "y": 2786.5}, "direction": 4},
+      {"entity_number": 218, "name": "stone-wall", "position": {"x": 566.5, "y": 2787.5}},
+      {"entity_number": 219, "name": "stone-wall", "position": {"x": 566.5, "y": 2786.5}},
+      {"entity_number": 220, "name": "stone-wall", "position": {"x": 546.5, "y": 2788.5}},
+      {"entity_number": 221, "name": "stone-wall", "position": {"x": 546.5, "y": 2789.5}},
+      {"entity_number": 222, "name": "turbo-transport-belt", "position": {"x": 547.5, "y": 2789.5}},
+      {"entity_number": 223, "name": "turbo-transport-belt", "position": {"x": 547.5, "y": 2788.5}},
+      {"entity_number": 224, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2789.5}, "direction": 12},
+      {"entity_number": 225, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2788.5}},
+      {
+        "entity_number": 226,
+        "name": "recycler",
+        "position": {"x": 551, "y": 2788},
+        "direction": 12,
+        "quality": "legendary",
+        "items": [
+          {
+            "id": {"name": "quality-module-3", "quality": "legendary"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 4, "stack": 0},
+                {"inventory": 4, "stack": 1},
+                {"inventory": 4, "stack": 2},
+                {"inventory": 4, "stack": 3}
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "entity_number": 227,
+        "name": "bulk-inserter",
+        "position": {"x": 553.5, "y": 2789.5},
+        "direction": 4,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 228,
+        "name": "bulk-inserter",
+        "position": {"x": 553.5, "y": 2788.5},
+        "direction": 4,
+        "quality": "legendary"
+      },
+      {"entity_number": 229, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2788.5}},
+      {"entity_number": 230, "name": "small-lamp", "position": {"x": 555.5, "y": 2788.5}},
+      {"entity_number": 231, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2789.5}},
+      {
+        "entity_number": 232,
+        "name": "display-panel",
+        "position": {"x": 555.5, "y": 2789.5},
+        "icon": {"name": "parameter-0"},
+        "show_in_chart": true
+      },
+      {"entity_number": 233, "name": "turbo-transport-belt", "position": {"x": 556.5, "y": 2789.5}, "direction": 8},
+      {
+        "entity_number": 234,
+        "name": "turbo-splitter",
+        "position": {"x": 557, "y": 2788.5},
+        "direction": 8,
+        "filter": {"quality": "rare", "comparator": "="},
+        "output_priority": "left"
+      },
+      {"entity_number": 235, "name": "turbo-transport-belt", "position": {"x": 557.5, "y": 2789.5}, "direction": 8},
+      {
+        "entity_number": 236,
+        "name": "bulk-inserter",
+        "position": {"x": 558.5, "y": 2789.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {"entity_number": 237, "name": "steel-chest", "position": {"x": 559.5, "y": 2789.5}},
+      {"entity_number": 238, "name": "steel-chest", "position": {"x": 559.5, "y": 2788.5}},
+      {
+        "entity_number": 239,
+        "name": "bulk-inserter",
+        "position": {"x": 558.5, "y": 2788.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 240,
+        "name": "bulk-inserter",
+        "position": {"x": 560.5, "y": 2789.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 241,
+        "name": "bulk-inserter",
+        "position": {"x": 560.5, "y": 2788.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 242,
+        "name": "assembling-machine-3",
+        "position": {"x": 562.5, "y": 2789.5},
+        "quality": "legendary",
+        "recipe": "parameter-0",
+        "recipe_quality": "rare",
+        "items": [
+          {
+            "id": {"name": "quality-module-3", "quality": "legendary"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 4, "stack": 0},
+                {"inventory": 4, "stack": 1},
+                {"inventory": 4, "stack": 2},
+                {"inventory": 4, "stack": 3}
+              ]
+            }
+          }
+        ]
+      },
+      {"entity_number": 243, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2789.5}, "direction": 8},
+      {"entity_number": 244, "name": "small-lamp", "position": {"x": 564.5, "y": 2789.5}},
+      {"entity_number": 245, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2788.5}, "direction": 8},
+      {
+        "entity_number": 246,
+        "name": "bulk-inserter",
+        "position": {"x": 564.5, "y": 2788.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {"entity_number": 247, "name": "stone-wall", "position": {"x": 566.5, "y": 2789.5}},
+      {"entity_number": 248, "name": "stone-wall", "position": {"x": 566.5, "y": 2788.5}},
+      {"entity_number": 249, "name": "stone-wall", "position": {"x": 546.5, "y": 2790.5}},
+      {"entity_number": 250, "name": "turbo-underground-belt", "position": {"x": 547.5, "y": 2790.5}, "type": "input"},
+      {"entity_number": 251, "name": "turbo-transport-belt", "position": {"x": 547.5, "y": 2791.5}},
+      {"entity_number": 252, "name": "stone-wall", "position": {"x": 546.5, "y": 2791.5}},
+      {"entity_number": 253, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2790.5}},
+      {"entity_number": 254, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2791.5}},
+      {
+        "entity_number": 255,
+        "name": "recycler",
+        "position": {"x": 551, "y": 2790},
+        "direction": 12,
+        "quality": "legendary",
+        "items": [
+          {
+            "id": {"name": "quality-module-3", "quality": "legendary"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 4, "stack": 0},
+                {"inventory": 4, "stack": 1},
+                {"inventory": 4, "stack": 2},
+                {"inventory": 4, "stack": 3}
+              ]
+            }
+          }
+        ]
+      },
+      {"entity_number": 256, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2790.5}},
+      {"entity_number": 257, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2791.5}},
+      {"entity_number": 258, "name": "turbo-transport-belt", "position": {"x": 556.5, "y": 2790.5}, "direction": 8},
+      {
+        "entity_number": 259,
+        "name": "turbo-splitter",
+        "position": {"x": 557, "y": 2791.5},
+        "direction": 8,
+        "filter": {"quality": "epic", "comparator": "="},
+        "output_priority": "left"
+      },
+      {"entity_number": 260, "name": "turbo-transport-belt", "position": {"x": 557.5, "y": 2790.5}, "direction": 4},
+      {
+        "entity_number": 261,
+        "name": "bulk-inserter",
+        "position": {"x": 558.5, "y": 2791.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {"entity_number": 262, "name": "steel-chest", "position": {"x": 559.5, "y": 2791.5}},
+      {"entity_number": 263, "name": "steel-chest", "position": {"x": 559.5, "y": 2790.5}},
+      {
+        "entity_number": 264,
+        "name": "bulk-inserter",
+        "position": {"x": 558.5, "y": 2790.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 265,
+        "name": "bulk-inserter",
+        "position": {"x": 560.5, "y": 2790.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 266,
+        "name": "bulk-inserter",
+        "position": {"x": 560.5, "y": 2791.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {"entity_number": 267, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2791.5}, "direction": 8},
+      {"entity_number": 268, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2790.5}, "direction": 8},
+      {"entity_number": 269, "name": "stone-wall", "position": {"x": 566.5, "y": 2791.5}},
+      {"entity_number": 270, "name": "stone-wall", "position": {"x": 566.5, "y": 2790.5}},
+      {"entity_number": 271, "name": "turbo-transport-belt", "position": {"x": 547.5, "y": 2793.5}},
+      {"entity_number": 272, "name": "stone-wall", "position": {"x": 546.5, "y": 2793.5}},
+      {"entity_number": 273, "name": "turbo-transport-belt", "position": {"x": 547.5, "y": 2792.5}},
+      {"entity_number": 274, "name": "stone-wall", "position": {"x": 546.5, "y": 2792.5}},
+      {"entity_number": 275, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2793.5}},
+      {"entity_number": 276, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2792.5}},
+      {
+        "entity_number": 277,
+        "name": "recycler",
+        "position": {"x": 551, "y": 2792},
+        "direction": 12,
+        "quality": "legendary",
+        "items": [
+          {
+            "id": {"name": "quality-module-3", "quality": "legendary"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 4, "stack": 0},
+                {"inventory": 4, "stack": 1},
+                {"inventory": 4, "stack": 2},
+                {"inventory": 4, "stack": 3}
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "entity_number": 278,
+        "name": "bulk-inserter",
+        "position": {"x": 553.5, "y": 2793.5},
+        "direction": 4,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 279,
+        "name": "bulk-inserter",
+        "position": {"x": 553.5, "y": 2792.5},
+        "direction": 4,
+        "quality": "legendary"
+      },
+      {"entity_number": 280, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2793.5}},
+      {"entity_number": 281, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2792.5}},
+      {"entity_number": 282, "name": "turbo-transport-belt", "position": {"x": 556.5, "y": 2793.5}, "direction": 8},
+      {"entity_number": 283, "name": "turbo-transport-belt", "position": {"x": 557.5, "y": 2792.5}, "direction": 8},
+      {"entity_number": 284, "name": "turbo-transport-belt", "position": {"x": 557.5, "y": 2793.5}, "direction": 4},
+      {"entity_number": 285, "name": "turbo-transport-belt", "position": {"x": 556.5, "y": 2792.5}, "direction": 8},
+      {"entity_number": 286, "name": "steel-chest", "position": {"x": 559.5, "y": 2792.5}},
+      {
+        "entity_number": 287,
+        "name": "bulk-inserter",
+        "position": {"x": 558.5, "y": 2792.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 288,
+        "name": "bulk-inserter",
+        "position": {"x": 558.5, "y": 2793.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {"entity_number": 289, "name": "steel-chest", "position": {"x": 559.5, "y": 2793.5}},
+      {
+        "entity_number": 290,
+        "name": "bulk-inserter",
+        "position": {"x": 560.5, "y": 2792.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 291,
+        "name": "bulk-inserter",
+        "position": {"x": 560.5, "y": 2793.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 292,
+        "name": "assembling-machine-3",
+        "position": {"x": 562.5, "y": 2792.5},
+        "quality": "legendary",
+        "recipe": "parameter-0",
+        "recipe_quality": "epic",
+        "items": [
+          {
+            "id": {"name": "quality-module-3", "quality": "legendary"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 4, "stack": 0},
+                {"inventory": 4, "stack": 1},
+                {"inventory": 4, "stack": 2},
+                {"inventory": 4, "stack": 3}
+              ]
+            }
+          }
+        ]
+      },
+      {"entity_number": 293, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2792.5}, "direction": 8},
+      {"entity_number": 294, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2793.5}, "direction": 8},
+      {
+        "entity_number": 295,
+        "name": "bulk-inserter",
+        "position": {"x": 564.5, "y": 2793.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {"entity_number": 296, "name": "stone-wall", "position": {"x": 566.5, "y": 2792.5}},
+      {"entity_number": 297, "name": "stone-wall", "position": {"x": 566.5, "y": 2793.5}},
+      {"entity_number": 298, "name": "stone-wall", "position": {"x": 546.5, "y": 2795.5}},
+      {"entity_number": 299, "name": "turbo-transport-belt", "position": {"x": 547.5, "y": 2795.5}},
+      {"entity_number": 300, "name": "turbo-transport-belt", "position": {"x": 547.5, "y": 2794.5}},
+      {"entity_number": 301, "name": "stone-wall", "position": {"x": 546.5, "y": 2794.5}},
+      {"entity_number": 302, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2794.5}},
+      {
+        "entity_number": 303,
+        "name": "recycler",
+        "position": {"x": 551, "y": 2794},
+        "direction": 12,
+        "quality": "legendary",
+        "items": [
+          {
+            "id": {"name": "quality-module-3", "quality": "legendary"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 4, "stack": 0},
+                {"inventory": 4, "stack": 1},
+                {"inventory": 4, "stack": 2},
+                {"inventory": 4, "stack": 3}
+              ]
+            }
+          }
+        ]
+      },
+      {"entity_number": 304, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2795.5}},
+      {"entity_number": 305, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2794.5}},
+      {"entity_number": 306, "name": "turbo-transport-belt", "position": {"x": 556.5, "y": 2795.5}, "direction": 4},
+      {"entity_number": 307, "name": "turbo-transport-belt", "position": {"x": 557.5, "y": 2795.5}, "direction": 4},
+      {"entity_number": 308, "name": "turbo-transport-belt", "position": {"x": 556.5, "y": 2794.5}, "direction": 8},
+      {"entity_number": 309, "name": "steel-chest", "position": {"x": 559.5, "y": 2795.5}},
+      {
+        "entity_number": 310,
+        "name": "bulk-inserter",
+        "position": {"x": 558.5, "y": 2795.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 311,
+        "name": "bulk-inserter",
+        "position": {"x": 560.5, "y": 2795.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 312,
+        "name": "assembling-machine-3",
+        "position": {"x": 562.5, "y": 2795.5},
+        "quality": "legendary",
+        "recipe": "parameter-0",
+        "recipe_quality": "legendary"
+      },
+      {
+        "entity_number": 313,
+        "name": "bulk-inserter",
+        "position": {"x": 564.5, "y": 2794.5},
+        "direction": 12,
+        "quality": "legendary"
+      },
+      {"entity_number": 314, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2795.5}, "direction": 8},
+      {"entity_number": 315, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2794.5}, "direction": 8},
+      {"entity_number": 316, "name": "stone-wall", "position": {"x": 566.5, "y": 2795.5}},
+      {"entity_number": 317, "name": "stone-wall", "position": {"x": 566.5, "y": 2794.5}},
+      {"entity_number": 318, "name": "stone-wall", "position": {"x": 546.5, "y": 2797.5}},
+      {"entity_number": 319, "name": "stone-wall", "position": {"x": 546.5, "y": 2796.5}},
+      {"entity_number": 320, "name": "turbo-transport-belt", "position": {"x": 547.5, "y": 2796.5}},
+      {"entity_number": 321, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2797.5}},
+      {"entity_number": 322, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2796.5}, "direction": 12},
+      {
+        "entity_number": 323,
+        "name": "recycler",
+        "position": {"x": 551, "y": 2796},
+        "direction": 12,
+        "quality": "legendary",
+        "items": [
+          {
+            "id": {"name": "quality-module-3", "quality": "legendary"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 4, "stack": 0},
+                {"inventory": 4, "stack": 1},
+                {"inventory": 4, "stack": 2},
+                {"inventory": 4, "stack": 3}
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "entity_number": 324,
+        "name": "bulk-inserter",
+        "position": {"x": 553.5, "y": 2797.5},
+        "direction": 4,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 325,
+        "name": "bulk-inserter",
+        "position": {"x": 553.5, "y": 2796.5},
+        "direction": 4,
+        "quality": "legendary"
+      },
+      {"entity_number": 326, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2797.5}},
+      {"entity_number": 327, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2796.5}},
+      {"entity_number": 328, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2797.5}, "direction": 8},
+      {"entity_number": 329, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2796.5}, "direction": 8},
+      {"entity_number": 330, "name": "stone-wall", "position": {"x": 566.5, "y": 2797.5}},
+      {"entity_number": 331, "name": "stone-wall", "position": {"x": 566.5, "y": 2796.5}},
+      {"entity_number": 332, "name": "turbo-transport-belt", "position": {"x": 547.5, "y": 2799.5}, "direction": 4},
+      {"entity_number": 333, "name": "stone-wall", "position": {"x": 546.5, "y": 2798.5}},
+      {"entity_number": 334, "name": "stone-wall", "position": {"x": 546.5, "y": 2799.5}},
+      {"entity_number": 335, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2799.5}},
+      {"entity_number": 336, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2798.5}},
+      {
+        "entity_number": 337,
+        "name": "recycler",
+        "position": {"x": 551, "y": 2798},
+        "direction": 12,
+        "quality": "legendary",
+        "items": [
+          {
+            "id": {"name": "quality-module-3", "quality": "legendary"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 4, "stack": 0},
+                {"inventory": 4, "stack": 1},
+                {"inventory": 4, "stack": 2},
+                {"inventory": 4, "stack": 3}
+              ]
+            }
+          }
+        ]
+      },
+      {"entity_number": 338, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2799.5}},
+      {"entity_number": 339, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2798.5}},
+      {
+        "entity_number": 340,
+        "name": "roboport",
+        "position": {"x": 559, "y": 2799},
+        "quality": "legendary",
+        "request_filters": {"sections": [{"index": 1}]}
+      },
+      {
+        "entity_number": 341,
+        "name": "roboport",
+        "position": {"x": 563, "y": 2799},
+        "quality": "legendary",
+        "request_filters": {"sections": [{"index": 1}]}
+      },
+      {"entity_number": 342, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2798.5}, "direction": 8},
+      {"entity_number": 343, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2799.5}, "direction": 8},
+      {"entity_number": 344, "name": "stone-wall", "position": {"x": 566.5, "y": 2799.5}},
+      {"entity_number": 345, "name": "stone-wall", "position": {"x": 566.5, "y": 2798.5}},
+      {"entity_number": 346, "name": "turbo-transport-belt", "position": {"x": 547.5, "y": 2801.5}},
+      {"entity_number": 347, "name": "stone-wall", "position": {"x": 546.5, "y": 2801.5}},
+      {"entity_number": 348, "name": "turbo-transport-belt", "position": {"x": 547.5, "y": 2800.5}},
+      {"entity_number": 349, "name": "stone-wall", "position": {"x": 546.5, "y": 2800.5}},
+      {"entity_number": 350, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2801.5}, "direction": 12},
+      {"entity_number": 351, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2800.5}},
+      {
+        "entity_number": 352,
+        "name": "recycler",
+        "position": {"x": 551, "y": 2800},
+        "direction": 12,
+        "quality": "legendary",
+        "items": [
+          {
+            "id": {"name": "quality-module-3", "quality": "legendary"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 4, "stack": 0},
+                {"inventory": 4, "stack": 1},
+                {"inventory": 4, "stack": 2},
+                {"inventory": 4, "stack": 3}
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "entity_number": 353,
+        "name": "bulk-inserter",
+        "position": {"x": 553.5, "y": 2801.5},
+        "direction": 4,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 354,
+        "name": "bulk-inserter",
+        "position": {"x": 553.5, "y": 2800.5},
+        "direction": 4,
+        "quality": "legendary"
+      },
+      {"entity_number": 355, "name": "turbo-transport-belt", "position": {"x": 555.5, "y": 2801.5}, "direction": 8},
+      {"entity_number": 356, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2801.5}},
+      {"entity_number": 357, "name": "small-lamp", "position": {"x": 555.5, "y": 2800.5}},
+      {"entity_number": 358, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2800.5}},
+      {"entity_number": 359, "name": "turbo-transport-belt", "position": {"x": 557.5, "y": 2801.5}, "direction": 12},
+      {"entity_number": 360, "name": "turbo-transport-belt", "position": {"x": 556.5, "y": 2801.5}, "direction": 12},
+      {"entity_number": 361, "name": "turbo-transport-belt", "position": {"x": 559.5, "y": 2801.5}, "direction": 12},
+      {"entity_number": 362, "name": "turbo-transport-belt", "position": {"x": 558.5, "y": 2801.5}, "direction": 12},
+      {"entity_number": 363, "name": "turbo-transport-belt", "position": {"x": 561.5, "y": 2801.5}, "direction": 12},
+      {"entity_number": 364, "name": "turbo-transport-belt", "position": {"x": 560.5, "y": 2801.5}, "direction": 12},
+      {
+        "entity_number": 365,
+        "name": "turbo-transport-belt",
+        "position": {"x": 563.5, "y": 2801.5},
+        "direction": 12,
+        "control_behavior": {"circuit_read_hand_contents": true, "circuit_contents_read_mode": 2}
+      },
+      {"entity_number": 366, "name": "turbo-transport-belt", "position": {"x": 562.5, "y": 2801.5}, "direction": 12},
+      {
+        "entity_number": 367,
+        "name": "turbo-transport-belt",
+        "position": {"x": 565.5, "y": 2801.5},
+        "direction": 12,
+        "control_behavior": {"circuit_read_hand_contents": true, "circuit_contents_read_mode": 2}
+      },
+      {"entity_number": 368, "name": "turbo-transport-belt", "position": {"x": 565.5, "y": 2800.5}, "direction": 8},
+      {"entity_number": 369, "name": "stone-wall", "position": {"x": 566.5, "y": 2801.5}},
+      {"entity_number": 370, "name": "stone-wall", "position": {"x": 566.5, "y": 2800.5}},
+      {"entity_number": 371, "name": "stone-wall", "position": {"x": 546.5, "y": 2803.5}},
+      {"entity_number": 372, "name": "stone-wall", "position": {"x": 546.5, "y": 2802.5}},
+      {"entity_number": 373, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2803.5}},
+      {"entity_number": 374, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2802.5}},
+      {
+        "entity_number": 375,
+        "name": "recycler",
+        "position": {"x": 551, "y": 2802},
+        "direction": 12,
+        "quality": "legendary",
+        "items": [
+          {
+            "id": {"name": "quality-module-3", "quality": "legendary"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 4, "stack": 0},
+                {"inventory": 4, "stack": 1},
+                {"inventory": 4, "stack": 2},
+                {"inventory": 4, "stack": 3}
+              ]
+            }
+          }
+        ]
+      },
+      {"entity_number": 376, "name": "turbo-transport-belt", "position": {"x": 555.5, "y": 2803.5}, "direction": 8},
+      {"entity_number": 377, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2803.5}},
+      {"entity_number": 378, "name": "turbo-transport-belt", "position": {"x": 555.5, "y": 2802.5}, "direction": 8},
+      {"entity_number": 379, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2802.5}},
+      {"entity_number": 380, "name": "turbo-transport-belt", "position": {"x": 558.5, "y": 2803.5}},
+      {
+        "entity_number": 381,
+        "name": "stack-inserter",
+        "position": {"x": 559.5, "y": 2803.5},
+        "direction": 4,
+        "control_behavior": {
+          "circuit_enabled": true,
+          "circuit_condition": {
+            "first_signal": {"type": "virtual", "name": "signal-check"},
+            "constant": 1,
+            "comparator": "="
+          }
+        },
+        "quality": "legendary",
+        "filters": [{"index": 1, "name": "parameter-0", "quality": "uncommon", "comparator": "="}],
+        "use_filters": true
+      },
+      {"entity_number": 382, "name": "turbo-transport-belt", "position": {"x": 558.5, "y": 2802.5}},
+      {
+        "entity_number": 383,
+        "name": "requester-chest",
+        "position": {"x": 560.5, "y": 2803.5},
+        "control_behavior": {
+          "circuit_condition_enabled": true,
+          "circuit_condition": {
+            "first_signal": {"name": "parameter-0", "quality": "legendary"},
+            "constant": 200,
+            "comparator": "<"
+          }
+        },
+        "request_filters": {
+          "sections": [
+            {
+              "index": 1,
+              "filters": [
+                {
+                  "index": 1,
+                  "name": "parameter-0",
+                  "quality": "normal",
+                  "comparator": "=",
+                  "count": 400,
+                  "import_from": "nauvis"
+                },
+                {
+                  "index": 2,
+                  "name": "parameter-0",
+                  "quality": "uncommon",
+                  "comparator": "=",
+                  "count": 200,
+                  "import_from": "nauvis"
+                },
+                {
+                  "index": 3,
+                  "name": "parameter-0",
+                  "quality": "rare",
+                  "comparator": "=",
+                  "count": 200,
+                  "import_from": "nauvis"
+                },
+                {
+                  "index": 4,
+                  "name": "parameter-0",
+                  "quality": "epic",
+                  "comparator": "=",
+                  "count": 200,
+                  "import_from": "nauvis"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "entity_number": 384,
+        "name": "stack-inserter",
+        "position": {"x": 560.5, "y": 2802.5},
+        "direction": 8,
+        "control_behavior": {
+          "circuit_enabled": true,
+          "circuit_condition": {
+            "first_signal": {"type": "virtual", "name": "signal-check"},
+            "constant": 1,
+            "comparator": "="
+          },
+          "stack_control_input_signal": null
+        },
+        "quality": "legendary",
+        "filters": [{"index": 1, "name": "parameter-0", "quality": "normal", "comparator": "="}],
+        "use_filters": true
+      },
+      {"entity_number": 385, "name": "bulk-inserter", "position": {"x": 563.5, "y": 2803.5}, "quality": "legendary"},
+      {
+        "entity_number": 386,
+        "name": "decider-combinator",
+        "position": {"x": 562, "y": 2803.5},
+        "direction": 12,
+        "control_behavior": {
+          "decider_conditions": {
+            "conditions": [{"first_signal": {"type": "virtual", "name": "signal-X"}, "constant": 250}],
+            "outputs": [{"signal": {"type": "virtual", "name": "signal-check"}, "copy_count_from_input": false}],
+            "else_outputs": []
+          }
+        }
+      },
+      {"entity_number": 387, "name": "turbo-transport-belt", "position": {"x": 563.5, "y": 2802.5}, "direction": 8},
+      {
+        "entity_number": 388,
+        "name": "arithmetic-combinator",
+        "position": {"x": 562, "y": 2802.5},
+        "direction": 12,
+        "control_behavior": {
+          "arithmetic_conditions": {
+            "first_signal": {"type": "virtual", "name": "signal-each"},
+            "second_constant": 1,
+            "operation": "*",
+            "output_signal": {"type": "virtual", "name": "signal-X"}
+          }
+        }
+      },
+      {"entity_number": 389, "name": "small-lamp", "position": {"x": 564.5, "y": 2803.5}},
+      {
+        "entity_number": 390,
+        "name": "turbo-splitter",
+        "position": {"x": 564.5, "y": 2802},
+        "direction": 12,
+        "filter": {"quality": "legendary", "comparator": "="},
+        "output_priority": "left"
+      },
+      {"entity_number": 391, "name": "stone-wall", "position": {"x": 566.5, "y": 2802.5}},
+      {"entity_number": 392, "name": "stone-wall", "position": {"x": 566.5, "y": 2803.5}},
+      {"entity_number": 393, "name": "stone-wall", "position": {"x": 546.5, "y": 2805.5}},
+      {"entity_number": 394, "name": "stone-wall", "position": {"x": 546.5, "y": 2804.5}},
+      {"entity_number": 395, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2805.5}},
+      {"entity_number": 396, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2804.5}},
+      {
+        "entity_number": 397,
+        "name": "recycler",
+        "position": {"x": 551, "y": 2804},
+        "direction": 12,
+        "quality": "legendary",
+        "items": [
+          {
+            "id": {"name": "quality-module-3", "quality": "legendary"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 4, "stack": 0},
+                {"inventory": 4, "stack": 1},
+                {"inventory": 4, "stack": 2},
+                {"inventory": 4, "stack": 3}
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "entity_number": 398,
+        "name": "bulk-inserter",
+        "position": {"x": 553.5, "y": 2805.5},
+        "direction": 4,
+        "quality": "legendary"
+      },
+      {
+        "entity_number": 399,
+        "name": "bulk-inserter",
+        "position": {"x": 553.5, "y": 2804.5},
+        "direction": 4,
+        "quality": "legendary"
+      },
+      {"entity_number": 400, "name": "turbo-transport-belt", "position": {"x": 555.5, "y": 2805.5}, "direction": 8},
+      {"entity_number": 401, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2805.5}},
+      {"entity_number": 402, "name": "turbo-transport-belt", "position": {"x": 555.5, "y": 2804.5}, "direction": 8},
+      {"entity_number": 403, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2804.5}},
+      {"entity_number": 404, "name": "turbo-transport-belt", "position": {"x": 559.5, "y": 2804.5}, "direction": 12},
+      {"entity_number": 405, "name": "turbo-transport-belt", "position": {"x": 559.5, "y": 2805.5}},
+      {"entity_number": 406, "name": "turbo-transport-belt", "position": {"x": 558.5, "y": 2804.5}},
+      {"entity_number": 407, "name": "turbo-transport-belt", "position": {"x": 560.5, "y": 2805.5}, "direction": 12},
+      {
+        "entity_number": 408,
+        "name": "bulk-inserter",
+        "position": {"x": 560.5, "y": 2804.5},
+        "control_behavior": {
+          "circuit_enabled": true,
+          "circuit_condition": {
+            "first_signal": {"type": "virtual", "name": "signal-check"},
+            "constant": 1,
+            "comparator": "="
+          }
+        },
+        "quality": "legendary",
+        "filters": [
+          {"index": 1, "name": "parameter-0", "quality": "rare", "comparator": "="},
+          {"index": 2, "name": "parameter-0", "quality": "epic", "comparator": "="}
+        ],
+        "use_filters": true
+      },
+      {
+        "entity_number": 409,
+        "name": "passive-provider-chest",
+        "position": {"x": 563.5, "y": 2804.5},
+        "control_behavior": {"circuit_condition_enabled": false}
+      },
+      {"entity_number": 410, "name": "stone-wall", "position": {"x": 566.5, "y": 2804.5}},
+      {"entity_number": 411, "name": "stone-wall", "position": {"x": 566.5, "y": 2805.5}},
+      {"entity_number": 412, "name": "stone-wall", "position": {"x": 546.5, "y": 2806.5}},
+      {"entity_number": 413, "name": "stone-wall", "position": {"x": 546.5, "y": 2807.5}},
+      {"entity_number": 414, "name": "stone-wall", "position": {"x": 547.5, "y": 2807.5}},
+      {"entity_number": 415, "name": "stone-wall", "position": {"x": 548.5, "y": 2807.5}},
+      {"entity_number": 416, "name": "stone-wall", "position": {"x": 549.5, "y": 2807.5}},
+      {"entity_number": 417, "name": "turbo-transport-belt", "position": {"x": 548.5, "y": 2806.5}},
+      {"entity_number": 418, "name": "stone-wall", "position": {"x": 550.5, "y": 2807.5}},
+      {"entity_number": 419, "name": "stone-wall", "position": {"x": 551.5, "y": 2807.5}},
+      {
+        "entity_number": 420,
+        "name": "recycler",
+        "position": {"x": 551, "y": 2806},
+        "direction": 12,
+        "quality": "legendary",
+        "items": [
+          {
+            "id": {"name": "quality-module-3", "quality": "legendary"},
+            "items": {
+              "in_inventory": [
+                {"inventory": 4, "stack": 0},
+                {"inventory": 4, "stack": 1},
+                {"inventory": 4, "stack": 2},
+                {"inventory": 4, "stack": 3}
+              ]
+            }
+          }
+        ]
+      },
+      {"entity_number": 421, "name": "stone-wall", "position": {"x": 552.5, "y": 2807.5}},
+      {"entity_number": 422, "name": "stone-wall", "position": {"x": 553.5, "y": 2807.5}},
+      {"entity_number": 423, "name": "stone-wall", "position": {"x": 554.5, "y": 2807.5}},
+      {"entity_number": 424, "name": "stone-wall", "position": {"x": 555.5, "y": 2807.5}},
+      {"entity_number": 425, "name": "turbo-transport-belt", "position": {"x": 555.5, "y": 2806.5}, "direction": 12},
+      {"entity_number": 426, "name": "turbo-transport-belt", "position": {"x": 554.5, "y": 2806.5}},
+      {"entity_number": 427, "name": "stone-wall", "position": {"x": 557.5, "y": 2807.5}},
+      {"entity_number": 428, "name": "stone-wall", "position": {"x": 556.5, "y": 2807.5}},
+      {"entity_number": 429, "name": "stone-wall", "position": {"x": 559.5, "y": 2807.5}},
+      {"entity_number": 430, "name": "stone-wall", "position": {"x": 558.5, "y": 2807.5}},
+      {"entity_number": 431, "name": "substation", "position": {"x": 558, "y": 2806}, "quality": "legendary"},
+      {"entity_number": 432, "name": "stone-wall", "position": {"x": 560.5, "y": 2807.5}},
+      {"entity_number": 433, "name": "stone-wall", "position": {"x": 561.5, "y": 2807.5}},
+      {"entity_number": 434, "name": "stone-wall", "position": {"x": 562.5, "y": 2807.5}},
+      {"entity_number": 435, "name": "stone-wall", "position": {"x": 563.5, "y": 2807.5}},
+      {"entity_number": 436, "name": "stone-wall", "position": {"x": 564.5, "y": 2807.5}},
+      {"entity_number": 437, "name": "stone-wall", "position": {"x": 565.5, "y": 2807.5}},
+      {"entity_number": 438, "name": "stone-wall", "position": {"x": 566.5, "y": 2807.5}},
+      {"entity_number": 439, "name": "stone-wall", "position": {"x": 566.5, "y": 2806.5}}
+    ],
+    "wires": [
+      [166, 5, 431, 5],
+      [365, 1, 388, 1],
+      [367, 1, 388, 1],
+      [381, 1, 386, 3],
+      [383, 1, 386, 1],
+      [383, 2, 409, 2],
+      [384, 1, 386, 3],
+      [386, 1, 388, 3],
+      [386, 3, 408, 1]
+    ],
+    "parameters": [
+      {"type": "id", "name": "The item to create", "id": "parameter-0"},
+      {"type": "id", "id": "parameter-1", "ingredient-of": "parameter-0"},
+      {"type": "id", "id": "parameter-2", "ingredient-of": "parameter-0"},
+      {"type": "id", "id": "parameter-3", "ingredient-of": "parameter-0"},
+      {"type": "id", "id": "parameter-4", "ingredient-of": "parameter-0"},
+      {"type": "id", "id": "parameter-5", "ingredient-of": "parameter-0"},
+      {"type": "number", "number": "200", "name": "Requested count", "variable": "x"},
+      {"type": "number", "number": "400", "formula": "x * 2", "dependent": true}
+    ],
+    "item": "blueprint",
+    "label": "[item=assembling-machine-3] Recycling to legendary T1"
+  }
+}

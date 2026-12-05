@@ -1,0 +1,14 @@
+{
+  "index": 2,
+  "id": 5,
+  "blueprint_book": {
+    "item": "blueprint-book",
+    "label": "Robot",
+    "icons": [
+      {"signal": {"name": "train-stop"}, "index": 1},
+      {"signal": {"type": "virtual", "name": "signal-R"}, "index": 2},
+      {"signal": {"name": "logistic-robot"}, "index": 3}
+    ],
+    "active_index": 1
+  }
+}

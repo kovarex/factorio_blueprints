@@ -1,0 +1,360 @@
+{
+  "index": 0,
+  "id": 68,
+  "blueprint": {
+    "icons": [{"signal": {"name": "locomotive"}, "index": 1}, {"signal": {"name": "cargo-wagon"}, "index": 2}],
+    "entities": [
+      {
+        "entity_number": 1,
+        "name": "locomotive",
+        "position": {"x": 115, "y": -111.125},
+        "enable_logistics_while_moving": false,
+        "orientation": 0,
+        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+      },
+      {
+        "entity_number": 2,
+        "name": "cargo-wagon",
+        "position": {"x": 115, "y": -104.125},
+        "enable_logistics_while_moving": false,
+        "orientation": 0,
+        "inventory": null
+      },
+      {
+        "entity_number": 3,
+        "name": "cargo-wagon",
+        "position": {"x": 115, "y": -97.125},
+        "enable_logistics_while_moving": false,
+        "orientation": 0,
+        "inventory": null
+      },
+      {
+        "entity_number": 4,
+        "name": "cargo-wagon",
+        "position": {"x": 115, "y": -90.125},
+        "enable_logistics_while_moving": false,
+        "orientation": 0,
+        "inventory": null
+      },
+      {
+        "entity_number": 5,
+        "name": "cargo-wagon",
+        "position": {"x": 115, "y": -83.125},
+        "enable_logistics_while_moving": false,
+        "orientation": 0,
+        "inventory": null
+      },
+      {
+        "entity_number": 6,
+        "name": "locomotive",
+        "position": {"x": 115, "y": -76.125},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.5,
+        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+      }
+    ],
+    "schedules": [
+      {
+        "locomotives": [1, 6],
+        "schedule": {
+          "records": [{"station": "Input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
+          "group": "item trains",
+          "interrupts": [
+            {
+              "name": "refuel",
+              "conditions": [
+                {
+                  "type": "fuel_item_count_all",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "coal"}, "constant": 200, "comparator": "<"}
+                },
+                {
+                  "type": "fuel_item_count_all",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 80, "comparator": "<"}
+                },
+                {"type": "empty", "compare_type": "and"}
+              ],
+              "targets": [
+                {
+                  "station": "refuel",
+                  "wait_conditions": [
+                    {
+                      "type": "fuel_item_count_all",
+                      "compare_type": "and",
+                      "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 120, "comparator": "="}
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "[item=iron-ore]",
+              "conditions": [
+                {
+                  "type": "item_count",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "iron-ore"}, "constant": 0, "comparator": ">"}
+                }
+              ],
+              "targets": [
+                {
+                  "station": "[item=iron-ore]",
+                  "wait_conditions": [
+                    {
+                      "type": "item_count",
+                      "compare_type": "and",
+                      "condition": {"first_signal": {"name": "iron-ore"}, "constant": 0, "comparator": "="}
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "[item=coal]",
+              "conditions": [
+                {
+                  "type": "item_count",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "coal"}, "constant": 0, "comparator": ">"}
+                }
+              ],
+              "targets": [
+                {
+                  "station": "[item=coal]",
+                  "wait_conditions": [
+                    {
+                      "type": "item_count",
+                      "compare_type": "and",
+                      "condition": {"first_signal": {"name": "coal"}, "constant": 0, "comparator": "="}
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "[item=copper-ore]",
+              "conditions": [
+                {
+                  "type": "item_count",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "copper-ore"}, "constant": 0, "comparator": ">"}
+                }
+              ],
+              "targets": [
+                {
+                  "station": "[item=copper-ore]",
+                  "wait_conditions": [
+                    {
+                      "type": "item_count",
+                      "compare_type": "and",
+                      "condition": {"first_signal": {"name": "copper-ore"}, "constant": 0, "comparator": "="}
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "[item=stone]",
+              "conditions": [
+                {
+                  "type": "item_count",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "stone"}, "constant": 0, "comparator": ">"}
+                }
+              ],
+              "targets": [
+                {
+                  "station": "[item=stone]",
+                  "wait_conditions": [
+                    {
+                      "type": "item_count",
+                      "compare_type": "and",
+                      "condition": {"first_signal": {"name": "stone"}, "constant": 0, "comparator": "="}
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "[item=iron-plate]",
+              "conditions": [
+                {
+                  "type": "item_count",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "iron-plate"}, "constant": 0, "comparator": ">"}
+                }
+              ],
+              "targets": [
+                {
+                  "station": "[item=iron-plate]",
+                  "wait_conditions": [
+                    {
+                      "type": "item_count",
+                      "compare_type": "and",
+                      "condition": {"first_signal": {"name": "iron-plate"}, "constant": 0, "comparator": "="}
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "[item=copper-plate]",
+              "conditions": [
+                {
+                  "type": "item_count",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "copper-plate"}, "constant": 0, "comparator": ">"}
+                }
+              ],
+              "targets": [
+                {
+                  "station": "[item=copper-plate]",
+                  "wait_conditions": [
+                    {
+                      "type": "item_count",
+                      "compare_type": "and",
+                      "condition": {"first_signal": {"name": "copper-plate"}, "constant": 0, "comparator": "="}
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "[item=steel-plate]",
+              "conditions": [
+                {
+                  "type": "item_count",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "steel-plate"}, "constant": 0, "comparator": ">"}
+                }
+              ],
+              "targets": [
+                {
+                  "station": "[item=steel-plate]",
+                  "wait_conditions": [
+                    {
+                      "type": "item_count",
+                      "compare_type": "and",
+                      "condition": {"first_signal": {"name": "steel-plate"}, "constant": 0, "comparator": "="}
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "[item=electronic-circuit]",
+              "conditions": [
+                {
+                  "type": "item_count",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "electronic-circuit"}, "constant": 0, "comparator": ">"}
+                }
+              ],
+              "targets": [
+                {
+                  "station": "[item=electronic-circuit]",
+                  "wait_conditions": [
+                    {
+                      "type": "item_count",
+                      "compare_type": "and",
+                      "condition": {"first_signal": {"name": "electronic-circuit"}, "constant": 0, "comparator": "="}
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "[item=plastic-bar]",
+              "conditions": [
+                {
+                  "type": "item_count",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "plastic-bar"}, "constant": 0, "comparator": ">"}
+                }
+              ],
+              "targets": [
+                {
+                  "station": "[item=plastic-bar]",
+                  "wait_conditions": [
+                    {
+                      "type": "item_count",
+                      "compare_type": "and",
+                      "condition": {"first_signal": {"name": "plastic-bar"}, "constant": 0, "comparator": "="}
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "[item=advanced-circuit]",
+              "conditions": [
+                {
+                  "type": "item_count",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "advanced-circuit"}, "constant": 0, "comparator": ">"}
+                }
+              ],
+              "targets": [
+                {
+                  "station": "[item=advanced-circuit]",
+                  "wait_conditions": [
+                    {
+                      "type": "item_count",
+                      "compare_type": "and",
+                      "condition": {"first_signal": {"name": "advanced-circuit"}, "constant": 0, "comparator": "="}
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "[item=rocket-fuel]",
+              "conditions": [
+                {
+                  "type": "item_count",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 0, "comparator": ">"}
+                }
+              ],
+              "targets": [
+                {
+                  "station": "[item=rocket-fuel]",
+                  "wait_conditions": [
+                    {
+                      "type": "item_count",
+                      "compare_type": "and",
+                      "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 0, "comparator": "="}
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            }
+          ]
+        }
+      }
+    ],
+    "stock_connections": [
+      {"stock": 1, "back": 2},
+      {"stock": 2, "front": 1, "back": 3},
+      {"stock": 3, "front": 2, "back": 4},
+      {"stock": 4, "front": 3, "back": 5},
+      {"stock": 5, "front": 4, "back": 6},
+      {"stock": 6, "back": 5}
+    ],
+    "item": "blueprint",
+    "label": "Item train"
+  }
+}

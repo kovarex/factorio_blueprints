@@ -1,0 +1,14 @@
+{
+  "index": 3,
+  "id": 10,
+  "blueprint_book": {
+    "item": "blueprint-book",
+    "label": "Belt",
+    "icons": [
+      {"signal": {"name": "train-stop"}, "index": 1},
+      {"signal": {"type": "virtual", "name": "signal-R"}, "index": 2},
+      {"signal": {"name": "turbo-transport-belt"}, "index": 3}
+    ],
+    "active_index": 2
+  }
+}

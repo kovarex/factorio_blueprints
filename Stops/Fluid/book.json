@@ -1,0 +1,14 @@
+{
+  "index": 4,
+  "id": 17,
+  "blueprint_book": {
+    "item": "blueprint-book",
+    "label": "Fluid",
+    "icons": [
+      {"signal": {"name": "train-stop"}, "index": 1},
+      {"signal": {"type": "virtual", "name": "signal-R"}, "index": 2},
+      {"signal": {"type": "fluid", "name": "water"}, "index": 3}
+    ],
+    "active_index": 0
+  }
+}

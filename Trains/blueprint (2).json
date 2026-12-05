@@ -1,0 +1,222 @@
+{
+  "index": 2,
+  "id": 70,
+  "blueprint": {
+    "icons": [{"signal": {"name": "locomotive"}, "index": 1}, {"signal": {"name": "fluid-wagon"}, "index": 2}],
+    "entities": [
+      {
+        "entity_number": 1,
+        "name": "locomotive",
+        "position": {"x": 182.25, "y": -243},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.75,
+        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+      },
+      {
+        "entity_number": 2,
+        "name": "fluid-wagon",
+        "position": {"x": 189.25, "y": -243},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.25
+      },
+      {
+        "entity_number": 3,
+        "name": "fluid-wagon",
+        "position": {"x": 196.25, "y": -243},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.25
+      },
+      {
+        "entity_number": 4,
+        "name": "fluid-wagon",
+        "position": {"x": 203.25, "y": -243},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.25
+      },
+      {
+        "entity_number": 5,
+        "name": "fluid-wagon",
+        "position": {"x": 210.25, "y": -243},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.25
+      },
+      {
+        "entity_number": 6,
+        "name": "locomotive",
+        "position": {"x": 217.25, "y": -243},
+        "enable_logistics_while_moving": false,
+        "orientation": 0.25,
+        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+      }
+    ],
+    "schedules": [
+      {
+        "locomotives": [1, 6],
+        "schedule": {
+          "records": [{"station": "fluid input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
+          "group": "fluid trains",
+          "interrupts": [
+            {
+              "name": "refuel",
+              "conditions": [
+                {
+                  "type": "fuel_item_count_all",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "coal"}, "constant": 200, "comparator": "<"}
+                },
+                {
+                  "type": "fuel_item_count_all",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 80, "comparator": "<"}
+                },
+                {"type": "empty", "compare_type": "and"}
+              ],
+              "targets": [
+                {
+                  "station": "refuel",
+                  "wait_conditions": [
+                    {
+                      "type": "fuel_item_count_all",
+                      "compare_type": "and",
+                      "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 120, "comparator": "="}
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "[fluid=crude-oil] processing",
+              "conditions": [
+                {
+                  "type": "fluid_count",
+                  "compare_type": "and",
+                  "condition": {
+                    "first_signal": {"type": "fluid", "name": "crude-oil"},
+                    "constant": 0,
+                    "comparator": ">"
+                  }
+                }
+              ],
+              "targets": [
+                {
+                  "station": "[fluid=crude-oil] processing",
+                  "wait_conditions": [
+                    {
+                      "type": "fluid_count",
+                      "compare_type": "and",
+                      "condition": {
+                        "first_signal": {"type": "fluid", "name": "crude-oil"},
+                        "constant": 0,
+                        "comparator": "="
+                      }
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "[fluid=water] processing",
+              "conditions": [
+                {
+                  "type": "fluid_count",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"type": "fluid", "name": "water"}, "constant": 0, "comparator": ">"}
+                }
+              ],
+              "targets": [
+                {
+                  "station": "[fluid=water] processing",
+                  "wait_conditions": [
+                    {
+                      "type": "fluid_count",
+                      "compare_type": "and",
+                      "condition": {
+                        "first_signal": {"type": "fluid", "name": "water"},
+                        "constant": 0,
+                        "comparator": "="
+                      }
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "[fluid=petroleum-gas] processing",
+              "conditions": [
+                {
+                  "type": "fluid_count",
+                  "compare_type": "and",
+                  "condition": {
+                    "first_signal": {"type": "fluid", "name": "petroleum-gas"},
+                    "constant": 0,
+                    "comparator": ">"
+                  }
+                }
+              ],
+              "targets": [
+                {
+                  "station": "[fluid=petroleum-gas] processing",
+                  "wait_conditions": [
+                    {
+                      "type": "fluid_count",
+                      "compare_type": "and",
+                      "condition": {
+                        "first_signal": {"type": "fluid", "name": "petroleum-gas"},
+                        "constant": 0,
+                        "comparator": "="
+                      }
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "[fluid=sulfuric-acid]",
+              "conditions": [
+                {
+                  "type": "fluid_count",
+                  "compare_type": "and",
+                  "condition": {
+                    "first_signal": {"type": "fluid", "name": "sulfuric-acid"},
+                    "constant": 0,
+                    "comparator": ">"
+                  }
+                }
+              ],
+              "targets": [
+                {
+                  "station": "[fluid=sulfuric-acid]",
+                  "wait_conditions": [
+                    {
+                      "type": "fluid_count",
+                      "compare_type": "and",
+                      "condition": {
+                        "first_signal": {"type": "fluid", "name": "sulfuric-acid"},
+                        "constant": 0,
+                        "comparator": "="
+                      }
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            }
+          ]
+        }
+      }
+    ],
+    "stock_connections": [
+      {"stock": 1, "back": 2},
+      {"stock": 2, "front": 3, "back": 1},
+      {"stock": 3, "front": 4, "back": 2},
+      {"stock": 4, "front": 5, "back": 3},
+      {"stock": 5, "front": 6, "back": 4},
+      {"stock": 6, "back": 5}
+    ],
+    "item": "blueprint"
+  }
+}

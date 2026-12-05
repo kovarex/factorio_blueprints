@@ -1,0 +1,10 @@
+{
+  "index": 2,
+  "id": 29,
+  "blueprint_book": {
+    "item": "blueprint-book",
+    "label": "Elevated rails",
+    "icons": [{"signal": {"name": "rail-support"}, "index": 1}],
+    "active_index": 1
+  }
+}
