@@ -236,7 +236,7 @@
               "inside_interrupt": false
             },
             {
-              "name": "refuel",
+              "name": "Refuel",
               "conditions":
               [
                 {
@@ -264,7 +264,7 @@
               "targets":
               [
                 {
-                  "station": "refuel",
+                  "station": "Refuel",
                   "wait_conditions":
                   [
                     {
@@ -343,7 +343,7 @@
               "inside_interrupt": false
             },
             {
-              "name": "refuel",
+              "name": "Refuel",
               "conditions":
               [
                 {
@@ -371,7 +371,7 @@
               "targets":
               [
                 {
-                  "station": "refuel",
+                  "station": "Refuel",
                   "wait_conditions":
                   [
                     {
@@ -433,7 +433,7 @@
           "interrupts":
           [
             {
-              "name": "refuel",
+              "name": "Refuel",
               "conditions":
               [
                 {
@@ -461,7 +461,7 @@
               "targets":
               [
                 {
-                  "station": "refuel",
+                  "station": "Refuel",
                   "wait_conditions":
                   [
                     {
@@ -590,7 +590,7 @@
           "interrupts":
           [
             {
-              "name": "refuel",
+              "name": "Refuel",
               "conditions":
               [
                 {
@@ -618,7 +618,7 @@
               "targets":
               [
                 {
-                  "station": "refuel",
+                  "station": "Refuel",
                   "wait_conditions":
                   [
                     {
@@ -980,7 +980,7 @@
                 "inside_interrupt": false
               },
               {
-                "name": "refuel",
+                "name": "Refuel",
                 "conditions":
                 [
                   {
@@ -1008,7 +1008,7 @@
                 "targets":
                 [
                   {
-                    "station": "refuel",
+                    "station": "Refuel",
                     "wait_conditions":
                     [
                       {
@@ -1087,7 +1087,7 @@
                 "inside_interrupt": false
               },
               {
-                "name": "refuel",
+                "name": "Refuel",
                 "conditions":
                 [
                   {
@@ -1115,7 +1115,7 @@
                 "targets":
                 [
                   {
-                    "station": "refuel",
+                    "station": "Refuel",
                     "wait_conditions":
                     [
                       {
@@ -1194,7 +1194,7 @@
                 "inside_interrupt": false
               },
               {
-                "name": "refuel",
+                "name": "Refuel",
                 "conditions":
                 [
                   {
@@ -1222,7 +1222,7 @@
                 "targets":
                 [
                   {
-                    "station": "refuel",
+                    "station": "Refuel",
                     "wait_conditions":
                     [
                       {
@@ -1301,7 +1301,7 @@
                 "inside_interrupt": false
               },
               {
-                "name": "refuel",
+                "name": "Refuel",
                 "conditions":
                 [
                   {
@@ -1329,7 +1329,7 @@
                 "targets":
                 [
                   {
-                    "station": "refuel",
+                    "station": "Refuel",
                     "wait_conditions":
                     [
                       {

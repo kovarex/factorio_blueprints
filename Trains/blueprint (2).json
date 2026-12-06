@@ -42,7 +42,7 @@
           "interrupts":
           [
             {
-              "name": "refuel",
+              "name": "Refuel",
               "conditions":
               [
                 {
@@ -60,7 +60,7 @@
               "targets":
               [
                 {
-                  "station": "refuel",
+                  "station": "Refuel",
                   "wait_conditions":
                   [
                     {
