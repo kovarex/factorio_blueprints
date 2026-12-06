@@ -62,7 +62,7 @@
         ],
         "schedule":
         {
-          "records": [{"station": "fluid input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
+          "records": [{"station": "Fluid Input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
           "group": "fluid trains",
           "interrupts":
           [
