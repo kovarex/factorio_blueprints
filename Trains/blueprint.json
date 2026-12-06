@@ -63,30 +63,85 @@
         ],
         "schedule":
         {
-          "records": [{"station": "Item Input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
+          "records":
+          [
+            {
+              "station": "Item Input",
+              "wait_conditions":
+              [
+                {"type": "full", "compare_type": "and"},
+                {
+                  "type": "circuit",
+                  "compare_type": "or",
+                  "condition":
+                  {
+                    "first_signal": {"type": "virtual", "name": "signal-check"},
+                    "constant": 1,
+                    "comparator": "="
+                  }
+                }
+              ]
+            }
+          ],
           "group": "Item trains",
           "interrupts":
           [
+            {
+              "name": "[virtual-signal=signal-item-parameter] dropoff",
+              "conditions":
+              [
+                {
+                  "type": "item_count",
+                  "compare_type": "and",
+                  "condition":
+                  {
+                    "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
+                    "constant": 0,
+                    "comparator": ">"
+                  }
+                }
+              ],
+              "targets":
+              [
+                {
+                  "station": "[virtual-signal=signal-item-parameter]",
+                  "wait_conditions":
+                  [
+                    {
+                      "type": "item_count",
+                      "compare_type": "and",
+                      "condition":
+                      {
+                        "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
+                        "constant": 0,
+                        "comparator": "="
+                      }
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
             {
               "name": "Refuel",
               "conditions":
               [
                 {
-                  "type": "fuel_item_count_all",
+                  "type": "fuel_item_count_any",
                   "compare_type": "and",
-                  "condition": {"first_signal": {"name": "coal"}, "constant": 200, "comparator": "<"}
+                  "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 2, "comparator": "<"}
+                },
+                {"type": "empty", "compare_type": "and"},
+                {
+                  "type": "fuel_item_count_any",
+                  "compare_type": "or",
+                  "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 2, "comparator": "<"}
                 },
                 {
-                  "type": "fuel_item_count_all",
+                  "type": "item_count",
                   "compare_type": "and",
-                  "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 80, "comparator": "<"}
-                },
-                {
-                  "type": "fuel_item_count_all",
-                  "compare_type": "and",
-                  "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 4, "comparator": "<"}
-                },
-                {"type": "empty", "compare_type": "and"}
+                  "condition": {"first_signal": {"name": "artillery-shell"}, "constant": 0, "comparator": ">"}
+                }
               ],
               "targets":
               [
@@ -97,10 +152,29 @@
                     {
                       "type": "fuel_item_count_all",
                       "compare_type": "and",
-                      "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 6, "comparator": "="}
+                      "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 3, "comparator": "="}
+                    },
+                    {
+                      "type": "fuel_item_count_all",
+                      "compare_type": "or",
+                      "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 60, "comparator": "="}
                     }
                   ]
                 }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "Upgrade",
+              "conditions":
+              [
+                {"type": "marked_for_upgrade", "compare_type": "and"},
+                {"type": "empty", "compare_type": "and"},
+                {"type": "specific_destination_not_full", "compare_type": "and", "station": "Upgrade"}
+              ],
+              "targets":
+              [
+                {"station": "Upgrade", "wait_conditions": [{"type": "not_marked_for_upgrade", "compare_type": "and"}]}
               ],
               "inside_interrupt": false
             },
@@ -109,324 +183,10 @@
               "conditions":
               [
                 {"type": "empty", "compare_type": "and"},
-                {"type": "destination_full_or_no_path", "compare_type": "and"}
+                {"type": "destination_full_or_no_path", "compare_type": "and"},
+                {"type": "not_at_station", "compare_type": "and", "station": "Depo"}
               ],
-              "targets":
-              [
-                {"station": "Depo", "wait_conditions": [{"type": "time", "compare_type": "and", "ticks": 300}]}
-              ],
-              "inside_interrupt": false
-            },
-            {
-              "name": "[item=iron-ore]",
-              "conditions":
-              [
-                {
-                  "type": "item_count",
-                  "compare_type": "and",
-                  "condition": {"first_signal": {"name": "iron-ore"}, "constant": 0, "comparator": ">"}
-                }
-              ],
-              "targets":
-              [
-                {
-                  "station": "[item=iron-ore]",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "item_count",
-                      "compare_type": "and",
-                      "condition": {"first_signal": {"name": "iron-ore"}, "constant": 0, "comparator": "="}
-                    }
-                  ]
-                }
-              ],
-              "inside_interrupt": false
-            },
-            {
-              "name": "[item=coal]",
-              "conditions":
-              [
-                {
-                  "type": "item_count",
-                  "compare_type": "and",
-                  "condition": {"first_signal": {"name": "coal"}, "constant": 0, "comparator": ">"}
-                }
-              ],
-              "targets":
-              [
-                {
-                  "station": "[item=coal]",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "item_count",
-                      "compare_type": "and",
-                      "condition": {"first_signal": {"name": "coal"}, "constant": 0, "comparator": "="}
-                    }
-                  ]
-                }
-              ],
-              "inside_interrupt": false
-            },
-            {
-              "name": "[item=copper-ore]",
-              "conditions":
-              [
-                {
-                  "type": "item_count",
-                  "compare_type": "and",
-                  "condition": {"first_signal": {"name": "copper-ore"}, "constant": 0, "comparator": ">"}
-                }
-              ],
-              "targets":
-              [
-                {
-                  "station": "[item=copper-ore]",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "item_count",
-                      "compare_type": "and",
-                      "condition": {"first_signal": {"name": "copper-ore"}, "constant": 0, "comparator": "="}
-                    }
-                  ]
-                }
-              ],
-              "inside_interrupt": false
-            },
-            {
-              "name": "[item=stone]",
-              "conditions":
-              [
-                {
-                  "type": "item_count",
-                  "compare_type": "and",
-                  "condition": {"first_signal": {"name": "stone"}, "constant": 0, "comparator": ">"}
-                }
-              ],
-              "targets":
-              [
-                {
-                  "station": "[item=stone]",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "item_count",
-                      "compare_type": "and",
-                      "condition": {"first_signal": {"name": "stone"}, "constant": 0, "comparator": "="}
-                    }
-                  ]
-                }
-              ],
-              "inside_interrupt": false
-            },
-            {
-              "name": "[item=iron-plate]",
-              "conditions":
-              [
-                {
-                  "type": "item_count",
-                  "compare_type": "and",
-                  "condition": {"first_signal": {"name": "iron-plate"}, "constant": 0, "comparator": ">"}
-                }
-              ],
-              "targets":
-              [
-                {
-                  "station": "[item=iron-plate]",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "item_count",
-                      "compare_type": "and",
-                      "condition": {"first_signal": {"name": "iron-plate"}, "constant": 0, "comparator": "="}
-                    }
-                  ]
-                }
-              ],
-              "inside_interrupt": false
-            },
-            {
-              "name": "[item=copper-plate]",
-              "conditions":
-              [
-                {
-                  "type": "item_count",
-                  "compare_type": "and",
-                  "condition": {"first_signal": {"name": "copper-plate"}, "constant": 0, "comparator": ">"}
-                }
-              ],
-              "targets":
-              [
-                {
-                  "station": "[item=copper-plate]",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "item_count",
-                      "compare_type": "and",
-                      "condition": {"first_signal": {"name": "copper-plate"}, "constant": 0, "comparator": "="}
-                    }
-                  ]
-                }
-              ],
-              "inside_interrupt": false
-            },
-            {
-              "name": "[item=steel-plate]",
-              "conditions":
-              [
-                {
-                  "type": "item_count",
-                  "compare_type": "and",
-                  "condition": {"first_signal": {"name": "steel-plate"}, "constant": 0, "comparator": ">"}
-                }
-              ],
-              "targets":
-              [
-                {
-                  "station": "[item=steel-plate]",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "item_count",
-                      "compare_type": "and",
-                      "condition": {"first_signal": {"name": "steel-plate"}, "constant": 0, "comparator": "="}
-                    }
-                  ]
-                }
-              ],
-              "inside_interrupt": false
-            },
-            {
-              "name": "[item=electronic-circuit]",
-              "conditions":
-              [
-                {
-                  "type": "item_count",
-                  "compare_type": "and",
-                  "condition": {"first_signal": {"name": "electronic-circuit"}, "constant": 0, "comparator": ">"}
-                }
-              ],
-              "targets":
-              [
-                {
-                  "station": "[item=electronic-circuit]",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "item_count",
-                      "compare_type": "and",
-                      "condition": {"first_signal": {"name": "electronic-circuit"}, "constant": 0, "comparator": "="}
-                    }
-                  ]
-                }
-              ],
-              "inside_interrupt": false
-            },
-            {
-              "name": "[item=plastic-bar]",
-              "conditions":
-              [
-                {
-                  "type": "item_count",
-                  "compare_type": "and",
-                  "condition": {"first_signal": {"name": "plastic-bar"}, "constant": 0, "comparator": ">"}
-                }
-              ],
-              "targets":
-              [
-                {
-                  "station": "[item=plastic-bar]",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "item_count",
-                      "compare_type": "and",
-                      "condition": {"first_signal": {"name": "plastic-bar"}, "constant": 0, "comparator": "="}
-                    }
-                  ]
-                }
-              ],
-              "inside_interrupt": false
-            },
-            {
-              "name": "[item=advanced-circuit]",
-              "conditions":
-              [
-                {
-                  "type": "item_count",
-                  "compare_type": "and",
-                  "condition": {"first_signal": {"name": "advanced-circuit"}, "constant": 0, "comparator": ">"}
-                }
-              ],
-              "targets":
-              [
-                {
-                  "station": "[item=advanced-circuit]",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "item_count",
-                      "compare_type": "and",
-                      "condition": {"first_signal": {"name": "advanced-circuit"}, "constant": 0, "comparator": "="}
-                    }
-                  ]
-                }
-              ],
-              "inside_interrupt": false
-            },
-            {
-              "name": "[item=rocket-fuel]",
-              "conditions":
-              [
-                {
-                  "type": "item_count",
-                  "compare_type": "and",
-                  "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 0, "comparator": ">"}
-                }
-              ],
-              "targets":
-              [
-                {
-                  "station": "[item=rocket-fuel]",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "item_count",
-                      "compare_type": "and",
-                      "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 0, "comparator": "="}
-                    }
-                  ]
-                }
-              ],
-              "inside_interrupt": false
-            },
-            {
-              "name": "[item=processing-unit]",
-              "conditions":
-              [
-                {
-                  "type": "item_count",
-                  "compare_type": "and",
-                  "condition": {"first_signal": {"name": "processing-unit"}, "constant": 0, "comparator": ">"}
-                }
-              ],
-              "targets":
-              [
-                {
-                  "station": "[item=processing-unit]",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "item_count",
-                      "compare_type": "and",
-                      "condition": {"first_signal": {"name": "processing-unit"}, "constant": 0, "comparator": "="}
-                    }
-                  ]
-                }
-              ],
+              "targets": [{"station": "Depo"}],
               "inside_interrupt": false
             }
           ]

@@ -67,20 +67,61 @@
           "interrupts":
           [
             {
+              "name": "[virtual-signal=signal-fluid-parameter] dropoff",
+              "conditions":
+              [
+                {
+                  "type": "fluid_count",
+                  "compare_type": "and",
+                  "condition":
+                  {
+                    "first_signal": {"type": "virtual", "name": "signal-fluid-parameter"},
+                    "constant": 0,
+                    "comparator": ">"
+                  }
+                }
+              ],
+              "targets":
+              [
+                {
+                  "station": "[virtual-signal=signal-fluid-parameter]",
+                  "wait_conditions":
+                  [
+                    {
+                      "type": "fluid_count",
+                      "compare_type": "and",
+                      "condition":
+                      {
+                        "first_signal": {"type": "virtual", "name": "signal-fluid-parameter"},
+                        "constant": 0,
+                        "comparator": "="
+                      }
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
               "name": "Refuel",
               "conditions":
               [
                 {
-                  "type": "fuel_item_count_all",
+                  "type": "fuel_item_count_any",
                   "compare_type": "and",
-                  "condition": {"first_signal": {"name": "coal"}, "constant": 200, "comparator": "<"}
+                  "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 2, "comparator": "<"}
+                },
+                {"type": "empty", "compare_type": "and"},
+                {
+                  "type": "fuel_item_count_any",
+                  "compare_type": "or",
+                  "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 2, "comparator": "<"}
                 },
                 {
-                  "type": "fuel_item_count_all",
+                  "type": "item_count",
                   "compare_type": "and",
-                  "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 80, "comparator": "<"}
-                },
-                {"type": "empty", "compare_type": "and"}
+                  "condition": {"first_signal": {"name": "artillery-shell"}, "constant": 0, "comparator": ">"}
+                }
               ],
               "targets":
               [
@@ -91,7 +132,12 @@
                     {
                       "type": "fuel_item_count_all",
                       "compare_type": "and",
-                      "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 120, "comparator": "="}
+                      "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 3, "comparator": "="}
+                    },
+                    {
+                      "type": "fuel_item_count_all",
+                      "compare_type": "or",
+                      "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 60, "comparator": "="}
                     }
                   ]
                 }
@@ -99,142 +145,28 @@
               "inside_interrupt": false
             },
             {
-              "name": "[fluid=crude-oil] processing",
+              "name": "Upgrade",
               "conditions":
               [
-                {
-                  "type": "fluid_count",
-                  "compare_type": "and",
-                  "condition":
-                  {
-                    "first_signal": {"type": "fluid", "name": "crude-oil"},
-                    "constant": 0,
-                    "comparator": ">"
-                  }
-                }
+                {"type": "marked_for_upgrade", "compare_type": "and"},
+                {"type": "empty", "compare_type": "and"},
+                {"type": "specific_destination_not_full", "compare_type": "and", "station": "Upgrade"}
               ],
               "targets":
               [
-                {
-                  "station": "[fluid=crude-oil] processing",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "fluid_count",
-                      "compare_type": "and",
-                      "condition":
-                      {
-                        "first_signal": {"type": "fluid", "name": "crude-oil"},
-                        "constant": 0,
-                        "comparator": "="
-                      }
-                    }
-                  ]
-                }
+                {"station": "Upgrade", "wait_conditions": [{"type": "not_marked_for_upgrade", "compare_type": "and"}]}
               ],
               "inside_interrupt": false
             },
             {
-              "name": "[fluid=water] processing",
+              "name": "Depo",
               "conditions":
               [
-                {
-                  "type": "fluid_count",
-                  "compare_type": "and",
-                  "condition": {"first_signal": {"type": "fluid", "name": "water"}, "constant": 0, "comparator": ">"}
-                }
+                {"type": "empty", "compare_type": "and"},
+                {"type": "destination_full_or_no_path", "compare_type": "and"},
+                {"type": "not_at_station", "compare_type": "and", "station": "Depo"}
               ],
-              "targets":
-              [
-                {
-                  "station": "[fluid=water] processing",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "fluid_count",
-                      "compare_type": "and",
-                      "condition":
-                      {
-                        "first_signal": {"type": "fluid", "name": "water"},
-                        "constant": 0,
-                        "comparator": "="
-                      }
-                    }
-                  ]
-                }
-              ],
-              "inside_interrupt": false
-            },
-            {
-              "name": "[fluid=petroleum-gas] processing",
-              "conditions":
-              [
-                {
-                  "type": "fluid_count",
-                  "compare_type": "and",
-                  "condition":
-                  {
-                    "first_signal": {"type": "fluid", "name": "petroleum-gas"},
-                    "constant": 0,
-                    "comparator": ">"
-                  }
-                }
-              ],
-              "targets":
-              [
-                {
-                  "station": "[fluid=petroleum-gas] processing",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "fluid_count",
-                      "compare_type": "and",
-                      "condition":
-                      {
-                        "first_signal": {"type": "fluid", "name": "petroleum-gas"},
-                        "constant": 0,
-                        "comparator": "="
-                      }
-                    }
-                  ]
-                }
-              ],
-              "inside_interrupt": false
-            },
-            {
-              "name": "[fluid=sulfuric-acid]",
-              "conditions":
-              [
-                {
-                  "type": "fluid_count",
-                  "compare_type": "and",
-                  "condition":
-                  {
-                    "first_signal": {"type": "fluid", "name": "sulfuric-acid"},
-                    "constant": 0,
-                    "comparator": ">"
-                  }
-                }
-              ],
-              "targets":
-              [
-                {
-                  "station": "[fluid=sulfuric-acid]",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "fluid_count",
-                      "compare_type": "and",
-                      "condition":
-                      {
-                        "first_signal": {"type": "fluid", "name": "sulfuric-acid"},
-                        "constant": 0,
-                        "comparator": "="
-                      }
-                    }
-                  ]
-                }
-              ],
+              "targets": [{"station": "Depo"}],
               "inside_interrupt": false
             }
           ]

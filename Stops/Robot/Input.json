@@ -199,14 +199,45 @@
           "interrupts":
           [
             {
-              "name": "Refuel",
+              "name": "[virtual-signal=signal-item-parameter] dropoff",
               "conditions":
               [
                 {
-                  "type": "fuel_item_count_all",
+                  "type": "item_count",
                   "compare_type": "and",
-                  "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 60, "comparator": "<"}
-                },
+                  "condition":
+                  {
+                    "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
+                    "constant": 0,
+                    "comparator": ">"
+                  }
+                }
+              ],
+              "targets":
+              [
+                {
+                  "station": "[virtual-signal=signal-item-parameter]",
+                  "wait_conditions":
+                  [
+                    {
+                      "type": "item_count",
+                      "compare_type": "and",
+                      "condition":
+                      {
+                        "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
+                        "constant": 0,
+                        "comparator": "="
+                      }
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "Refuel",
+              "conditions":
+              [
                 {
                   "type": "fuel_item_count_any",
                   "compare_type": "and",
@@ -246,83 +277,28 @@
               "inside_interrupt": false
             },
             {
+              "name": "Upgrade",
+              "conditions":
+              [
+                {"type": "marked_for_upgrade", "compare_type": "and"},
+                {"type": "empty", "compare_type": "and"},
+                {"type": "specific_destination_not_full", "compare_type": "and", "station": "Upgrade"}
+              ],
+              "targets":
+              [
+                {"station": "Upgrade", "wait_conditions": [{"type": "not_marked_for_upgrade", "compare_type": "and"}]}
+              ],
+              "inside_interrupt": false
+            },
+            {
               "name": "Depo",
               "conditions":
               [
                 {"type": "empty", "compare_type": "and"},
-                {"type": "destination_full_or_no_path", "compare_type": "and"}
+                {"type": "destination_full_or_no_path", "compare_type": "and"},
+                {"type": "not_at_station", "compare_type": "and", "station": "Depo"}
               ],
-              "targets":
-              [
-                {"station": "Depo", "wait_conditions": [{"type": "time", "compare_type": "and", "ticks": 300}]}
-              ],
-              "inside_interrupt": false
-            },
-            {
-              "name": "[item=production-science-pack][item=utility-science-pack]",
-              "conditions":
-              [
-                {
-                  "type": "item_count",
-                  "compare_type": "and",
-                  "condition": {"first_signal": {"name": "production-science-pack"}, "constant": 0, "comparator": ">"}
-                }
-              ],
-              "targets":
-              [
-                {
-                  "station": "[item=production-science-pack]",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "item_count",
-                      "compare_type": "and",
-                      "condition":
-                      {
-                        "first_signal": {"name": "production-science-pack"},
-                        "constant": 0,
-                        "comparator": "="
-                      }
-                    }
-                  ]
-                }
-              ],
-              "inside_interrupt": false
-            },
-            {
-              "name": "[virtual-signal=signal-item-parameter] dropoff",
-              "conditions":
-              [
-                {
-                  "type": "item_count",
-                  "compare_type": "and",
-                  "condition":
-                  {
-                    "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
-                    "constant": 0,
-                    "comparator": ">"
-                  }
-                }
-              ],
-              "targets":
-              [
-                {
-                  "station": "[virtual-signal=signal-item-parameter]",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "item_count",
-                      "compare_type": "and",
-                      "condition":
-                      {
-                        "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
-                        "constant": 0,
-                        "comparator": "="
-                      }
-                    }
-                  ]
-                }
-              ],
+              "targets": [{"station": "Depo"}],
               "inside_interrupt": false
             }
           ]
@@ -356,14 +332,45 @@
           "interrupts":
           [
             {
-              "name": "Refuel",
+              "name": "[virtual-signal=signal-item-parameter] dropoff",
               "conditions":
               [
                 {
-                  "type": "fuel_item_count_all",
+                  "type": "item_count",
                   "compare_type": "and",
-                  "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 60, "comparator": "<"}
-                },
+                  "condition":
+                  {
+                    "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
+                    "constant": 0,
+                    "comparator": ">"
+                  }
+                }
+              ],
+              "targets":
+              [
+                {
+                  "station": "[virtual-signal=signal-item-parameter]",
+                  "wait_conditions":
+                  [
+                    {
+                      "type": "item_count",
+                      "compare_type": "and",
+                      "condition":
+                      {
+                        "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
+                        "constant": 0,
+                        "comparator": "="
+                      }
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "Refuel",
+              "conditions":
+              [
                 {
                   "type": "fuel_item_count_any",
                   "compare_type": "and",
@@ -403,83 +410,28 @@
               "inside_interrupt": false
             },
             {
+              "name": "Upgrade",
+              "conditions":
+              [
+                {"type": "marked_for_upgrade", "compare_type": "and"},
+                {"type": "empty", "compare_type": "and"},
+                {"type": "specific_destination_not_full", "compare_type": "and", "station": "Upgrade"}
+              ],
+              "targets":
+              [
+                {"station": "Upgrade", "wait_conditions": [{"type": "not_marked_for_upgrade", "compare_type": "and"}]}
+              ],
+              "inside_interrupt": false
+            },
+            {
               "name": "Depo",
               "conditions":
               [
                 {"type": "empty", "compare_type": "and"},
-                {"type": "destination_full_or_no_path", "compare_type": "and"}
+                {"type": "destination_full_or_no_path", "compare_type": "and"},
+                {"type": "not_at_station", "compare_type": "and", "station": "Depo"}
               ],
-              "targets":
-              [
-                {"station": "Depo", "wait_conditions": [{"type": "time", "compare_type": "and", "ticks": 300}]}
-              ],
-              "inside_interrupt": false
-            },
-            {
-              "name": "[item=production-science-pack][item=utility-science-pack]",
-              "conditions":
-              [
-                {
-                  "type": "item_count",
-                  "compare_type": "and",
-                  "condition": {"first_signal": {"name": "production-science-pack"}, "constant": 0, "comparator": ">"}
-                }
-              ],
-              "targets":
-              [
-                {
-                  "station": "[item=production-science-pack]",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "item_count",
-                      "compare_type": "and",
-                      "condition":
-                      {
-                        "first_signal": {"name": "production-science-pack"},
-                        "constant": 0,
-                        "comparator": "="
-                      }
-                    }
-                  ]
-                }
-              ],
-              "inside_interrupt": false
-            },
-            {
-              "name": "[virtual-signal=signal-item-parameter] dropoff",
-              "conditions":
-              [
-                {
-                  "type": "item_count",
-                  "compare_type": "and",
-                  "condition":
-                  {
-                    "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
-                    "constant": 0,
-                    "comparator": ">"
-                  }
-                }
-              ],
-              "targets":
-              [
-                {
-                  "station": "[virtual-signal=signal-item-parameter]",
-                  "wait_conditions":
-                  [
-                    {
-                      "type": "item_count",
-                      "compare_type": "and",
-                      "condition":
-                      {
-                        "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
-                        "constant": 0,
-                        "comparator": "="
-                      }
-                    }
-                  ]
-                }
-              ],
+              "targets": [{"station": "Depo"}],
               "inside_interrupt": false
             }
           ]
@@ -1120,14 +1072,45 @@
             "interrupts":
             [
               {
-                "name": "Refuel",
+                "name": "[virtual-signal=signal-item-parameter] dropoff",
                 "conditions":
                 [
                   {
-                    "type": "fuel_item_count_all",
+                    "type": "item_count",
                     "compare_type": "and",
-                    "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 60, "comparator": "<"}
-                  },
+                    "condition":
+                    {
+                      "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
+                      "constant": 0,
+                      "comparator": ">"
+                    }
+                  }
+                ],
+                "targets":
+                [
+                  {
+                    "station": "[virtual-signal=signal-item-parameter]",
+                    "wait_conditions":
+                    [
+                      {
+                        "type": "item_count",
+                        "compare_type": "and",
+                        "condition":
+                        {
+                          "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
+                          "constant": 0,
+                          "comparator": "="
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "inside_interrupt": false
+              },
+              {
+                "name": "Refuel",
+                "conditions":
+                [
                   {
                     "type": "fuel_item_count_any",
                     "compare_type": "and",
@@ -1167,88 +1150,31 @@
                 "inside_interrupt": false
               },
               {
+                "name": "Upgrade",
+                "conditions":
+                [
+                  {"type": "marked_for_upgrade", "compare_type": "and"},
+                  {"type": "empty", "compare_type": "and"},
+                  {"type": "specific_destination_not_full", "compare_type": "and", "station": "Upgrade"}
+                ],
+                "targets":
+                [
+                  {
+                    "station": "Upgrade",
+                    "wait_conditions": [{"type": "not_marked_for_upgrade", "compare_type": "and"}]
+                  }
+                ],
+                "inside_interrupt": false
+              },
+              {
                 "name": "Depo",
                 "conditions":
                 [
                   {"type": "empty", "compare_type": "and"},
-                  {"type": "destination_full_or_no_path", "compare_type": "and"}
+                  {"type": "destination_full_or_no_path", "compare_type": "and"},
+                  {"type": "not_at_station", "compare_type": "and", "station": "Depo"}
                 ],
-                "targets":
-                [
-                  {"station": "Depo", "wait_conditions": [{"type": "time", "compare_type": "and", "ticks": 300}]}
-                ],
-                "inside_interrupt": false
-              },
-              {
-                "name": "[item=production-science-pack][item=utility-science-pack]",
-                "conditions":
-                [
-                  {
-                    "type": "item_count",
-                    "compare_type": "and",
-                    "condition":
-                    {
-                      "first_signal": {"name": "production-science-pack"},
-                      "constant": 0,
-                      "comparator": ">"
-                    }
-                  }
-                ],
-                "targets":
-                [
-                  {
-                    "station": "[item=production-science-pack]",
-                    "wait_conditions":
-                    [
-                      {
-                        "type": "item_count",
-                        "compare_type": "and",
-                        "condition":
-                        {
-                          "first_signal": {"name": "production-science-pack"},
-                          "constant": 0,
-                          "comparator": "="
-                        }
-                      }
-                    ]
-                  }
-                ],
-                "inside_interrupt": false
-              },
-              {
-                "name": "[virtual-signal=signal-item-parameter] dropoff",
-                "conditions":
-                [
-                  {
-                    "type": "item_count",
-                    "compare_type": "and",
-                    "condition":
-                    {
-                      "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
-                      "constant": 0,
-                      "comparator": ">"
-                    }
-                  }
-                ],
-                "targets":
-                [
-                  {
-                    "station": "[virtual-signal=signal-item-parameter]",
-                    "wait_conditions":
-                    [
-                      {
-                        "type": "item_count",
-                        "compare_type": "and",
-                        "condition":
-                        {
-                          "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
-                          "constant": 0,
-                          "comparator": "="
-                        }
-                      }
-                    ]
-                  }
-                ],
+                "targets": [{"station": "Depo"}],
                 "inside_interrupt": false
               }
             ]
@@ -1282,14 +1208,45 @@
             "interrupts":
             [
               {
-                "name": "Refuel",
+                "name": "[virtual-signal=signal-item-parameter] dropoff",
                 "conditions":
                 [
                   {
-                    "type": "fuel_item_count_all",
+                    "type": "item_count",
                     "compare_type": "and",
-                    "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 60, "comparator": "<"}
-                  },
+                    "condition":
+                    {
+                      "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
+                      "constant": 0,
+                      "comparator": ">"
+                    }
+                  }
+                ],
+                "targets":
+                [
+                  {
+                    "station": "[virtual-signal=signal-item-parameter]",
+                    "wait_conditions":
+                    [
+                      {
+                        "type": "item_count",
+                        "compare_type": "and",
+                        "condition":
+                        {
+                          "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
+                          "constant": 0,
+                          "comparator": "="
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "inside_interrupt": false
+              },
+              {
+                "name": "Refuel",
+                "conditions":
+                [
                   {
                     "type": "fuel_item_count_any",
                     "compare_type": "and",
@@ -1329,88 +1286,31 @@
                 "inside_interrupt": false
               },
               {
+                "name": "Upgrade",
+                "conditions":
+                [
+                  {"type": "marked_for_upgrade", "compare_type": "and"},
+                  {"type": "empty", "compare_type": "and"},
+                  {"type": "specific_destination_not_full", "compare_type": "and", "station": "Upgrade"}
+                ],
+                "targets":
+                [
+                  {
+                    "station": "Upgrade",
+                    "wait_conditions": [{"type": "not_marked_for_upgrade", "compare_type": "and"}]
+                  }
+                ],
+                "inside_interrupt": false
+              },
+              {
                 "name": "Depo",
                 "conditions":
                 [
                   {"type": "empty", "compare_type": "and"},
-                  {"type": "destination_full_or_no_path", "compare_type": "and"}
+                  {"type": "destination_full_or_no_path", "compare_type": "and"},
+                  {"type": "not_at_station", "compare_type": "and", "station": "Depo"}
                 ],
-                "targets":
-                [
-                  {"station": "Depo", "wait_conditions": [{"type": "time", "compare_type": "and", "ticks": 300}]}
-                ],
-                "inside_interrupt": false
-              },
-              {
-                "name": "[item=production-science-pack][item=utility-science-pack]",
-                "conditions":
-                [
-                  {
-                    "type": "item_count",
-                    "compare_type": "and",
-                    "condition":
-                    {
-                      "first_signal": {"name": "production-science-pack"},
-                      "constant": 0,
-                      "comparator": ">"
-                    }
-                  }
-                ],
-                "targets":
-                [
-                  {
-                    "station": "[item=production-science-pack]",
-                    "wait_conditions":
-                    [
-                      {
-                        "type": "item_count",
-                        "compare_type": "and",
-                        "condition":
-                        {
-                          "first_signal": {"name": "production-science-pack"},
-                          "constant": 0,
-                          "comparator": "="
-                        }
-                      }
-                    ]
-                  }
-                ],
-                "inside_interrupt": false
-              },
-              {
-                "name": "[virtual-signal=signal-item-parameter] dropoff",
-                "conditions":
-                [
-                  {
-                    "type": "item_count",
-                    "compare_type": "and",
-                    "condition":
-                    {
-                      "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
-                      "constant": 0,
-                      "comparator": ">"
-                    }
-                  }
-                ],
-                "targets":
-                [
-                  {
-                    "station": "[virtual-signal=signal-item-parameter]",
-                    "wait_conditions":
-                    [
-                      {
-                        "type": "item_count",
-                        "compare_type": "and",
-                        "condition":
-                        {
-                          "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
-                          "constant": 0,
-                          "comparator": "="
-                        }
-                      }
-                    ]
-                  }
-                ],
+                "targets": [{"station": "Depo"}],
                 "inside_interrupt": false
               }
             ]
