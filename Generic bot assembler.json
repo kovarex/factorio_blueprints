@@ -11,36 +11,38 @@
     "entities":
     [
       {
-        "entity_number": 1,
-        "name": "passive-provider-chest",
-        "position": {"x": 21.5, "y": -233.5},
-        "control_behavior": {"circuit_condition_enabled": false}
-      },
-      {
-        "entity_number": 2,
-        "name": "bulk-inserter",
-        "position": {"x": 21.5, "y": -232.5},
-        "direction": 8,
-        "control_behavior":
-        {
-          "circuit_enabled": true,
-          "circuit_condition": {"first_signal": {"name": "parameter-0"}, "constant": 99, "comparator": "<"},
-          "stack_control_input_signal": null
-        },
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 3,
         "name": "assembling-machine-3",
-        "position": {"x": 21.5, "y": -230.5},
         "quality": "legendary",
+        "position": [21.5, -230.5],
         "recipe": "parameter-0",
         "recipe_quality": "normal"
       },
       {
-        "entity_number": 4,
+        "name": "bulk-inserter",
+        "quality": "legendary",
+        "entities":
+        [
+          {
+            "position": [21.5, -232.5],
+            "direction": 8,
+            "control_behavior":
+            {
+              "circuit_enabled": true,
+              "circuit_condition": {"first_signal": {"name": "parameter-0"}, "constant": 99, "comparator": "<"},
+              "stack_control_input_signal": null
+            }
+          },
+          {"position": [22.5, -232.5]}
+        ]
+      },
+      {
+        "name": "passive-provider-chest",
+        "position": [21.5, -233.5],
+        "control_behavior": {"circuit_condition_enabled": false}
+      },
+      {
         "name": "requester-chest",
-        "position": {"x": 22.5, "y": -233.5},
+        "position": [22.5, -233.5],
         "request_filters":
         {
           "sections":
@@ -101,10 +103,9 @@
             }
           ]
         }
-      },
-      {"entity_number": 5, "name": "bulk-inserter", "position": {"x": 22.5, "y": -232.5}, "quality": "legendary"}
+      }
     ],
-    "wires": [[1, 1, 2, 1]],
+    "wires": [[[21.5, -233.5], 1, [21.5, -232.5], 1]],
     "parameters":
     [
       {"type": "id", "id": "parameter-0"},

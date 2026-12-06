@@ -12,238 +12,137 @@
     ],
     "entities":
     [
-      {"entity_number": 1, "name": "rail-signal", "position": {"x": -31.5, "y": 11.5}, "direction": 4},
-      {"entity_number": 2, "name": "straight-rail", "position": {"x": -31, "y": 13}, "direction": 4},
-      {"entity_number": 3, "name": "straight-rail", "position": {"x": -31, "y": 19}, "direction": 4},
-      {"entity_number": 4, "name": "straight-rail", "position": {"x": -29, "y": 13}, "direction": 4},
-      {"entity_number": 5, "name": "straight-rail", "position": {"x": -29, "y": 19}, "direction": 4},
-      {"entity_number": 6, "name": "straight-rail", "position": {"x": -27, "y": 13}, "direction": 4},
-      {"entity_number": 7, "name": "straight-rail", "position": {"x": -27, "y": 19}, "direction": 4},
-      {"entity_number": 8, "name": "straight-rail", "position": {"x": -25, "y": 13}, "direction": 4},
-      {"entity_number": 9, "name": "straight-rail", "position": {"x": -25, "y": 19}, "direction": 4},
-      {"entity_number": 10, "name": "straight-rail", "position": {"x": -23, "y": 19}, "direction": 4},
-      {"entity_number": 11, "name": "straight-rail", "position": {"x": -21, "y": 19}, "direction": 4},
-      {"entity_number": 12, "name": "straight-rail", "position": {"x": -19, "y": 19}, "direction": 4},
-      {"entity_number": 13, "name": "straight-rail", "position": {"x": -17, "y": 19}, "direction": 4},
-      {"entity_number": 14, "name": "rail-ramp", "position": {"x": -16, "y": 13}, "direction": 4},
-      {"entity_number": 15, "name": "big-electric-pole", "position": {"x": -16, "y": 16}},
-      {"entity_number": 16, "name": "straight-rail", "position": {"x": -15, "y": 19}, "direction": 4},
-      {"entity_number": 17, "name": "straight-rail", "position": {"x": -13, "y": 19}, "direction": 4},
-      {"entity_number": 18, "name": "straight-rail", "position": {"x": -11, "y": 19}, "direction": 4},
-      {"entity_number": 19, "name": "straight-rail", "position": {"x": -9, "y": 19}, "direction": 4},
-      {"entity_number": 20, "name": "elevated-straight-rail", "position": {"x": -7, "y": 13}, "direction": 4},
-      {"entity_number": 21, "name": "straight-rail", "position": {"x": -7, "y": 13}, "direction": 4},
-      {"entity_number": 22, "name": "straight-rail", "position": {"x": -7, "y": 19}, "direction": 4},
-      {"entity_number": 23, "name": "elevated-curved-rail-a", "position": {"x": -6, "y": 13}, "direction": 6},
-      {"entity_number": 24, "name": "elevated-straight-rail", "position": {"x": -5, "y": 13}, "direction": 4},
-      {"entity_number": 25, "name": "straight-rail", "position": {"x": -5, "y": 19}, "direction": 4},
-      {"entity_number": 26, "name": "curved-rail-a", "position": {"x": -4, "y": 19}, "direction": 6},
-      {"entity_number": 27, "name": "elevated-straight-rail", "position": {"x": -3, "y": 13}, "direction": 4},
-      {"entity_number": 28, "name": "rail-support", "position": {"x": -3, "y": 14}, "direction": 5},
-      {"entity_number": 29, "name": "straight-rail", "position": {"x": -3, "y": 19}, "direction": 4},
-      {"entity_number": 30, "name": "elevated-straight-rail", "position": {"x": -1, "y": 13}, "direction": 4},
-      {"entity_number": 31, "name": "elevated-curved-rail-b", "position": {"x": -1, "y": 15}, "direction": 6},
-      {"entity_number": 32, "name": "straight-rail", "position": {"x": -1, "y": 19}, "direction": 4},
+      {"name": "big-electric-pole", "positions": [[{"from": -16, "to": 48, "step": 32}, 16], [16, 48]]},
       {
-        "entity_number": 33,
-        "name": "rail-signal",
-        "position": {"x": -0.5, "y": 14.5},
-        "direction": 5,
-        "rail_layer": "elevated"
+        "name": "curved-rail-a",
+        "entities":
+        [
+          {"position": [-4, 19], "direction": 6},
+          {"position": [13, 34], "direction": 2},
+          {"position": [13, 36]},
+          {"position": [34, 13], "direction": 12}
+        ]
       },
-      {"entity_number": 34, "name": "rail-signal", "position": {"x": -0.5, "y": 21.5}, "direction": 13},
-      {"entity_number": 35, "name": "straight-rail", "position": {"x": 1, "y": 19}, "direction": 4},
-      {"entity_number": 36, "name": "curved-rail-b", "position": {"x": 1, "y": 21}, "direction": 6},
-      {"entity_number": 37, "name": "rail-signal", "position": {"x": 1.5, "y": 20.5}, "direction": 12},
-      {"entity_number": 38, "name": "elevated-straight-rail", "position": {"x": 2, "y": 18}, "direction": 6},
-      {"entity_number": 39, "name": "straight-rail", "position": {"x": 3, "y": 19}, "direction": 4},
-      {"entity_number": 40, "name": "elevated-straight-rail", "position": {"x": 4, "y": 20}, "direction": 6},
-      {"entity_number": 41, "name": "straight-rail", "position": {"x": 4, "y": 24}, "direction": 6},
-      {"entity_number": 42, "name": "straight-rail", "position": {"x": 5, "y": 19}, "direction": 4},
-      {"entity_number": 43, "name": "elevated-straight-rail", "position": {"x": 6, "y": 22}, "direction": 6},
-      {"entity_number": 44, "name": "straight-rail", "position": {"x": 6, "y": 26}, "direction": 6},
-      {"entity_number": 45, "name": "rail-ramp", "position": {"x": 8, "y": 13}, "direction": 12},
-      {"entity_number": 46, "name": "elevated-straight-rail", "position": {"x": 8, "y": 24}, "direction": 6},
-      {"entity_number": 47, "name": "straight-rail", "position": {"x": 8, "y": 28}, "direction": 6},
-      {"entity_number": 48, "name": "elevated-straight-rail", "position": {"x": 10, "y": 26}, "direction": 6},
-      {"entity_number": 49, "name": "rail-signal", "position": {"x": 10.5, "y": 32.5}, "direction": 15},
-      {"entity_number": 50, "name": "rail-support", "position": {"x": 11, "y": 27}, "direction": 6},
-      {"entity_number": 51, "name": "curved-rail-b", "position": {"x": 11, "y": 31}},
-      {"entity_number": 52, "name": "rail-signal", "position": {"x": 11.5, "y": 63.5}},
-      {"entity_number": 53, "name": "elevated-straight-rail", "position": {"x": 12, "y": 28}, "direction": 6},
-      {"entity_number": 54, "name": "rail-signal", "position": {"x": 12.5, "y": 31.5}, "direction": 1},
-      {"entity_number": 55, "name": "curved-rail-a", "position": {"x": 13, "y": 34}, "direction": 2},
-      {"entity_number": 56, "name": "curved-rail-a", "position": {"x": 13, "y": 36}},
-      {"entity_number": 57, "name": "straight-rail", "position": {"x": 13, "y": 37}},
-      {"entity_number": 58, "name": "straight-rail", "position": {"x": 13, "y": 39}},
-      {"entity_number": 59, "name": "straight-rail", "position": {"x": 13, "y": 41}},
-      {"entity_number": 60, "name": "straight-rail", "position": {"x": 13, "y": 43}},
-      {"entity_number": 61, "name": "straight-rail", "position": {"x": 13, "y": 45}},
-      {"entity_number": 62, "name": "straight-rail", "position": {"x": 13, "y": 47}},
-      {"entity_number": 63, "name": "straight-rail", "position": {"x": 13, "y": 49}},
-      {"entity_number": 64, "name": "straight-rail", "position": {"x": 13, "y": 51}},
-      {"entity_number": 65, "name": "straight-rail", "position": {"x": 13, "y": 53}},
-      {"entity_number": 66, "name": "straight-rail", "position": {"x": 13, "y": 55}},
-      {"entity_number": 67, "name": "straight-rail", "position": {"x": 13, "y": 57}},
-      {"entity_number": 68, "name": "straight-rail", "position": {"x": 13, "y": 59}},
-      {"entity_number": 69, "name": "straight-rail", "position": {"x": 13, "y": 61}},
-      {"entity_number": 70, "name": "straight-rail", "position": {"x": 13, "y": 63}},
-      {"entity_number": 71, "name": "rail-ramp", "position": {"x": 14, "y": 19}, "direction": 4},
-      {"entity_number": 72, "name": "elevated-straight-rail", "position": {"x": 14, "y": 30}, "direction": 6},
-      {"entity_number": 73, "name": "curved-rail-b", "position": {"x": 15, "y": 29}, "direction": 2},
-      {"entity_number": 74, "name": "big-electric-pole", "position": {"x": 16, "y": 16}},
-      {"entity_number": 75, "name": "big-electric-pole", "position": {"x": 16, "y": 48}},
-      {"entity_number": 76, "name": "straight-rail", "position": {"x": 17, "y": 13}, "direction": 4},
-      {"entity_number": 77, "name": "elevated-curved-rail-b", "position": {"x": 17, "y": 33}},
-      {"entity_number": 78, "name": "straight-rail", "position": {"x": 18, "y": 26}, "direction": 2},
       {
-        "entity_number": 79,
-        "name": "rail-signal",
-        "position": {"x": 18.5, "y": 33.5},
-        "direction": 7,
-        "rail_layer": "elevated"
+        "name": "curved-rail-b",
+        "entities":
+        [
+          {"position": [1, 21], "direction": 6},
+          {"position": [11, 31]},
+          {"position": [15, 29], "direction": 2},
+          {"position": [29, 15], "direction": 12}
+        ]
       },
-      {"entity_number": 80, "name": "straight-rail", "position": {"x": 19, "y": 13}, "direction": 4},
-      {"entity_number": 81, "name": "elevated-curved-rail-a", "position": {"x": 19, "y": 36}, "direction": 2},
-      {"entity_number": 82, "name": "elevated-curved-rail-a", "position": {"x": 19, "y": 38}},
-      {"entity_number": 83, "name": "elevated-straight-rail", "position": {"x": 19, "y": 39}},
-      {"entity_number": 84, "name": "rail-ramp", "position": {"x": 19, "y": 48}},
-      {"entity_number": 85, "name": "straight-rail", "position": {"x": 19, "y": 57}},
-      {"entity_number": 86, "name": "straight-rail", "position": {"x": 19, "y": 59}},
-      {"entity_number": 87, "name": "straight-rail", "position": {"x": 19, "y": 61}},
-      {"entity_number": 88, "name": "straight-rail", "position": {"x": 19, "y": 63}},
-      {"entity_number": 89, "name": "straight-rail", "position": {"x": 20, "y": 24}, "direction": 2},
       {
-        "entity_number": 90,
-        "name": "rail-signal",
-        "position": {"x": 20.5, "y": 34.5},
-        "direction": 9,
-        "rail_layer": "elevated"
+        "name": "elevated-curved-rail-a",
+        "entities":
+        [
+          {"position": [-6, 13], "direction": 6},
+          {"position": [19, 36], "direction": 2},
+          {"position": [19, 38]},
+          {"position": [36, 19], "direction": 12}
+        ]
       },
-      {"entity_number": 91, "name": "straight-rail", "position": {"x": 21, "y": 13}, "direction": 4},
-      {"entity_number": 92, "name": "elevated-curved-rail-b", "position": {"x": 21, "y": 31}, "direction": 2},
-      {"entity_number": 93, "name": "straight-rail", "position": {"x": 22, "y": 22}, "direction": 2},
-      {"entity_number": 94, "name": "straight-rail", "position": {"x": 23, "y": 13}, "direction": 4},
-      {"entity_number": 95, "name": "elevated-straight-rail", "position": {"x": 23, "y": 19}, "direction": 4},
-      {"entity_number": 96, "name": "straight-rail", "position": {"x": 23, "y": 19}, "direction": 4},
-      {"entity_number": 97, "name": "rail-support", "position": {"x": 23, "y": 29}, "direction": 2},
-      {"entity_number": 98, "name": "straight-rail", "position": {"x": 24, "y": 20}, "direction": 2},
-      {"entity_number": 99, "name": "elevated-straight-rail", "position": {"x": 24, "y": 28}, "direction": 2},
-      {"entity_number": 100, "name": "straight-rail", "position": {"x": 25, "y": 13}, "direction": 4},
-      {"entity_number": 101, "name": "elevated-straight-rail", "position": {"x": 25, "y": 19}, "direction": 4},
-      {"entity_number": 102, "name": "straight-rail", "position": {"x": 25, "y": 19}, "direction": 4},
-      {"entity_number": 103, "name": "straight-rail", "position": {"x": 26, "y": 18}, "direction": 2},
-      {"entity_number": 104, "name": "elevated-straight-rail", "position": {"x": 26, "y": 26}, "direction": 2},
-      {"entity_number": 105, "name": "straight-rail", "position": {"x": 27, "y": 13}, "direction": 4},
-      {"entity_number": 106, "name": "elevated-straight-rail", "position": {"x": 27, "y": 19}, "direction": 4},
-      {"entity_number": 107, "name": "straight-rail", "position": {"x": 27, "y": 19}, "direction": 4},
-      {"entity_number": 108, "name": "elevated-straight-rail", "position": {"x": 28, "y": 24}, "direction": 2},
-      {"entity_number": 109, "name": "rail-signal", "position": {"x": 28.5, "y": 14.5}, "direction": 3},
-      {"entity_number": 110, "name": "straight-rail", "position": {"x": 29, "y": 13}, "direction": 4},
-      {"entity_number": 111, "name": "curved-rail-b", "position": {"x": 29, "y": 15}, "direction": 12},
-      {"entity_number": 112, "name": "elevated-straight-rail", "position": {"x": 29, "y": 19}, "direction": 4},
-      {"entity_number": 113, "name": "straight-rail", "position": {"x": 29, "y": 19}, "direction": 4},
-      {"entity_number": 114, "name": "rail-signal", "position": {"x": 29.5, "y": 11.5}, "direction": 4},
       {
-        "entity_number": 115,
-        "name": "rail-signal",
-        "position": {"x": 30.5, "y": 20.5},
-        "direction": 12,
-        "rail_layer": "elevated"
+        "name": "elevated-curved-rail-b",
+        "entities":
+        [
+          {"position": [-1, 15], "direction": 6},
+          {"position": [17, 33]},
+          {"position": [21, 31], "direction": 2},
+          {"position": [31, 21], "direction": 12}
+        ]
       },
-      {"entity_number": 116, "name": "straight-rail", "position": {"x": 31, "y": 13}, "direction": 4},
-      {"entity_number": 117, "name": "elevated-straight-rail", "position": {"x": 31, "y": 19}, "direction": 4},
-      {"entity_number": 118, "name": "elevated-curved-rail-b", "position": {"x": 31, "y": 21}, "direction": 12},
-      {"entity_number": 119, "name": "straight-rail", "position": {"x": 33, "y": 13}, "direction": 4},
-      {"entity_number": 120, "name": "elevated-straight-rail", "position": {"x": 33, "y": 19}, "direction": 4},
-      {"entity_number": 121, "name": "rail-support", "position": {"x": 33, "y": 20}, "direction": 3},
-      {"entity_number": 122, "name": "curved-rail-a", "position": {"x": 34, "y": 13}, "direction": 12},
       {
-        "entity_number": 123,
-        "name": "rail-signal",
-        "position": {"x": 34.5, "y": 20.5},
-        "direction": 11,
-        "rail_layer": "elevated"
+        "name": "elevated-straight-rail",
+        "entities":
+        [
+          {
+            "positions": [[{"from": -7, "to": -1, "step": 2}, 13], [{"from": 23, "to": 37, "step": 2}, 19]],
+            "direction": 4
+          },
+          {"positions": [[2, 18], [4, 20], [6, 22], [8, 24], [10, 26], [12, 28], [14, 30]], "direction": 6},
+          {"position": [19, 39]},
+          {"positions": [[24, 28], [26, 26], [28, 24]], "direction": 2}
+        ]
       },
-      {"entity_number": 124, "name": "straight-rail", "position": {"x": 35, "y": 13}, "direction": 4},
-      {"entity_number": 125, "name": "elevated-straight-rail", "position": {"x": 35, "y": 19}, "direction": 4},
-      {"entity_number": 126, "name": "elevated-curved-rail-a", "position": {"x": 36, "y": 19}, "direction": 12},
-      {"entity_number": 127, "name": "straight-rail", "position": {"x": 37, "y": 13}, "direction": 4},
-      {"entity_number": 128, "name": "elevated-straight-rail", "position": {"x": 37, "y": 19}, "direction": 4},
-      {"entity_number": 129, "name": "straight-rail", "position": {"x": 39, "y": 13}, "direction": 4},
-      {"entity_number": 130, "name": "straight-rail", "position": {"x": 41, "y": 13}, "direction": 4},
-      {"entity_number": 131, "name": "straight-rail", "position": {"x": 43, "y": 13}, "direction": 4},
-      {"entity_number": 132, "name": "straight-rail", "position": {"x": 45, "y": 13}, "direction": 4},
-      {"entity_number": 133, "name": "rail-ramp", "position": {"x": 46, "y": 19}, "direction": 12},
-      {"entity_number": 134, "name": "straight-rail", "position": {"x": 47, "y": 13}, "direction": 4},
-      {"entity_number": 135, "name": "big-electric-pole", "position": {"x": 48, "y": 16}},
-      {"entity_number": 136, "name": "straight-rail", "position": {"x": 49, "y": 13}, "direction": 4},
-      {"entity_number": 137, "name": "straight-rail", "position": {"x": 51, "y": 13}, "direction": 4},
-      {"entity_number": 138, "name": "straight-rail", "position": {"x": 53, "y": 13}, "direction": 4},
-      {"entity_number": 139, "name": "straight-rail", "position": {"x": 55, "y": 13}, "direction": 4},
-      {"entity_number": 140, "name": "straight-rail", "position": {"x": 55, "y": 19}, "direction": 4},
-      {"entity_number": 141, "name": "straight-rail", "position": {"x": 57, "y": 13}, "direction": 4},
-      {"entity_number": 142, "name": "straight-rail", "position": {"x": 57, "y": 19}, "direction": 4},
-      {"entity_number": 143, "name": "straight-rail", "position": {"x": 59, "y": 13}, "direction": 4},
-      {"entity_number": 144, "name": "straight-rail", "position": {"x": 59, "y": 19}, "direction": 4},
-      {"entity_number": 145, "name": "straight-rail", "position": {"x": 61, "y": 13}, "direction": 4},
-      {"entity_number": 146, "name": "straight-rail", "position": {"x": 61, "y": 19}, "direction": 4},
-      {"entity_number": 147, "name": "straight-rail", "position": {"x": 63, "y": 13}, "direction": 4},
-      {"entity_number": 148, "name": "straight-rail", "position": {"x": 63, "y": 19}, "direction": 4},
-      {"entity_number": 149, "name": "rail-signal", "position": {"x": 63.5, "y": 20.5}, "direction": 12}
+      {
+        "name": "rail-ramp",
+        "entities":
+        [
+          {"positions": [[-16, 13], [14, 19]], "direction": 4},
+          {"positions": [[8, 13], [46, 19]], "direction": 12},
+          {"position": [19, 48]}
+        ]
+      },
+      {
+        "name": "rail-signal",
+        "entities":
+        [
+          {"positions": [[-31.5, 11.5], [29.5, 11.5]], "direction": 4},
+          {"position": [-0.5, 14.5], "direction": 5, "rail_layer": "elevated"},
+          {"position": [-0.5, 21.5], "direction": 13},
+          {"positions": [[1.5, 20.5], [63.5, 20.5]], "direction": 12},
+          {"position": [10.5, 32.5], "direction": 15},
+          {"position": [11.5, 63.5]},
+          {"position": [12.5, 31.5], "direction": 1},
+          {"position": [18.5, 33.5], "direction": 7, "rail_layer": "elevated"},
+          {"position": [20.5, 34.5], "direction": 9, "rail_layer": "elevated"},
+          {"position": [28.5, 14.5], "direction": 3},
+          {"position": [30.5, 20.5], "direction": 12, "rail_layer": "elevated"},
+          {"position": [34.5, 20.5], "direction": 11, "rail_layer": "elevated"}
+        ]
+      },
+      {
+        "name": "rail-support",
+        "entities":
+        [
+          {"position": [-3, 14], "direction": 5},
+          {"position": [11, 27], "direction": 6},
+          {"position": [23, 29], "direction": 2},
+          {"position": [33, 20], "direction": 3}
+        ]
+      },
+      {
+        "name": "straight-rail",
+        "entities":
+        [
+          {
+            "positions":
+            [
+              [{"from": -31, "to": -25, "step": 2}, 13],
+              [{"from": -31, "to": 5, "step": 2}, 19],
+              [-7, 13],
+              [{"from": 17, "to": 63, "step": 2}, 13],
+              [{"from": 23, "to": 29, "step": 2}, 19],
+              [{"from": 55, "to": 63, "step": 2}, 19]
+            ],
+            "direction": 4
+          },
+          {"positions": [[4, 24], [6, 26], [8, 28]], "direction": 6},
+          {"positions": [[13, {"from": 37, "to": 63, "step": 2}], [19, {"from": 57, "to": 63, "step": 2}]]},
+          {"positions": [[18, 26], [20, 24], [22, 22], [24, 20], [26, 18]], "direction": 2}
+        ]
+      }
     ],
-    "wires": [[15, 5, 74, 5], [74, 5, 75, 5], [74, 5, 135, 5]],
+    "wires": [[[-16, 16], 5, [16, 16], 5], [[16, 16], 5, [16, 48], 5], [[16, 16], 5, [48, 16], 5]],
     "tiles":
     [
-      {"position": {"x": 11, "y": 63}, "name": "landfill"},
-      {"position": {"x": 12, "y": 47}, "name": "landfill"},
-      {"position": {"x": 12, "y": 48}, "name": "landfill"},
-      {"position": {"x": 12, "y": 49}, "name": "landfill"},
-      {"position": {"x": 12, "y": 50}, "name": "landfill"},
-      {"position": {"x": 12, "y": 51}, "name": "landfill"},
-      {"position": {"x": 12, "y": 52}, "name": "landfill"},
-      {"position": {"x": 12, "y": 53}, "name": "landfill"},
-      {"position": {"x": 12, "y": 54}, "name": "landfill"},
-      {"position": {"x": 12, "y": 55}, "name": "landfill"},
-      {"position": {"x": 12, "y": 56}, "name": "landfill"},
-      {"position": {"x": 12, "y": 57}, "name": "landfill"},
-      {"position": {"x": 12, "y": 58}, "name": "landfill"},
-      {"position": {"x": 12, "y": 59}, "name": "landfill"},
-      {"position": {"x": 12, "y": 60}, "name": "landfill"},
-      {"position": {"x": 12, "y": 61}, "name": "landfill"},
-      {"position": {"x": 12, "y": 62}, "name": "landfill"},
-      {"position": {"x": 12, "y": 63}, "name": "landfill"},
-      {"position": {"x": 13, "y": 48}, "name": "landfill"},
-      {"position": {"x": 13, "y": 49}, "name": "landfill"},
-      {"position": {"x": 13, "y": 50}, "name": "landfill"},
-      {"position": {"x": 13, "y": 51}, "name": "landfill"},
-      {"position": {"x": 13, "y": 52}, "name": "landfill"},
-      {"position": {"x": 13, "y": 53}, "name": "landfill"},
-      {"position": {"x": 13, "y": 54}, "name": "landfill"},
-      {"position": {"x": 13, "y": 55}, "name": "landfill"},
-      {"position": {"x": 13, "y": 56}, "name": "landfill"},
-      {"position": {"x": 13, "y": 57}, "name": "landfill"},
-      {"position": {"x": 13, "y": 58}, "name": "landfill"},
-      {"position": {"x": 13, "y": 59}, "name": "landfill"},
-      {"position": {"x": 13, "y": 60}, "name": "landfill"},
-      {"position": {"x": 13, "y": 61}, "name": "landfill"},
-      {"position": {"x": 13, "y": 62}, "name": "landfill"},
-      {"position": {"x": 13, "y": 63}, "name": "landfill"},
-      {"position": {"x": 17, "y": 52}, "name": "landfill"},
-      {"position": {"x": 17, "y": 53}, "name": "landfill"},
-      {"position": {"x": 17, "y": 54}, "name": "landfill"},
-      {"position": {"x": 17, "y": 55}, "name": "landfill"},
-      {"position": {"x": 18, "y": 52}, "name": "landfill"},
-      {"position": {"x": 18, "y": 53}, "name": "landfill"},
-      {"position": {"x": 18, "y": 57}, "name": "landfill"},
-      {"position": {"x": 18, "y": 58}, "name": "landfill"},
-      {"position": {"x": 18, "y": 59}, "name": "landfill"},
-      {"position": {"x": 18, "y": 60}, "name": "landfill"},
-      {"position": {"x": 18, "y": 61}, "name": "landfill"},
-      {"position": {"x": 18, "y": 62}, "name": "landfill"},
-      {"position": {"x": 18, "y": 63}, "name": "landfill"},
-      {"position": {"x": 19, "y": 62}, "name": "landfill"},
-      {"position": {"x": 19, "y": 63}, "name": "landfill"}
+      {
+        "name": "landfill",
+        "positions":
+        [
+          [11, 63],
+          [12, {"from": 47, "to": 63}],
+          [13, {"from": 48, "to": 63}],
+          [17, {"from": 52, "to": 55}],
+          [18, 52],
+          [18, 53],
+          [18, {"from": 57, "to": 63}],
+          [19, 62],
+          [19, 63]
+        ]
+      }
     ],
     "item": "blueprint"
   }

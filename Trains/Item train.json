@@ -7,58 +7,35 @@
     "entities":
     [
       {
-        "entity_number": 1,
+        "name": "cargo-wagon",
+        "positions": [[115, {"from": -104.125, "to": -83.125, "step": 7}]],
+        "enable_logistics_while_moving": false,
+        "orientation": 0,
+        "inventory": null
+      },
+      {
         "name": "locomotive",
-        "position": {"x": 115, "y": -111.125},
-        "enable_logistics_while_moving": false,
-        "orientation": 0,
-        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
-      },
-      {
-        "entity_number": 2,
-        "name": "cargo-wagon",
-        "position": {"x": 115, "y": -104.125},
-        "enable_logistics_while_moving": false,
-        "orientation": 0,
-        "inventory": null
-      },
-      {
-        "entity_number": 3,
-        "name": "cargo-wagon",
-        "position": {"x": 115, "y": -97.125},
-        "enable_logistics_while_moving": false,
-        "orientation": 0,
-        "inventory": null
-      },
-      {
-        "entity_number": 4,
-        "name": "cargo-wagon",
-        "position": {"x": 115, "y": -90.125},
-        "enable_logistics_while_moving": false,
-        "orientation": 0,
-        "inventory": null
-      },
-      {
-        "entity_number": 5,
-        "name": "cargo-wagon",
-        "position": {"x": 115, "y": -83.125},
-        "enable_logistics_while_moving": false,
-        "orientation": 0,
-        "inventory": null
-      },
-      {
-        "entity_number": 6,
-        "name": "locomotive",
-        "position": {"x": 115, "y": -76.125},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.5,
-        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+        "entities":
+        [
+          {
+            "position": [115, -111.125],
+            "enable_logistics_while_moving": false,
+            "orientation": 0,
+            "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+          },
+          {
+            "position": [115, -76.125],
+            "enable_logistics_while_moving": false,
+            "orientation": 0.5,
+            "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+          }
+        ]
       }
     ],
     "schedules":
     [
       {
-        "locomotives": [1, 6],
+        "locomotives": [[115, -111.125], [115, -76.125]],
         "schedule":
         {
           "records": [{"station": "Item Input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
@@ -389,12 +366,12 @@
     ],
     "stock_connections":
     [
-      {"stock": 1, "back": 2},
-      {"stock": 2, "front": 1, "back": 3},
-      {"stock": 3, "front": 2, "back": 4},
-      {"stock": 4, "front": 3, "back": 5},
-      {"stock": 5, "front": 4, "back": 6},
-      {"stock": 6, "back": 5}
+      {"stock": [115, -111.125], "back": [115, -104.125]},
+      {"stock": [115, -104.125], "front": [115, -111.125], "back": [115, -97.125]},
+      {"stock": [115, -97.125], "front": [115, -104.125], "back": [115, -90.125]},
+      {"stock": [115, -90.125], "front": [115, -97.125], "back": [115, -83.125]},
+      {"stock": [115, -83.125], "front": [115, -90.125], "back": [115, -76.125]},
+      {"stock": [115, -76.125], "back": [115, -83.125]}
     ],
     "item": "blueprint",
     "label": "Item train"

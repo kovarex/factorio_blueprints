@@ -12,1847 +12,9 @@
     ],
     "entities":
     [
-      {"entity_number": 1, "name": "stone-wall", "position": {"x": -288.5, "y": -321.5}},
-      {"entity_number": 2, "name": "stone-wall", "position": {"x": -288.5, "y": -320.5}},
-      {"entity_number": 3, "name": "stone-wall", "position": {"x": -288.5, "y": -319.5}},
-      {"entity_number": 4, "name": "stone-wall", "position": {"x": -288.5, "y": -318.5}},
-      {"entity_number": 5, "name": "stone-wall", "position": {"x": -288.5, "y": -317.5}},
-      {"entity_number": 6, "name": "stone-wall", "position": {"x": -288.5, "y": -316.5}},
-      {"entity_number": 7, "name": "stone-wall", "position": {"x": -288.5, "y": -315.5}},
-      {"entity_number": 8, "name": "stone-wall", "position": {"x": -288.5, "y": -314.5}},
-      {"entity_number": 9, "name": "stone-wall", "position": {"x": -288.5, "y": -313.5}},
-      {"entity_number": 10, "name": "stone-wall", "position": {"x": -288.5, "y": -312.5}},
-      {"entity_number": 11, "name": "stone-wall", "position": {"x": -288.5, "y": -311.5}},
-      {"entity_number": 12, "name": "stone-wall", "position": {"x": -288.5, "y": -310.5}},
-      {"entity_number": 13, "name": "stone-wall", "position": {"x": -288.5, "y": -309.5}},
-      {"entity_number": 14, "name": "stone-wall", "position": {"x": -288.5, "y": -308.5}},
-      {"entity_number": 15, "name": "stone-wall", "position": {"x": -288.5, "y": -307.5}},
-      {"entity_number": 16, "name": "stone-wall", "position": {"x": -288.5, "y": -306.5}},
-      {"entity_number": 17, "name": "stone-wall", "position": {"x": -288.5, "y": -305.5}},
-      {"entity_number": 18, "name": "stone-wall", "position": {"x": -288.5, "y": -304.5}},
-      {"entity_number": 19, "name": "stone-wall", "position": {"x": -288.5, "y": -303.5}},
-      {"entity_number": 20, "name": "stone-wall", "position": {"x": -288.5, "y": -302.5}},
-      {"entity_number": 21, "name": "stone-wall", "position": {"x": -288.5, "y": -301.5}},
-      {"entity_number": 22, "name": "stone-wall", "position": {"x": -288.5, "y": -300.5}},
-      {"entity_number": 23, "name": "stone-wall", "position": {"x": -288.5, "y": -299.5}},
-      {"entity_number": 24, "name": "stone-wall", "position": {"x": -288.5, "y": -298.5}},
-      {"entity_number": 25, "name": "stone-wall", "position": {"x": -288.5, "y": -297.5}},
-      {"entity_number": 26, "name": "stone-wall", "position": {"x": -288.5, "y": -296.5}},
-      {"entity_number": 27, "name": "stone-wall", "position": {"x": -288.5, "y": -295.5}},
-      {"entity_number": 28, "name": "stone-wall", "position": {"x": -288.5, "y": -294.5}},
-      {"entity_number": 29, "name": "stone-wall", "position": {"x": -288.5, "y": -293.5}},
-      {"entity_number": 30, "name": "stone-wall", "position": {"x": -288.5, "y": -292.5}},
-      {"entity_number": 31, "name": "stone-wall", "position": {"x": -288.5, "y": -291.5}},
-      {"entity_number": 32, "name": "stone-wall", "position": {"x": -288.5, "y": -290.5}},
-      {"entity_number": 33, "name": "stone-wall", "position": {"x": -288.5, "y": -289.5}},
-      {"entity_number": 34, "name": "stone-wall", "position": {"x": -288.5, "y": -288.5}},
-      {"entity_number": 35, "name": "stone-wall", "position": {"x": -288.5, "y": -287.5}},
-      {"entity_number": 36, "name": "stone-wall", "position": {"x": -288.5, "y": -286.5}},
-      {"entity_number": 37, "name": "stone-wall", "position": {"x": -288.5, "y": -285.5}},
-      {"entity_number": 38, "name": "stone-wall", "position": {"x": -288.5, "y": -284.5}},
-      {"entity_number": 39, "name": "stone-wall", "position": {"x": -288.5, "y": -283.5}},
-      {"entity_number": 40, "name": "stone-wall", "position": {"x": -288.5, "y": -282.5}},
-      {"entity_number": 41, "name": "stone-wall", "position": {"x": -288.5, "y": -281.5}},
-      {"entity_number": 42, "name": "stone-wall", "position": {"x": -288.5, "y": -280.5}},
-      {"entity_number": 43, "name": "stone-wall", "position": {"x": -288.5, "y": -279.5}},
-      {"entity_number": 44, "name": "stone-wall", "position": {"x": -288.5, "y": -278.5}},
-      {"entity_number": 45, "name": "stone-wall", "position": {"x": -288.5, "y": -277.5}},
-      {"entity_number": 46, "name": "stone-wall", "position": {"x": -287.5, "y": -321.5}},
-      {"entity_number": 47, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -318.5}, "direction": 4},
       {
-        "entity_number": 48,
-        "name": "stack-inserter",
-        "position": {"x": -287.5, "y": -317.5},
-        "direction": 8,
-        "quality": "legendary"
-      },
-      {"entity_number": 49, "name": "steel-chest", "position": {"x": -287.5, "y": -316.5}},
-      {
-        "entity_number": 50,
-        "name": "bulk-inserter",
-        "position": {"x": -287.5, "y": -315.5},
-        "direction": 8,
-        "quality": "legendary"
-      },
-      {"entity_number": 51, "name": "turbo-underground-belt", "position": {"x": -287.5, "y": -314.5}, "type": "output"},
-      {"entity_number": 52, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -313.5}, "direction": 4},
-      {"entity_number": 53, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -312.5}},
-      {"entity_number": 54, "name": "turbo-underground-belt", "position": {"x": -287.5, "y": -311.5}, "type": "input"},
-      {"entity_number": 55, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -309.5}},
-      {"entity_number": 56, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -308.5}},
-      {"entity_number": 57, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -307.5}},
-      {"entity_number": 58, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -306.5}},
-      {"entity_number": 59, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -305.5}},
-      {"entity_number": 60, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -304.5}},
-      {"entity_number": 61, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -303.5}},
-      {"entity_number": 62, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -302.5}},
-      {"entity_number": 63, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -301.5}},
-      {"entity_number": 64, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -300.5}},
-      {"entity_number": 65, "name": "turbo-underground-belt", "position": {"x": -287.5, "y": -298.5}, "type": "output"},
-      {"entity_number": 66, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -297.5}, "direction": 4},
-      {"entity_number": 67, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -296.5}},
-      {"entity_number": 68, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -295.5}},
-      {"entity_number": 69, "name": "turbo-underground-belt", "position": {"x": -287.5, "y": -294.5}, "type": "input"},
-      {"entity_number": 70, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -293.5}},
-      {"entity_number": 71, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -292.5}},
-      {"entity_number": 72, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -291.5}},
-      {"entity_number": 73, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -290.5}},
-      {"entity_number": 74, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -289.5}},
-      {"entity_number": 75, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -288.5}},
-      {"entity_number": 76, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -285.5}, "direction": 4},
-      {"entity_number": 77, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -284.5}},
-      {"entity_number": 78, "name": "turbo-transport-belt", "position": {"x": -287.5, "y": -283.5}},
-      {"entity_number": 79, "name": "stone-wall", "position": {"x": -287.5, "y": -277.5}},
-      {
-        "entity_number": 80,
-        "name": "turbo-splitter",
-        "position": {"x": -287, "y": -310.5},
-        "filter": {"name": "parameter-1", "quality": "normal", "comparator": "="},
-        "output_priority": "left"
-      },
-      {
-        "entity_number": 81,
-        "name": "turbo-splitter",
-        "position": {"x": -287, "y": -299.5},
-        "filter": {"quality": "normal", "comparator": "="},
-        "output_priority": "left"
-      },
-      {"entity_number": 82, "name": "stone-wall", "position": {"x": -286.5, "y": -321.5}},
-      {"entity_number": 83, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -320.5}, "direction": 4},
-      {"entity_number": 84, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -319.5}},
-      {"entity_number": 85, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -318.5}},
-      {
-        "entity_number": 86,
-        "name": "turbo-splitter",
-        "position": {"x": -286.5, "y": -314},
-        "direction": 4,
-        "filter": {"name": "parameter-2", "quality": "normal", "comparator": "="},
-        "output_priority": "left"
-      },
-      {"entity_number": 87, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -312.5}, "direction": 12},
-      {"entity_number": 88, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -311.5}},
-      {"entity_number": 89, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -304.5}, "direction": 4},
-      {"entity_number": 90, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -303.5}},
-      {"entity_number": 91, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -302.5}},
-      {"entity_number": 92, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -301.5}},
-      {"entity_number": 93, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -300.5}},
-      {"entity_number": 94, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -298.5}},
-      {"entity_number": 95, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -297.5}},
-      {"entity_number": 96, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -296.5}},
-      {"entity_number": 97, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -295.5}, "direction": 12},
-      {"entity_number": 98, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -294.5}},
-      {"entity_number": 99, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -293.5}},
-      {"entity_number": 100, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -292.5}},
-      {"entity_number": 101, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -291.5}},
-      {"entity_number": 102, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -290.5}},
-      {"entity_number": 103, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -288.5}, "direction": 12},
-      {"entity_number": 104, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -287.5}},
-      {"entity_number": 105, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -286.5}},
-      {"entity_number": 106, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -285.5}},
-      {"entity_number": 107, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -284.5}},
-      {"entity_number": 108, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -283.5}, "direction": 12},
-      {"entity_number": 109, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -282.5}},
-      {"entity_number": 110, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -281.5}},
-      {"entity_number": 111, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -280.5}},
-      {"entity_number": 112, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -279.5}},
-      {"entity_number": 113, "name": "turbo-transport-belt", "position": {"x": -286.5, "y": -278.5}},
-      {"entity_number": 114, "name": "stone-wall", "position": {"x": -286.5, "y": -277.5}},
-      {"entity_number": 115, "name": "stone-wall", "position": {"x": -285.5, "y": -321.5}},
-      {"entity_number": 116, "name": "turbo-transport-belt", "position": {"x": -285.5, "y": -320.5}, "direction": 4},
-      {"entity_number": 117, "name": "small-lamp", "position": {"x": -285.5, "y": -319.5}},
-      {"entity_number": 118, "name": "turbo-transport-belt", "position": {"x": -285.5, "y": -318.5}, "direction": 12},
-      {
-        "entity_number": 119,
-        "name": "stack-inserter",
-        "position": {"x": -285.5, "y": -317.5},
-        "direction": 8,
-        "quality": "legendary"
-      },
-      {"entity_number": 120, "name": "steel-chest", "position": {"x": -285.5, "y": -316.5}},
-      {
-        "entity_number": 121,
-        "name": "bulk-inserter",
-        "position": {"x": -285.5, "y": -315.5},
-        "direction": 8,
-        "quality": "legendary"
-      },
-      {"entity_number": 122, "name": "turbo-transport-belt", "position": {"x": -285.5, "y": -314.5}},
-      {"entity_number": 123, "name": "turbo-transport-belt", "position": {"x": -285.5, "y": -313.5}, "direction": 4},
-      {
-        "entity_number": 124,
-        "name": "turbo-underground-belt",
-        "position": {"x": -285.5, "y": -304.5},
-        "direction": 4,
-        "type": "input"
-      },
-      {"entity_number": 125, "name": "stone-wall", "position": {"x": -285.5, "y": -277.5}},
-      {"entity_number": 126, "name": "stone-wall", "position": {"x": -284.5, "y": -321.5}},
-      {"entity_number": 127, "name": "turbo-transport-belt", "position": {"x": -284.5, "y": -320.5}, "direction": 4},
-      {
-        "entity_number": 128,
-        "name": "turbo-splitter",
-        "position": {"x": -284.5, "y": -314},
-        "direction": 4,
-        "filter": {"name": "parameter-3", "quality": "normal", "comparator": "="},
-        "output_priority": "left"
-      },
-      {"entity_number": 129, "name": "stone-wall", "position": {"x": -284.5, "y": -277.5}},
-      {
-        "entity_number": 130,
-        "name": "recycler",
-        "position": {"x": -284, "y": -299},
-        "direction": 12,
-        "quality": "legendary",
-        "items":
-        [
-          {
-            "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items":
-            {
-              "in_inventory":
-              [
-                {"inventory": 4, "stack": 0},
-                {"inventory": 4, "stack": 1},
-                {"inventory": 4, "stack": 2},
-                {"inventory": 4, "stack": 3}
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "entity_number": 131,
-        "name": "recycler",
-        "position": {"x": -284, "y": -297},
-        "direction": 12,
-        "quality": "legendary",
-        "items":
-        [
-          {
-            "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items":
-            {
-              "in_inventory":
-              [
-                {"inventory": 4, "stack": 0},
-                {"inventory": 4, "stack": 1},
-                {"inventory": 4, "stack": 2},
-                {"inventory": 4, "stack": 3}
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "entity_number": 132,
-        "name": "recycler",
-        "position": {"x": -284, "y": -295},
-        "direction": 12,
-        "quality": "legendary",
-        "items":
-        [
-          {
-            "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items":
-            {
-              "in_inventory":
-              [
-                {"inventory": 4, "stack": 0},
-                {"inventory": 4, "stack": 1},
-                {"inventory": 4, "stack": 2},
-                {"inventory": 4, "stack": 3}
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "entity_number": 133,
-        "name": "recycler",
-        "position": {"x": -284, "y": -293},
-        "direction": 12,
-        "quality": "legendary",
-        "items":
-        [
-          {
-            "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items":
-            {
-              "in_inventory":
-              [
-                {"inventory": 4, "stack": 0},
-                {"inventory": 4, "stack": 1},
-                {"inventory": 4, "stack": 2},
-                {"inventory": 4, "stack": 3}
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "entity_number": 134,
-        "name": "recycler",
-        "position": {"x": -284, "y": -291},
-        "direction": 12,
-        "quality": "legendary",
-        "items":
-        [
-          {
-            "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items":
-            {
-              "in_inventory":
-              [
-                {"inventory": 4, "stack": 0},
-                {"inventory": 4, "stack": 1},
-                {"inventory": 4, "stack": 2},
-                {"inventory": 4, "stack": 3}
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "entity_number": 135,
-        "name": "recycler",
-        "position": {"x": -284, "y": -289},
-        "direction": 12,
-        "quality": "legendary",
-        "items":
-        [
-          {
-            "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items":
-            {
-              "in_inventory":
-              [
-                {"inventory": 4, "stack": 0},
-                {"inventory": 4, "stack": 1},
-                {"inventory": 4, "stack": 2},
-                {"inventory": 4, "stack": 3}
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "entity_number": 136,
-        "name": "recycler",
-        "position": {"x": -284, "y": -287},
-        "direction": 12,
-        "quality": "legendary",
-        "items":
-        [
-          {
-            "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items":
-            {
-              "in_inventory":
-              [
-                {"inventory": 4, "stack": 0},
-                {"inventory": 4, "stack": 1},
-                {"inventory": 4, "stack": 2},
-                {"inventory": 4, "stack": 3}
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "entity_number": 137,
-        "name": "recycler",
-        "position": {"x": -284, "y": -285},
-        "direction": 12,
-        "quality": "legendary",
-        "items":
-        [
-          {
-            "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items":
-            {
-              "in_inventory":
-              [
-                {"inventory": 4, "stack": 0},
-                {"inventory": 4, "stack": 1},
-                {"inventory": 4, "stack": 2},
-                {"inventory": 4, "stack": 3}
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "entity_number": 138,
-        "name": "recycler",
-        "position": {"x": -284, "y": -283},
-        "direction": 12,
-        "quality": "legendary",
-        "items":
-        [
-          {
-            "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items":
-            {
-              "in_inventory":
-              [
-                {"inventory": 4, "stack": 0},
-                {"inventory": 4, "stack": 1},
-                {"inventory": 4, "stack": 2},
-                {"inventory": 4, "stack": 3}
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "entity_number": 139,
-        "name": "recycler",
-        "position": {"x": -284, "y": -281},
-        "direction": 12,
-        "quality": "legendary",
-        "items":
-        [
-          {
-            "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items":
-            {
-              "in_inventory":
-              [
-                {"inventory": 4, "stack": 0},
-                {"inventory": 4, "stack": 1},
-                {"inventory": 4, "stack": 2},
-                {"inventory": 4, "stack": 3}
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "entity_number": 140,
-        "name": "recycler",
-        "position": {"x": -284, "y": -279},
-        "direction": 12,
-        "quality": "legendary",
-        "items":
-        [
-          {
-            "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items":
-            {
-              "in_inventory":
-              [
-                {"inventory": 4, "stack": 0},
-                {"inventory": 4, "stack": 1},
-                {"inventory": 4, "stack": 2},
-                {"inventory": 4, "stack": 3}
-              ]
-            }
-          }
-        ]
-      },
-      {"entity_number": 141, "name": "stone-wall", "position": {"x": -283.5, "y": -321.5}},
-      {
-        "entity_number": 142,
-        "name": "turbo-underground-belt",
-        "position": {"x": -283.5, "y": -320.5},
-        "direction": 4,
-        "type": "input"
-      },
-      {"entity_number": 143, "name": "turbo-transport-belt", "position": {"x": -283.5, "y": -318.5}, "direction": 4},
-      {
-        "entity_number": 144,
-        "name": "stack-inserter",
-        "position": {"x": -283.5, "y": -317.5},
-        "direction": 8,
-        "quality": "legendary"
-      },
-      {"entity_number": 145, "name": "steel-chest", "position": {"x": -283.5, "y": -316.5}},
-      {
-        "entity_number": 146,
-        "name": "bulk-inserter",
-        "position": {"x": -283.5, "y": -315.5},
-        "direction": 8,
-        "quality": "legendary"
-      },
-      {"entity_number": 147, "name": "turbo-transport-belt", "position": {"x": -283.5, "y": -314.5}},
-      {"entity_number": 148, "name": "turbo-transport-belt", "position": {"x": -283.5, "y": -313.5}, "direction": 4},
-      {"entity_number": 149, "name": "stone-wall", "position": {"x": -283.5, "y": -277.5}},
-      {
-        "entity_number": 150,
-        "name": "roboport",
-        "position": {"x": -283, "y": -303},
-        "quality": "legendary",
-        "request_filters": {"sections": [{"index": 1}]}
-      },
-      {"entity_number": 151, "name": "stone-wall", "position": {"x": -282.5, "y": -321.5}},
-      {"entity_number": 152, "name": "turbo-transport-belt", "position": {"x": -282.5, "y": -320.5}, "direction": 4},
-      {"entity_number": 153, "name": "turbo-transport-belt", "position": {"x": -282.5, "y": -319.5}},
-      {"entity_number": 154, "name": "turbo-transport-belt", "position": {"x": -282.5, "y": -318.5}},
-      {
-        "entity_number": 155,
-        "name": "turbo-splitter",
-        "position": {"x": -282.5, "y": -314},
-        "direction": 4,
-        "filter": {"name": "parameter-4", "quality": "normal", "comparator": "="},
-        "output_priority": "left"
-      },
-      {"entity_number": 156, "name": "stone-wall", "position": {"x": -282.5, "y": -277.5}},
-      {"entity_number": 157, "name": "stone-wall", "position": {"x": -281.5, "y": -321.5}},
-      {"entity_number": 158, "name": "turbo-transport-belt", "position": {"x": -281.5, "y": -320.5}, "direction": 4},
-      {"entity_number": 159, "name": "turbo-transport-belt", "position": {"x": -281.5, "y": -318.5}, "direction": 12},
-      {
-        "entity_number": 160,
-        "name": "stack-inserter",
-        "position": {"x": -281.5, "y": -317.5},
-        "direction": 8,
-        "quality": "legendary"
-      },
-      {"entity_number": 161, "name": "steel-chest", "position": {"x": -281.5, "y": -316.5}},
-      {
-        "entity_number": 162,
-        "name": "bulk-inserter",
-        "position": {"x": -281.5, "y": -315.5},
-        "direction": 8,
-        "quality": "legendary"
-      },
-      {"entity_number": 163, "name": "turbo-transport-belt", "position": {"x": -281.5, "y": -314.5}},
-      {"entity_number": 164, "name": "turbo-transport-belt", "position": {"x": -281.5, "y": -313.5}, "direction": 4},
-      {
-        "entity_number": 165,
-        "name": "display-panel",
-        "position": {"x": -281.5, "y": -300.5},
-        "icon": {"name": "parameter-0"},
-        "show_in_chart": true
-      },
-      {
-        "entity_number": 166,
-        "name": "bulk-inserter",
-        "position": {"x": -281.5, "y": -299.5},
-        "direction": 4,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 167,
-        "name": "bulk-inserter",
-        "position": {"x": -281.5, "y": -297.5},
-        "direction": 4,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 168,
-        "name": "bulk-inserter",
-        "position": {"x": -281.5, "y": -296.5},
-        "direction": 4,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 169,
-        "name": "bulk-inserter",
-        "position": {"x": -281.5, "y": -293.5},
-        "direction": 4,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 170,
-        "name": "bulk-inserter",
-        "position": {"x": -281.5, "y": -292.5},
-        "direction": 4,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 171,
-        "name": "bulk-inserter",
-        "position": {"x": -281.5, "y": -288.5},
-        "direction": 4,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 172,
-        "name": "bulk-inserter",
-        "position": {"x": -281.5, "y": -287.5},
-        "direction": 4,
-        "quality": "legendary"
-      },
-      {"entity_number": 173, "name": "small-lamp", "position": {"x": -281.5, "y": -285.5}},
-      {
-        "entity_number": 174,
-        "name": "bulk-inserter",
-        "position": {"x": -281.5, "y": -284.5},
-        "direction": 4,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 175,
-        "name": "bulk-inserter",
-        "position": {"x": -281.5, "y": -283.5},
-        "direction": 4,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 176,
-        "name": "bulk-inserter",
-        "position": {"x": -281.5, "y": -280.5},
-        "direction": 4,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 177,
-        "name": "bulk-inserter",
-        "position": {"x": -281.5, "y": -279.5},
-        "direction": 4,
-        "quality": "legendary"
-      },
-      {"entity_number": 178, "name": "stone-wall", "position": {"x": -281.5, "y": -277.5}},
-      {"entity_number": 179, "name": "stone-wall", "position": {"x": -280.5, "y": -321.5}},
-      {"entity_number": 180, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -320.5}, "direction": 4},
-      {
-        "entity_number": 181,
-        "name": "turbo-underground-belt",
-        "position": {"x": -280.5, "y": -319.5},
-        "direction": 4,
-        "type": "input"
-      },
-      {"entity_number": 182, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -318.5}, "direction": 4},
-      {
-        "entity_number": 183,
-        "name": "bulk-inserter",
-        "position": {"x": -280.5, "y": -317.5},
-        "direction": 8,
-        "quality": "legendary"
-      },
-      {"entity_number": 184, "name": "steel-chest", "position": {"x": -280.5, "y": -316.5}},
-      {
-        "entity_number": 185,
-        "name": "bulk-inserter",
-        "position": {"x": -280.5, "y": -315.5},
-        "direction": 8,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 186,
-        "name": "turbo-splitter",
-        "position": {"x": -280.5, "y": -314},
-        "direction": 4,
-        "filter": {"name": "parameter-5", "quality": "normal", "comparator": "="},
-        "output_priority": "left"
-      },
-      {
-        "entity_number": 187,
-        "name": "turbo-underground-belt",
-        "position": {"x": -280.5, "y": -304.5},
-        "direction": 4,
-        "type": "output"
-      },
-      {"entity_number": 188, "name": "small-lamp", "position": {"x": -280.5, "y": -300.5}},
-      {"entity_number": 189, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -299.5}},
-      {"entity_number": 190, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -298.5}},
-      {"entity_number": 191, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -297.5}},
-      {"entity_number": 192, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -296.5}},
-      {"entity_number": 193, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -295.5}},
-      {"entity_number": 194, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -294.5}},
-      {"entity_number": 195, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -293.5}},
-      {"entity_number": 196, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -292.5}},
-      {"entity_number": 197, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -291.5}},
-      {"entity_number": 198, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -290.5}},
-      {"entity_number": 199, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -289.5}},
-      {"entity_number": 200, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -288.5}},
-      {"entity_number": 201, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -287.5}},
-      {"entity_number": 202, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -286.5}},
-      {"entity_number": 203, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -285.5}},
-      {"entity_number": 204, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -284.5}},
-      {"entity_number": 205, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -283.5}},
-      {"entity_number": 206, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -282.5}},
-      {"entity_number": 207, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -281.5}},
-      {"entity_number": 208, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -280.5}},
-      {"entity_number": 209, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -279.5}},
-      {"entity_number": 210, "name": "turbo-transport-belt", "position": {"x": -280.5, "y": -278.5}},
-      {"entity_number": 211, "name": "stone-wall", "position": {"x": -280.5, "y": -277.5}},
-      {"entity_number": 212, "name": "stone-wall", "position": {"x": -279.5, "y": -321.5}},
-      {"entity_number": 213, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -320.5}, "direction": 4},
-      {"entity_number": 214, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -319.5}, "direction": 4},
-      {"entity_number": 215, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -318.5}},
-      {"entity_number": 216, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -313.5}, "direction": 4},
-      {"entity_number": 217, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -304.5}, "direction": 8},
-      {"entity_number": 218, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -303.5}, "direction": 8},
-      {"entity_number": 219, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -301.5}, "direction": 8},
-      {"entity_number": 220, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -300.5}, "direction": 8},
-      {"entity_number": 221, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -299.5}, "direction": 8},
-      {"entity_number": 222, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -297.5}, "direction": 8},
-      {"entity_number": 223, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -296.5}, "direction": 8},
-      {"entity_number": 224, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -295.5}, "direction": 8},
-      {"entity_number": 225, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -293.5}, "direction": 8},
-      {"entity_number": 226, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -292.5}, "direction": 8},
-      {"entity_number": 227, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -291.5}, "direction": 8},
-      {"entity_number": 228, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -290.5}, "direction": 8},
-      {"entity_number": 229, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -289.5}, "direction": 4},
-      {"entity_number": 230, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -283.5}, "direction": 8},
-      {"entity_number": 231, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -282.5}, "direction": 8},
-      {
-        "entity_number": 232,
-        "name": "bulk-inserter",
-        "position": {"x": -279.5, "y": -281.5},
-        "control_behavior": {"stack_control_input_signal": null},
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 233,
-        "name": "buffer-chest",
-        "position": {"x": -279.5, "y": -280.5},
-        "control_behavior":
-        {
-          "circuit_condition_enabled": false,
-          "circuit_condition":
-          {
-            "first_signal": {"type": "virtual", "name": "signal-X"},
-            "constant": 40,
-            "comparator": "<"
-          }
-        },
-        "request_filters":
-        {
-          "sections":
-          [
-            {
-              "index": 1,
-              "filters":
-              [
-                {
-                  "index": 1,
-                  "name": "parameter-0",
-                  "quality": "normal",
-                  "comparator": "=",
-                  "count": 400,
-                  "import_from": "nauvis"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {
-        "entity_number": 234,
-        "name": "stack-inserter",
-        "position": {"x": -279.5, "y": -279.5},
-        "control_behavior":
-        {
-          "circuit_enabled": true,
-          "circuit_condition":
-          {
-            "first_signal": {"type": "virtual", "name": "signal-check"},
-            "constant": 1,
-            "comparator": "="
-          },
-          "stack_control_input_signal": null
-        },
-        "quality": "legendary"
-      },
-      {"entity_number": 235, "name": "turbo-transport-belt", "position": {"x": -279.5, "y": -278.5}, "direction": 12},
-      {"entity_number": 236, "name": "stone-wall", "position": {"x": -279.5, "y": -277.5}},
-      {
-        "entity_number": 237,
-        "name": "turbo-splitter",
-        "position": {"x": -279, "y": -302.5},
-        "direction": 8,
-        "filter": {"quality": "uncommon", "comparator": "="},
-        "output_priority": "left"
-      },
-      {
-        "entity_number": 238,
-        "name": "turbo-splitter",
-        "position": {"x": -279, "y": -298.5},
-        "direction": 8,
-        "filter": {"quality": "rare", "comparator": "="},
-        "output_priority": "left"
-      },
-      {
-        "entity_number": 239,
-        "name": "turbo-splitter",
-        "position": {"x": -279, "y": -294.5},
-        "direction": 8,
-        "filter": {"quality": "epic", "comparator": "="},
-        "output_priority": "left"
-      },
-      {"entity_number": 240, "name": "substation", "position": {"x": -279, "y": -285}, "quality": "legendary"},
-      {"entity_number": 241, "name": "stone-wall", "position": {"x": -278.5, "y": -321.5}},
-      {"entity_number": 242, "name": "turbo-transport-belt", "position": {"x": -278.5, "y": -320.5}, "direction": 4},
-      {"entity_number": 243, "name": "turbo-transport-belt", "position": {"x": -278.5, "y": -319.5}, "direction": 4},
-      {"entity_number": 244, "name": "turbo-transport-belt", "position": {"x": -278.5, "y": -318.5}, "direction": 12},
-      {
-        "entity_number": 245,
-        "name": "bulk-inserter",
-        "position": {"x": -278.5, "y": -317.5},
-        "direction": 8,
-        "quality": "legendary"
-      },
-      {"entity_number": 246, "name": "steel-chest", "position": {"x": -278.5, "y": -316.5}},
-      {
-        "entity_number": 247,
-        "name": "bulk-inserter",
-        "position": {"x": -278.5, "y": -315.5},
-        "direction": 8,
-        "quality": "legendary"
-      },
-      {"entity_number": 248, "name": "turbo-transport-belt", "position": {"x": -278.5, "y": -314.5}},
-      {"entity_number": 249, "name": "turbo-transport-belt", "position": {"x": -278.5, "y": -313.5}},
-      {"entity_number": 250, "name": "turbo-transport-belt", "position": {"x": -278.5, "y": -301.5}, "direction": 8},
-      {"entity_number": 251, "name": "turbo-transport-belt", "position": {"x": -278.5, "y": -300.5}, "direction": 4},
-      {"entity_number": 252, "name": "turbo-transport-belt", "position": {"x": -278.5, "y": -297.5}, "direction": 8},
-      {"entity_number": 253, "name": "turbo-transport-belt", "position": {"x": -278.5, "y": -296.5}, "direction": 4},
-      {"entity_number": 254, "name": "turbo-transport-belt", "position": {"x": -278.5, "y": -293.5}, "direction": 8},
-      {"entity_number": 255, "name": "turbo-transport-belt", "position": {"x": -278.5, "y": -292.5}, "direction": 4},
-      {"entity_number": 256, "name": "turbo-transport-belt", "position": {"x": -278.5, "y": -289.5}, "direction": 4},
-      {"entity_number": 257, "name": "turbo-transport-belt", "position": {"x": -278.5, "y": -283.5}, "direction": 12},
-      {"entity_number": 258, "name": "small-lamp", "position": {"x": -278.5, "y": -282.5}},
-      {
-        "entity_number": 259,
-        "name": "decider-combinator",
-        "position": {"x": -278.5, "y": -281},
-        "direction": 8,
-        "control_behavior":
-        {
-          "decider_conditions":
-          {
-            "conditions":
-            [
-              {"first_signal": {"type": "virtual", "name": "signal-X"}, "constant": 160},
-              {"first_signal": {"name": "parameter-0"}, "constant": 212, "comparator": ">", "compare_type": "and"}
-            ],
-            "outputs": [{"signal": {"type": "virtual", "name": "signal-check"}, "copy_count_from_input": false}],
-            "else_outputs": []
-          }
-        }
-      },
-      {"entity_number": 260, "name": "turbo-transport-belt", "position": {"x": -278.5, "y": -278.5}, "direction": 12},
-      {"entity_number": 261, "name": "stone-wall", "position": {"x": -278.5, "y": -277.5}},
-      {"entity_number": 262, "name": "substation", "position": {"x": -278, "y": -306}, "quality": "legendary"},
-      {"entity_number": 263, "name": "stone-wall", "position": {"x": -277.5, "y": -321.5}},
-      {"entity_number": 264, "name": "turbo-transport-belt", "position": {"x": -277.5, "y": -320.5}, "direction": 4},
-      {"entity_number": 265, "name": "turbo-transport-belt", "position": {"x": -277.5, "y": -319.5}, "direction": 8},
-      {"entity_number": 266, "name": "turbo-transport-belt", "position": {"x": -277.5, "y": -318.5}, "direction": 4},
-      {"entity_number": 267, "name": "turbo-transport-belt", "position": {"x": -277.5, "y": -313.5}, "direction": 8},
-      {"entity_number": 268, "name": "turbo-transport-belt", "position": {"x": -277.5, "y": -312.5}, "direction": 8},
-      {"entity_number": 269, "name": "turbo-transport-belt", "position": {"x": -277.5, "y": -311.5}, "direction": 8},
-      {"entity_number": 270, "name": "turbo-transport-belt", "position": {"x": -277.5, "y": -310.5}, "direction": 8},
-      {"entity_number": 271, "name": "turbo-transport-belt", "position": {"x": -277.5, "y": -309.5}, "direction": 8},
-      {"entity_number": 272, "name": "turbo-transport-belt", "position": {"x": -277.5, "y": -308.5}, "direction": 4},
-      {
-        "entity_number": 273,
-        "name": "bulk-inserter",
-        "position": {"x": -277.5, "y": -302.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 274,
-        "name": "bulk-inserter",
-        "position": {"x": -277.5, "y": -301.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 275,
-        "name": "bulk-inserter",
-        "position": {"x": -277.5, "y": -300.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 276,
-        "name": "bulk-inserter",
-        "position": {"x": -277.5, "y": -298.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 277,
-        "name": "bulk-inserter",
-        "position": {"x": -277.5, "y": -297.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 278,
-        "name": "bulk-inserter",
-        "position": {"x": -277.5, "y": -296.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 279,
-        "name": "bulk-inserter",
-        "position": {"x": -277.5, "y": -294.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 280,
-        "name": "bulk-inserter",
-        "position": {"x": -277.5, "y": -293.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 281,
-        "name": "bulk-inserter",
-        "position": {"x": -277.5, "y": -292.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 282,
-        "name": "bulk-inserter",
-        "position": {"x": -277.5, "y": -289.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {"entity_number": 283, "name": "turbo-transport-belt", "position": {"x": -277.5, "y": -283.5}, "direction": 12},
-      {"entity_number": 284, "name": "turbo-transport-belt", "position": {"x": -277.5, "y": -282.5}, "direction": 8},
-      {
-        "entity_number": 285,
-        "name": "bulk-inserter",
-        "position": {"x": -277.5, "y": -281.5},
-        "control_behavior": {"stack_control_input_signal": null},
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 286,
-        "name": "buffer-chest",
-        "position": {"x": -277.5, "y": -280.5},
-        "control_behavior":
-        {
-          "circuit_condition_enabled": false,
-          "circuit_condition":
-          {
-            "first_signal": {"type": "virtual", "name": "signal-X"},
-            "constant": 40,
-            "comparator": "<"
-          }
-        },
-        "request_filters":
-        {
-          "sections":
-          [
-            {
-              "index": 1,
-              "filters":
-              [
-                {
-                  "index": 1,
-                  "name": "parameter-0",
-                  "quality": "uncommon",
-                  "comparator": "=",
-                  "count": 400,
-                  "import_from": "nauvis"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {
-        "entity_number": 287,
-        "name": "stack-inserter",
-        "position": {"x": -277.5, "y": -279.5},
-        "control_behavior":
-        {
-          "circuit_enabled": true,
-          "circuit_condition":
-          {
-            "first_signal": {"type": "virtual", "name": "signal-check"},
-            "constant": 1,
-            "comparator": "="
-          },
-          "stack_control_input_signal": null
-        },
-        "quality": "legendary"
-      },
-      {"entity_number": 288, "name": "turbo-transport-belt", "position": {"x": -277.5, "y": -278.5}, "direction": 12},
-      {"entity_number": 289, "name": "stone-wall", "position": {"x": -277.5, "y": -277.5}},
-      {"entity_number": 290, "name": "stone-wall", "position": {"x": -276.5, "y": -321.5}},
-      {"entity_number": 291, "name": "turbo-transport-belt", "position": {"x": -276.5, "y": -320.5}, "direction": 8},
-      {
-        "entity_number": 292,
-        "name": "turbo-underground-belt",
-        "position": {"x": -276.5, "y": -319.5},
-        "direction": 8,
-        "type": "input"
-      },
-      {"entity_number": 293, "name": "turbo-transport-belt", "position": {"x": -276.5, "y": -318.5}, "direction": 8},
-      {"entity_number": 294, "name": "turbo-transport-belt", "position": {"x": -276.5, "y": -317.5}, "direction": 8},
-      {"entity_number": 295, "name": "turbo-transport-belt", "position": {"x": -276.5, "y": -316.5}, "direction": 8},
-      {"entity_number": 296, "name": "turbo-transport-belt", "position": {"x": -276.5, "y": -315.5}, "direction": 8},
-      {"entity_number": 297, "name": "turbo-transport-belt", "position": {"x": -276.5, "y": -314.5}, "direction": 8},
-      {"entity_number": 298, "name": "turbo-transport-belt", "position": {"x": -276.5, "y": -313.5}, "direction": 12},
-      {
-        "entity_number": 299,
-        "name": "turbo-underground-belt",
-        "position": {"x": -276.5, "y": -312.5},
-        "direction": 8,
-        "type": "output"
-      },
-      {
-        "entity_number": 300,
-        "name": "turbo-underground-belt",
-        "position": {"x": -276.5, "y": -311.5},
-        "direction": 8,
-        "type": "input"
-      },
-      {"entity_number": 301, "name": "turbo-transport-belt", "position": {"x": -276.5, "y": -308.5}, "direction": 8},
-      {"entity_number": 302, "name": "turbo-transport-belt", "position": {"x": -276.5, "y": -307.5}, "direction": 8},
-      {
-        "entity_number": 303,
-        "name": "turbo-underground-belt",
-        "position": {"x": -276.5, "y": -304.5},
-        "direction": 8,
-        "type": "output"
-      },
-      {"entity_number": 304, "name": "steel-chest", "position": {"x": -276.5, "y": -302.5}},
-      {"entity_number": 305, "name": "steel-chest", "position": {"x": -276.5, "y": -301.5}},
-      {"entity_number": 306, "name": "steel-chest", "position": {"x": -276.5, "y": -300.5}},
-      {"entity_number": 307, "name": "steel-chest", "position": {"x": -276.5, "y": -298.5}},
-      {"entity_number": 308, "name": "steel-chest", "position": {"x": -276.5, "y": -297.5}},
-      {"entity_number": 309, "name": "steel-chest", "position": {"x": -276.5, "y": -296.5}},
-      {"entity_number": 310, "name": "steel-chest", "position": {"x": -276.5, "y": -294.5}},
-      {"entity_number": 311, "name": "steel-chest", "position": {"x": -276.5, "y": -293.5}},
-      {"entity_number": 312, "name": "steel-chest", "position": {"x": -276.5, "y": -292.5}},
-      {"entity_number": 313, "name": "steel-chest", "position": {"x": -276.5, "y": -289.5}},
-      {
-        "entity_number": 314,
-        "name": "turbo-splitter",
-        "position": {"x": -276.5, "y": -283},
-        "direction": 12,
-        "filter": {"quality": "uncommon", "comparator": "="},
-        "output_priority": "left"
-      },
-      {
-        "entity_number": 315,
-        "name": "decider-combinator",
-        "position": {"x": -276.5, "y": -281},
-        "direction": 8,
-        "control_behavior":
-        {
-          "decider_conditions":
-          {
-            "conditions":
-            [
-              {"first_signal": {"type": "virtual", "name": "signal-X"}, "constant": 190},
-              {
-                "first_signal": {"name": "parameter-0", "quality": "uncommon"},
-                "constant": 212,
-                "comparator": ">",
-                "compare_type": "and"
-              }
-            ],
-            "outputs": [{"signal": {"type": "virtual", "name": "signal-check"}, "copy_count_from_input": false}],
-            "else_outputs": []
-          }
-        }
-      },
-      {"entity_number": 316, "name": "turbo-transport-belt", "position": {"x": -276.5, "y": -278.5}, "direction": 12},
-      {"entity_number": 317, "name": "stone-wall", "position": {"x": -276.5, "y": -277.5}},
-      {
-        "entity_number": 318,
-        "name": "roboport",
-        "position": {"x": -276, "y": -286},
-        "quality": "legendary",
-        "request_filters": {"sections": [{"index": 1}]}
-      },
-      {"entity_number": 319, "name": "stone-wall", "position": {"x": -275.5, "y": -321.5}},
-      {
-        "entity_number": 320,
-        "name": "bulk-inserter",
-        "position": {"x": -275.5, "y": -319.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 321,
-        "name": "bulk-inserter",
-        "position": {"x": -275.5, "y": -316.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 322,
-        "name": "bulk-inserter",
-        "position": {"x": -275.5, "y": -315.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 323,
-        "name": "bulk-inserter",
-        "position": {"x": -275.5, "y": -312.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 324,
-        "name": "bulk-inserter",
-        "position": {"x": -275.5, "y": -311.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 325,
-        "name": "bulk-inserter",
-        "position": {"x": -275.5, "y": -308.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 326,
-        "name": "bulk-inserter",
-        "position": {"x": -275.5, "y": -307.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 327,
-        "name": "bulk-inserter",
-        "position": {"x": -275.5, "y": -304.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 328,
-        "name": "bulk-inserter",
-        "position": {"x": -275.5, "y": -302.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 329,
-        "name": "bulk-inserter",
-        "position": {"x": -275.5, "y": -301.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 330,
-        "name": "bulk-inserter",
-        "position": {"x": -275.5, "y": -300.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 331,
-        "name": "bulk-inserter",
-        "position": {"x": -275.5, "y": -298.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 332,
-        "name": "bulk-inserter",
-        "position": {"x": -275.5, "y": -297.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 333,
-        "name": "bulk-inserter",
-        "position": {"x": -275.5, "y": -296.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 334,
-        "name": "bulk-inserter",
-        "position": {"x": -275.5, "y": -294.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 335,
-        "name": "bulk-inserter",
-        "position": {"x": -275.5, "y": -293.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 336,
-        "name": "bulk-inserter",
-        "position": {"x": -275.5, "y": -292.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 337,
-        "name": "bulk-inserter",
-        "position": {"x": -275.5, "y": -289.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {"entity_number": 338, "name": "turbo-transport-belt", "position": {"x": -275.5, "y": -283.5}, "direction": 12},
-      {"entity_number": 339, "name": "turbo-transport-belt", "position": {"x": -275.5, "y": -282.5}, "direction": 8},
-      {
-        "entity_number": 340,
-        "name": "bulk-inserter",
-        "position": {"x": -275.5, "y": -281.5},
-        "control_behavior": {"stack_control_input_signal": null},
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 341,
-        "name": "buffer-chest",
-        "position": {"x": -275.5, "y": -280.5},
-        "control_behavior":
-        {
-          "circuit_condition_enabled": false,
-          "circuit_condition":
-          {
-            "first_signal": {"type": "virtual", "name": "signal-X"},
-            "constant": 40,
-            "comparator": "<"
-          }
-        },
-        "request_filters":
-        {
-          "sections":
-          [
-            {
-              "index": 1,
-              "filters":
-              [
-                {
-                  "index": 1,
-                  "name": "parameter-0",
-                  "quality": "rare",
-                  "comparator": "=",
-                  "count": 400,
-                  "import_from": "nauvis"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {
-        "entity_number": 342,
-        "name": "stack-inserter",
-        "position": {"x": -275.5, "y": -279.5},
-        "control_behavior":
-        {
-          "circuit_enabled": true,
-          "circuit_condition":
-          {
-            "first_signal": {"type": "virtual", "name": "signal-check"},
-            "constant": 1,
-            "comparator": "="
-          },
-          "stack_control_input_signal": null
-        },
-        "quality": "legendary"
-      },
-      {"entity_number": 343, "name": "turbo-transport-belt", "position": {"x": -275.5, "y": -278.5}, "direction": 12},
-      {"entity_number": 344, "name": "stone-wall", "position": {"x": -275.5, "y": -277.5}},
-      {"entity_number": 345, "name": "stone-wall", "position": {"x": -274.5, "y": -321.5}},
-      {
-        "entity_number": 346,
-        "name": "turbo-splitter",
-        "position": {"x": -274.5, "y": -283},
-        "direction": 12,
-        "filter": {"quality": "rare", "comparator": "="},
-        "output_priority": "left"
-      },
-      {
-        "entity_number": 347,
-        "name": "decider-combinator",
-        "position": {"x": -274.5, "y": -281},
-        "direction": 8,
-        "control_behavior":
-        {
-          "decider_conditions":
-          {
-            "conditions":
-            [
-              {"first_signal": {"type": "virtual", "name": "signal-X"}, "constant": 220},
-              {
-                "first_signal": {"name": "parameter-0", "quality": "rare"},
-                "constant": 212,
-                "comparator": ">",
-                "compare_type": "and"
-              }
-            ],
-            "outputs": [{"signal": {"type": "virtual", "name": "signal-check"}, "copy_count_from_input": false}],
-            "else_outputs": []
-          }
-        }
-      },
-      {"entity_number": 348, "name": "turbo-transport-belt", "position": {"x": -274.5, "y": -278.5}, "direction": 12},
-      {"entity_number": 349, "name": "stone-wall", "position": {"x": -274.5, "y": -277.5}},
-      {"entity_number": 350, "name": "stone-wall", "position": {"x": -273.5, "y": -321.5}},
-      {"entity_number": 351, "name": "turbo-transport-belt", "position": {"x": -273.5, "y": -283.5}, "direction": 12},
-      {"entity_number": 352, "name": "turbo-transport-belt", "position": {"x": -273.5, "y": -282.5}, "direction": 8},
-      {
-        "entity_number": 353,
-        "name": "bulk-inserter",
-        "position": {"x": -273.5, "y": -281.5},
-        "control_behavior":
-        {
-          "circuit_enabled": true,
-          "circuit_condition": {"constant": 0, "comparator": ">"},
-          "stack_control_input_signal": null
-        },
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 354,
-        "name": "buffer-chest",
-        "position": {"x": -273.5, "y": -280.5},
-        "control_behavior":
-        {
-          "circuit_condition_enabled": false,
-          "circuit_condition": {"constant": 0, "comparator": ">"}
-        },
-        "request_filters":
-        {
-          "sections":
-          [
-            {
-              "index": 1,
-              "filters":
-              [
-                {
-                  "index": 1,
-                  "name": "parameter-0",
-                  "quality": "epic",
-                  "comparator": "=",
-                  "count": 400,
-                  "import_from": "nauvis"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {
-        "entity_number": 355,
-        "name": "stack-inserter",
-        "position": {"x": -273.5, "y": -279.5},
-        "control_behavior":
-        {
-          "circuit_enabled": true,
-          "circuit_condition":
-          {
-            "first_signal": {"type": "virtual", "name": "signal-check"},
-            "constant": 1,
-            "comparator": "="
-          },
-          "stack_control_input_signal": null
-        },
-        "quality": "legendary"
-      },
-      {"entity_number": 356, "name": "turbo-transport-belt", "position": {"x": -273.5, "y": -278.5}, "direction": 12},
-      {"entity_number": 357, "name": "stone-wall", "position": {"x": -273.5, "y": -277.5}},
-      {
-        "entity_number": 358,
-        "name": "electromagnetic-plant",
-        "position": {"x": -273, "y": -318},
-        "quality": "legendary",
-        "recipe": "parameter-0",
-        "recipe_quality": "normal",
-        "items":
-        [
-          {
-            "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items":
-            {
-              "in_inventory":
-              [
-                {"inventory": 4, "stack": 0},
-                {"inventory": 4, "stack": 1},
-                {"inventory": 4, "stack": 2},
-                {"inventory": 4, "stack": 3},
-                {"inventory": 4, "stack": 4}
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "entity_number": 359,
-        "name": "electromagnetic-plant",
-        "position": {"x": -273, "y": -314},
-        "quality": "legendary",
-        "recipe": "parameter-0",
-        "recipe_quality": "normal",
-        "items":
-        [
-          {
-            "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items":
-            {
-              "in_inventory":
-              [
-                {"inventory": 4, "stack": 0},
-                {"inventory": 4, "stack": 1},
-                {"inventory": 4, "stack": 2},
-                {"inventory": 4, "stack": 3},
-                {"inventory": 4, "stack": 4}
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "entity_number": 360,
-        "name": "electromagnetic-plant",
-        "position": {"x": -273, "y": -310},
-        "quality": "legendary",
-        "recipe": "parameter-0",
-        "recipe_quality": "normal",
-        "items":
-        [
-          {
-            "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items":
-            {
-              "in_inventory":
-              [
-                {"inventory": 4, "stack": 0},
-                {"inventory": 4, "stack": 1},
-                {"inventory": 4, "stack": 2},
-                {"inventory": 4, "stack": 3},
-                {"inventory": 4, "stack": 4}
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "entity_number": 361,
-        "name": "electromagnetic-plant",
-        "position": {"x": -273, "y": -306},
-        "quality": "legendary",
-        "recipe": "parameter-0",
-        "recipe_quality": "normal",
-        "items":
-        [
-          {
-            "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items":
-            {
-              "in_inventory":
-              [
-                {"inventory": 4, "stack": 0},
-                {"inventory": 4, "stack": 1},
-                {"inventory": 4, "stack": 2},
-                {"inventory": 4, "stack": 3},
-                {"inventory": 4, "stack": 4}
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "entity_number": 362,
-        "name": "electromagnetic-plant",
-        "position": {"x": -273, "y": -302},
-        "quality": "legendary",
-        "recipe": "parameter-0",
-        "recipe_quality": "uncommon",
-        "items":
-        [
-          {
-            "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items":
-            {
-              "in_inventory":
-              [
-                {"inventory": 4, "stack": 0},
-                {"inventory": 4, "stack": 1},
-                {"inventory": 4, "stack": 2},
-                {"inventory": 4, "stack": 3},
-                {"inventory": 4, "stack": 4}
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "entity_number": 363,
-        "name": "electromagnetic-plant",
-        "position": {"x": -273, "y": -298},
-        "quality": "legendary",
-        "recipe": "parameter-0",
-        "recipe_quality": "rare",
-        "items":
-        [
-          {
-            "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items":
-            {
-              "in_inventory":
-              [
-                {"inventory": 4, "stack": 0},
-                {"inventory": 4, "stack": 1},
-                {"inventory": 4, "stack": 2},
-                {"inventory": 4, "stack": 3},
-                {"inventory": 4, "stack": 4}
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "entity_number": 364,
-        "name": "electromagnetic-plant",
-        "position": {"x": -273, "y": -294},
-        "quality": "legendary",
-        "recipe": "parameter-0",
-        "recipe_quality": "epic",
-        "items":
-        [
-          {
-            "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items":
-            {
-              "in_inventory":
-              [
-                {"inventory": 4, "stack": 0},
-                {"inventory": 4, "stack": 1},
-                {"inventory": 4, "stack": 2},
-                {"inventory": 4, "stack": 3},
-                {"inventory": 4, "stack": 4}
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "entity_number": 365,
-        "name": "electromagnetic-plant",
-        "position": {"x": -273, "y": -290},
-        "quality": "legendary",
-        "recipe": "parameter-0",
-        "recipe_quality": "legendary",
-        "items":
-        [
-          {
-            "id": {"name": "quality-module-3", "quality": "legendary"},
-            "items":
-            {
-              "in_inventory":
-              [
-                {"inventory": 4, "stack": 0},
-                {"inventory": 4, "stack": 1},
-                {"inventory": 4, "stack": 2},
-                {"inventory": 4, "stack": 3},
-                {"inventory": 4, "stack": 4}
-              ]
-            }
-          }
-        ]
-      },
-      {"entity_number": 366, "name": "stone-wall", "position": {"x": -272.5, "y": -321.5}},
-      {
-        "entity_number": 367,
-        "name": "turbo-underground-belt",
-        "position": {"x": -272.5, "y": -320.5},
-        "direction": 4,
-        "type": "output"
-      },
-      {
-        "entity_number": 368,
-        "name": "turbo-splitter",
-        "position": {"x": -272.5, "y": -283},
-        "direction": 12,
-        "filter": {"quality": "epic", "comparator": "="},
-        "output_priority": "left"
-      },
-      {
-        "entity_number": 369,
-        "name": "decider-combinator",
-        "position": {"x": -272.5, "y": -281},
-        "direction": 8,
-        "control_behavior":
-        {
-          "decider_conditions":
-          {
-            "conditions":
-            [
-              {"first_signal": {"type": "virtual", "name": "signal-X"}, "constant": 250},
-              {
-                "first_signal": {"name": "parameter-0", "quality": "epic"},
-                "constant": 212,
-                "comparator": ">",
-                "compare_type": "and"
-              }
-            ],
-            "outputs": [{"signal": {"type": "virtual", "name": "signal-check"}, "copy_count_from_input": false}],
-            "else_outputs": []
-          }
-        }
-      },
-      {
-        "entity_number": 370,
-        "name": "turbo-transport-belt",
-        "position": {"x": -272.5, "y": -278.5},
-        "direction": 12,
-        "control_behavior": {"circuit_read_hand_contents": true, "circuit_contents_read_mode": 2}
-      },
-      {"entity_number": 371, "name": "stone-wall", "position": {"x": -272.5, "y": -277.5}},
-      {
-        "entity_number": 372,
-        "name": "roboport",
-        "position": {"x": -272, "y": -286},
-        "quality": "legendary",
-        "request_filters": {"sections": [{"index": 1}]}
-      },
-      {"entity_number": 373, "name": "stone-wall", "position": {"x": -271.5, "y": -321.5}},
-      {"entity_number": 374, "name": "turbo-transport-belt", "position": {"x": -271.5, "y": -320.5}, "direction": 4},
-      {"entity_number": 375, "name": "turbo-transport-belt", "position": {"x": -271.5, "y": -283.5}, "direction": 12},
-      {"entity_number": 376, "name": "turbo-transport-belt", "position": {"x": -271.5, "y": -282.5}, "direction": 8},
-      {
-        "entity_number": 377,
-        "name": "bulk-inserter",
-        "position": {"x": -271.5, "y": -281.5},
-        "control_behavior":
-        {
-          "circuit_enabled": true,
-          "circuit_condition":
-          {
-            "first_signal": {"name": "parameter-0", "quality": "legendary"},
-            "constant": 200,
-            "comparator": "<"
-          },
-          "stack_control_input_signal": null
-        },
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 378,
-        "name": "buffer-chest",
-        "position": {"x": -271.5, "y": -280.5},
-        "control_behavior": {"circuit_condition_enabled": false},
-        "request_filters":
-        {
-          "sections":
-          [
-            {
-              "index": 1,
-              "filters":
-              [
-                {
-                  "index": 1,
-                  "name": "parameter-0",
-                  "quality": "legendary",
-                  "comparator": "=",
-                  "count": 200,
-                  "import_from": "nauvis"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {"entity_number": 379, "name": "stone-wall", "position": {"x": -271.5, "y": -277.5}},
-      {"entity_number": 380, "name": "stone-wall", "position": {"x": -270.5, "y": -321.5}},
-      {"entity_number": 381, "name": "turbo-transport-belt", "position": {"x": -270.5, "y": -320.5}, "direction": 4},
-      {"entity_number": 382, "name": "small-lamp", "position": {"x": -270.5, "y": -319.5}},
-      {
-        "entity_number": 383,
-        "name": "bulk-inserter",
-        "position": {"x": -270.5, "y": -318.5},
-        "direction": 4,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 384,
-        "name": "bulk-inserter",
-        "position": {"x": -270.5, "y": -317.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 385,
-        "name": "turbo-underground-belt",
-        "position": {"x": -270.5, "y": -316.5},
-        "direction": 8,
-        "type": "output"
-      },
-      {
-        "entity_number": 386,
-        "name": "turbo-underground-belt",
-        "position": {"x": -270.5, "y": -315.5},
-        "direction": 8,
-        "type": "input"
-      },
-      {
-        "entity_number": 387,
-        "name": "bulk-inserter",
-        "position": {"x": -270.5, "y": -314.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 388,
-        "name": "bulk-inserter",
-        "position": {"x": -270.5, "y": -313.5},
-        "direction": 4,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 389,
-        "name": "bulk-inserter",
-        "position": {"x": -270.5, "y": -310.5},
-        "direction": 4,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 390,
-        "name": "bulk-inserter",
-        "position": {"x": -270.5, "y": -309.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 391,
-        "name": "turbo-underground-belt",
-        "position": {"x": -270.5, "y": -308.5},
-        "direction": 8,
-        "type": "output"
-      },
-      {
-        "entity_number": 392,
-        "name": "turbo-underground-belt",
-        "position": {"x": -270.5, "y": -307.5},
-        "direction": 8,
-        "type": "input"
-      },
-      {
-        "entity_number": 393,
-        "name": "bulk-inserter",
-        "position": {"x": -270.5, "y": -306.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 394,
-        "name": "bulk-inserter",
-        "position": {"x": -270.5, "y": -305.5},
-        "direction": 4,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 395,
-        "name": "turbo-underground-belt",
-        "position": {"x": -270.5, "y": -303.5},
-        "direction": 8,
-        "type": "output"
-      },
-      {"entity_number": 396, "name": "turbo-transport-belt", "position": {"x": -270.5, "y": -302.5}, "direction": 4},
-      {
-        "entity_number": 397,
-        "name": "bulk-inserter",
-        "position": {"x": -270.5, "y": -300.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 398,
-        "name": "bulk-inserter",
-        "position": {"x": -270.5, "y": -299.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 399,
-        "name": "bulk-inserter",
-        "position": {"x": -270.5, "y": -292.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 400,
-        "name": "bulk-inserter",
-        "position": {"x": -270.5, "y": -290.5},
-        "direction": 12,
-        "quality": "legendary"
-      },
-      {
-        "entity_number": 401,
-        "name": "turbo-splitter",
-        "position": {"x": -270.5, "y": -283},
-        "direction": 12,
-        "filter": {"quality": "legendary", "comparator": "="},
-        "output_priority": "left"
-      },
-      {"entity_number": 402, "name": "small-lamp", "position": {"x": -270.5, "y": -281.5}},
-      {"entity_number": 403, "name": "stone-wall", "position": {"x": -270.5, "y": -277.5}},
-      {"entity_number": 404, "name": "stone-wall", "position": {"x": -269.5, "y": -321.5}},
-      {"entity_number": 405, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -320.5}, "direction": 8},
-      {"entity_number": 406, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -319.5}, "direction": 8},
-      {
-        "entity_number": 407,
-        "name": "turbo-underground-belt",
-        "position": {"x": -269.5, "y": -318.5},
-        "direction": 8,
-        "type": "input"
-      },
-      {"entity_number": 408, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -317.5}, "direction": 8},
-      {"entity_number": 409, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -316.5}, "direction": 12},
-      {"entity_number": 410, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -315.5}, "direction": 12},
-      {"entity_number": 411, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -314.5}},
-      {
-        "entity_number": 412,
-        "name": "turbo-underground-belt",
-        "position": {"x": -269.5, "y": -313.5},
-        "direction": 8,
-        "type": "output"
-      },
-      {"entity_number": 413, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -312.5}, "direction": 8},
-      {"entity_number": 414, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -311.5}, "direction": 8},
-      {
-        "entity_number": 415,
-        "name": "turbo-underground-belt",
-        "position": {"x": -269.5, "y": -310.5},
-        "direction": 8,
-        "type": "input"
-      },
-      {"entity_number": 416, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -309.5}, "direction": 8},
-      {"entity_number": 417, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -308.5}, "direction": 12},
-      {"entity_number": 418, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -307.5}, "direction": 12},
-      {"entity_number": 419, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -306.5}},
-      {
-        "entity_number": 420,
-        "name": "turbo-underground-belt",
-        "position": {"x": -269.5, "y": -305.5},
-        "direction": 8,
-        "type": "output"
-      },
-      {"entity_number": 421, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -302.5}, "direction": 8},
-      {"entity_number": 422, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -301.5}, "direction": 8},
-      {"entity_number": 423, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -300.5}, "direction": 8},
-      {"entity_number": 424, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -299.5}, "direction": 8},
-      {"entity_number": 425, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -298.5}, "direction": 8},
-      {"entity_number": 426, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -297.5}, "direction": 8},
-      {"entity_number": 427, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -296.5}, "direction": 8},
-      {"entity_number": 428, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -295.5}, "direction": 8},
-      {"entity_number": 429, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -294.5}, "direction": 8},
-      {"entity_number": 430, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -293.5}, "direction": 8},
-      {"entity_number": 431, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -292.5}, "direction": 8},
-      {"entity_number": 432, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -291.5}, "direction": 8},
-      {"entity_number": 433, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -290.5}, "direction": 8},
-      {"entity_number": 434, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -289.5}, "direction": 8},
-      {"entity_number": 435, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -288.5}, "direction": 8},
-      {"entity_number": 436, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -287.5}, "direction": 8},
-      {"entity_number": 437, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -286.5}, "direction": 8},
-      {"entity_number": 438, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -285.5}, "direction": 8},
-      {"entity_number": 439, "name": "turbo-transport-belt", "position": {"x": -269.5, "y": -284.5}, "direction": 8},
-      {
-        "entity_number": 440,
-        "name": "turbo-transport-belt",
-        "position": {"x": -269.5, "y": -283.5},
-        "direction": 12,
-        "control_behavior": {"circuit_read_hand_contents": true, "circuit_contents_read_mode": 2}
-      },
-      {
-        "entity_number": 441,
         "name": "arithmetic-combinator",
-        "position": {"x": -269.5, "y": -282},
+        "position": [-269.5, -282],
         "direction": 8,
         "control_behavior":
         {
@@ -1865,71 +27,797 @@
           }
         }
       },
-      {"entity_number": 442, "name": "stone-wall", "position": {"x": -269.5, "y": -277.5}},
-      {"entity_number": 443, "name": "stone-wall", "position": {"x": -268.5, "y": -321.5}},
-      {"entity_number": 444, "name": "stone-wall", "position": {"x": -268.5, "y": -320.5}},
-      {"entity_number": 445, "name": "stone-wall", "position": {"x": -268.5, "y": -319.5}},
-      {"entity_number": 446, "name": "stone-wall", "position": {"x": -268.5, "y": -318.5}},
-      {"entity_number": 447, "name": "stone-wall", "position": {"x": -268.5, "y": -317.5}},
-      {"entity_number": 448, "name": "stone-wall", "position": {"x": -268.5, "y": -316.5}},
-      {"entity_number": 449, "name": "stone-wall", "position": {"x": -268.5, "y": -315.5}},
-      {"entity_number": 450, "name": "stone-wall", "position": {"x": -268.5, "y": -314.5}},
-      {"entity_number": 451, "name": "stone-wall", "position": {"x": -268.5, "y": -313.5}},
-      {"entity_number": 452, "name": "stone-wall", "position": {"x": -268.5, "y": -312.5}},
-      {"entity_number": 453, "name": "stone-wall", "position": {"x": -268.5, "y": -311.5}},
-      {"entity_number": 454, "name": "stone-wall", "position": {"x": -268.5, "y": -310.5}},
-      {"entity_number": 455, "name": "stone-wall", "position": {"x": -268.5, "y": -309.5}},
-      {"entity_number": 456, "name": "stone-wall", "position": {"x": -268.5, "y": -308.5}},
-      {"entity_number": 457, "name": "stone-wall", "position": {"x": -268.5, "y": -307.5}},
-      {"entity_number": 458, "name": "stone-wall", "position": {"x": -268.5, "y": -306.5}},
-      {"entity_number": 459, "name": "stone-wall", "position": {"x": -268.5, "y": -305.5}},
-      {"entity_number": 460, "name": "stone-wall", "position": {"x": -268.5, "y": -304.5}},
-      {"entity_number": 461, "name": "stone-wall", "position": {"x": -268.5, "y": -303.5}},
-      {"entity_number": 462, "name": "stone-wall", "position": {"x": -268.5, "y": -302.5}},
-      {"entity_number": 463, "name": "stone-wall", "position": {"x": -268.5, "y": -301.5}},
-      {"entity_number": 464, "name": "stone-wall", "position": {"x": -268.5, "y": -300.5}},
-      {"entity_number": 465, "name": "stone-wall", "position": {"x": -268.5, "y": -299.5}},
-      {"entity_number": 466, "name": "stone-wall", "position": {"x": -268.5, "y": -298.5}},
-      {"entity_number": 467, "name": "stone-wall", "position": {"x": -268.5, "y": -297.5}},
-      {"entity_number": 468, "name": "stone-wall", "position": {"x": -268.5, "y": -296.5}},
-      {"entity_number": 469, "name": "stone-wall", "position": {"x": -268.5, "y": -295.5}},
-      {"entity_number": 470, "name": "stone-wall", "position": {"x": -268.5, "y": -294.5}},
-      {"entity_number": 471, "name": "stone-wall", "position": {"x": -268.5, "y": -293.5}},
-      {"entity_number": 472, "name": "stone-wall", "position": {"x": -268.5, "y": -292.5}},
-      {"entity_number": 473, "name": "stone-wall", "position": {"x": -268.5, "y": -291.5}},
-      {"entity_number": 474, "name": "stone-wall", "position": {"x": -268.5, "y": -290.5}},
-      {"entity_number": 475, "name": "stone-wall", "position": {"x": -268.5, "y": -289.5}},
-      {"entity_number": 476, "name": "stone-wall", "position": {"x": -268.5, "y": -288.5}},
-      {"entity_number": 477, "name": "stone-wall", "position": {"x": -268.5, "y": -287.5}},
-      {"entity_number": 478, "name": "stone-wall", "position": {"x": -268.5, "y": -286.5}},
-      {"entity_number": 479, "name": "stone-wall", "position": {"x": -268.5, "y": -285.5}},
-      {"entity_number": 480, "name": "stone-wall", "position": {"x": -268.5, "y": -284.5}},
-      {"entity_number": 481, "name": "stone-wall", "position": {"x": -268.5, "y": -283.5}},
-      {"entity_number": 482, "name": "stone-wall", "position": {"x": -268.5, "y": -282.5}},
-      {"entity_number": 483, "name": "stone-wall", "position": {"x": -268.5, "y": -281.5}},
-      {"entity_number": 484, "name": "stone-wall", "position": {"x": -268.5, "y": -280.5}},
-      {"entity_number": 485, "name": "stone-wall", "position": {"x": -268.5, "y": -279.5}},
-      {"entity_number": 486, "name": "stone-wall", "position": {"x": -268.5, "y": -278.5}},
-      {"entity_number": 487, "name": "stone-wall", "position": {"x": -268.5, "y": -277.5}}
+      {
+        "name": "buffer-chest",
+        "entities":
+        [
+          {
+            "position": [-279.5, -280.5],
+            "control_behavior":
+            {
+              "circuit_condition_enabled": false,
+              "circuit_condition":
+              {
+                "first_signal": {"type": "virtual", "name": "signal-X"},
+                "constant": 40,
+                "comparator": "<"
+              }
+            },
+            "request_filters":
+            {
+              "sections":
+              [
+                {
+                  "index": 1,
+                  "filters":
+                  [
+                    {
+                      "index": 1,
+                      "name": "parameter-0",
+                      "quality": "normal",
+                      "comparator": "=",
+                      "count": 400,
+                      "import_from": "nauvis"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "position": [-277.5, -280.5],
+            "control_behavior":
+            {
+              "circuit_condition_enabled": false,
+              "circuit_condition":
+              {
+                "first_signal": {"type": "virtual", "name": "signal-X"},
+                "constant": 40,
+                "comparator": "<"
+              }
+            },
+            "request_filters":
+            {
+              "sections":
+              [
+                {
+                  "index": 1,
+                  "filters":
+                  [
+                    {
+                      "index": 1,
+                      "name": "parameter-0",
+                      "quality": "uncommon",
+                      "comparator": "=",
+                      "count": 400,
+                      "import_from": "nauvis"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "position": [-275.5, -280.5],
+            "control_behavior":
+            {
+              "circuit_condition_enabled": false,
+              "circuit_condition":
+              {
+                "first_signal": {"type": "virtual", "name": "signal-X"},
+                "constant": 40,
+                "comparator": "<"
+              }
+            },
+            "request_filters":
+            {
+              "sections":
+              [
+                {
+                  "index": 1,
+                  "filters":
+                  [
+                    {
+                      "index": 1,
+                      "name": "parameter-0",
+                      "quality": "rare",
+                      "comparator": "=",
+                      "count": 400,
+                      "import_from": "nauvis"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "position": [-273.5, -280.5],
+            "control_behavior":
+            {
+              "circuit_condition_enabled": false,
+              "circuit_condition": {"constant": 0, "comparator": ">"}
+            },
+            "request_filters":
+            {
+              "sections":
+              [
+                {
+                  "index": 1,
+                  "filters":
+                  [
+                    {
+                      "index": 1,
+                      "name": "parameter-0",
+                      "quality": "epic",
+                      "comparator": "=",
+                      "count": 400,
+                      "import_from": "nauvis"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "position": [-271.5, -280.5],
+            "control_behavior": {"circuit_condition_enabled": false},
+            "request_filters":
+            {
+              "sections":
+              [
+                {
+                  "index": 1,
+                  "filters":
+                  [
+                    {
+                      "index": 1,
+                      "name": "parameter-0",
+                      "quality": "legendary",
+                      "comparator": "=",
+                      "count": 200,
+                      "import_from": "nauvis"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "bulk-inserter",
+        "quality": "legendary",
+        "entities":
+        [
+          {
+            "positions":
+            [
+              [{"from": -287.5, "to": -281.5, "step": 2}, -315.5],
+              [-280.5, -317.5],
+              [-280.5, -315.5],
+              [-278.5, -317.5],
+              [-278.5, -315.5]
+            ],
+            "direction": 8
+          },
+          {
+            "positions":
+            [
+              [-281.5, -299.5],
+              [-281.5, -297.5],
+              [-281.5, -296.5],
+              [-281.5, -293.5],
+              [-281.5, -292.5],
+              [-281.5, -288.5],
+              [-281.5, -287.5],
+              [-281.5, -284.5],
+              [-281.5, -283.5],
+              [-281.5, -280.5],
+              [-281.5, -279.5],
+              [-270.5, -318.5],
+              [-270.5, -313.5],
+              [-270.5, -310.5],
+              [-270.5, -305.5]
+            ],
+            "direction": 4
+          },
+          {
+            "positions": [[{"from": -279.5, "to": -275.5, "step": 2}, -281.5]],
+            "control_behavior": {"stack_control_input_signal": null}
+          },
+          {
+            "positions":
+            [
+              [-277.5, {"from": -302.5, "to": -300.5}],
+              [-277.5, {"from": -298.5, "to": -296.5}],
+              [-277.5, {"from": -294.5, "to": -292.5}],
+              [-277.5, -289.5],
+              [-275.5, -319.5],
+              [-275.5, -316.5],
+              [-275.5, -315.5],
+              [-275.5, -312.5],
+              [-275.5, -311.5],
+              [-275.5, -308.5],
+              [-275.5, -307.5],
+              [-275.5, -304.5],
+              [-275.5, {"from": -302.5, "to": -300.5}],
+              [-275.5, {"from": -298.5, "to": -296.5}],
+              [-275.5, {"from": -294.5, "to": -292.5}],
+              [-275.5, -289.5],
+              [-270.5, -317.5],
+              [-270.5, -314.5],
+              [-270.5, -309.5],
+              [-270.5, -306.5],
+              [-270.5, -300.5],
+              [-270.5, -299.5],
+              [-270.5, -292.5],
+              [-270.5, -290.5]
+            ],
+            "direction": 12
+          },
+          {
+            "position": [-273.5, -281.5],
+            "control_behavior":
+            {
+              "circuit_enabled": true,
+              "circuit_condition": {"constant": 0, "comparator": ">"},
+              "stack_control_input_signal": null
+            }
+          },
+          {
+            "position": [-271.5, -281.5],
+            "control_behavior":
+            {
+              "circuit_enabled": true,
+              "circuit_condition":
+              {
+                "first_signal": {"name": "parameter-0", "quality": "legendary"},
+                "constant": 200,
+                "comparator": "<"
+              },
+              "stack_control_input_signal": null
+            }
+          }
+        ]
+      },
+      {
+        "name": "decider-combinator",
+        "entities":
+        [
+          {
+            "position": [-278.5, -281],
+            "direction": 8,
+            "control_behavior":
+            {
+              "decider_conditions":
+              {
+                "conditions":
+                [
+                  {"first_signal": {"type": "virtual", "name": "signal-X"}, "constant": 160},
+                  {"first_signal": {"name": "parameter-0"}, "constant": 212, "comparator": ">", "compare_type": "and"}
+                ],
+                "outputs": [{"signal": {"type": "virtual", "name": "signal-check"}, "copy_count_from_input": false}],
+                "else_outputs": []
+              }
+            }
+          },
+          {
+            "position": [-276.5, -281],
+            "direction": 8,
+            "control_behavior":
+            {
+              "decider_conditions":
+              {
+                "conditions":
+                [
+                  {"first_signal": {"type": "virtual", "name": "signal-X"}, "constant": 190},
+                  {
+                    "first_signal": {"name": "parameter-0", "quality": "uncommon"},
+                    "constant": 212,
+                    "comparator": ">",
+                    "compare_type": "and"
+                  }
+                ],
+                "outputs": [{"signal": {"type": "virtual", "name": "signal-check"}, "copy_count_from_input": false}],
+                "else_outputs": []
+              }
+            }
+          },
+          {
+            "position": [-274.5, -281],
+            "direction": 8,
+            "control_behavior":
+            {
+              "decider_conditions":
+              {
+                "conditions":
+                [
+                  {"first_signal": {"type": "virtual", "name": "signal-X"}, "constant": 220},
+                  {
+                    "first_signal": {"name": "parameter-0", "quality": "rare"},
+                    "constant": 212,
+                    "comparator": ">",
+                    "compare_type": "and"
+                  }
+                ],
+                "outputs": [{"signal": {"type": "virtual", "name": "signal-check"}, "copy_count_from_input": false}],
+                "else_outputs": []
+              }
+            }
+          },
+          {
+            "position": [-272.5, -281],
+            "direction": 8,
+            "control_behavior":
+            {
+              "decider_conditions":
+              {
+                "conditions":
+                [
+                  {"first_signal": {"type": "virtual", "name": "signal-X"}, "constant": 250},
+                  {
+                    "first_signal": {"name": "parameter-0", "quality": "epic"},
+                    "constant": 212,
+                    "comparator": ">",
+                    "compare_type": "and"
+                  }
+                ],
+                "outputs": [{"signal": {"type": "virtual", "name": "signal-check"}, "copy_count_from_input": false}],
+                "else_outputs": []
+              }
+            }
+          }
+        ]
+      },
+      {"name": "display-panel", "position": [-281.5, -300.5], "icon": {"name": "parameter-0"}, "show_in_chart": true},
+      {
+        "name": "electromagnetic-plant",
+        "quality": "legendary",
+        "entities":
+        [
+          {
+            "positions": [[-273, {"from": -318, "to": -306, "step": 4}]],
+            "recipe": "parameter-0",
+            "recipe_quality": "normal",
+            "items":
+            [
+              {
+                "id": {"name": "quality-module-3", "quality": "legendary"},
+                "items":
+                {
+                  "in_inventory":
+                  [
+                    {"inventory": 4, "stack": 0},
+                    {"inventory": 4, "stack": 1},
+                    {"inventory": 4, "stack": 2},
+                    {"inventory": 4, "stack": 3},
+                    {"inventory": 4, "stack": 4}
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "position": [-273, -302],
+            "recipe": "parameter-0",
+            "recipe_quality": "uncommon",
+            "items":
+            [
+              {
+                "id": {"name": "quality-module-3", "quality": "legendary"},
+                "items":
+                {
+                  "in_inventory":
+                  [
+                    {"inventory": 4, "stack": 0},
+                    {"inventory": 4, "stack": 1},
+                    {"inventory": 4, "stack": 2},
+                    {"inventory": 4, "stack": 3},
+                    {"inventory": 4, "stack": 4}
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "position": [-273, -298],
+            "recipe": "parameter-0",
+            "recipe_quality": "rare",
+            "items":
+            [
+              {
+                "id": {"name": "quality-module-3", "quality": "legendary"},
+                "items":
+                {
+                  "in_inventory":
+                  [
+                    {"inventory": 4, "stack": 0},
+                    {"inventory": 4, "stack": 1},
+                    {"inventory": 4, "stack": 2},
+                    {"inventory": 4, "stack": 3},
+                    {"inventory": 4, "stack": 4}
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "position": [-273, -294],
+            "recipe": "parameter-0",
+            "recipe_quality": "epic",
+            "items":
+            [
+              {
+                "id": {"name": "quality-module-3", "quality": "legendary"},
+                "items":
+                {
+                  "in_inventory":
+                  [
+                    {"inventory": 4, "stack": 0},
+                    {"inventory": 4, "stack": 1},
+                    {"inventory": 4, "stack": 2},
+                    {"inventory": 4, "stack": 3},
+                    {"inventory": 4, "stack": 4}
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "position": [-273, -290],
+            "recipe": "parameter-0",
+            "recipe_quality": "legendary",
+            "items":
+            [
+              {
+                "id": {"name": "quality-module-3", "quality": "legendary"},
+                "items":
+                {
+                  "in_inventory":
+                  [
+                    {"inventory": 4, "stack": 0},
+                    {"inventory": 4, "stack": 1},
+                    {"inventory": 4, "stack": 2},
+                    {"inventory": 4, "stack": 3},
+                    {"inventory": 4, "stack": 4}
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "recycler",
+        "quality": "legendary",
+        "positions": [[-284, {"from": -299, "to": -279, "step": 2}]],
+        "direction": 12,
+        "items":
+        [
+          {
+            "id": {"name": "quality-module-3", "quality": "legendary"},
+            "items":
+            {
+              "in_inventory":
+              [
+                {"inventory": 4, "stack": 0},
+                {"inventory": 4, "stack": 1},
+                {"inventory": 4, "stack": 2},
+                {"inventory": 4, "stack": 3}
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "roboport",
+        "quality": "legendary",
+        "positions": [[-283, -303], [-276, -286], [-272, -286]],
+        "request_filters": {"sections": [{"index": 1}]}
+      },
+      {
+        "name": "small-lamp",
+        "positions":
+        [
+          [-285.5, -319.5],
+          [-281.5, -285.5],
+          [-280.5, -300.5],
+          [-278.5, -282.5],
+          [-270.5, -319.5],
+          [-270.5, -281.5]
+        ]
+      },
+      {
+        "name": "stack-inserter",
+        "quality": "legendary",
+        "entities":
+        [
+          {"positions": [[{"from": -287.5, "to": -281.5, "step": 2}, -317.5]], "direction": 8},
+          {
+            "positions": [[{"from": -279.5, "to": -273.5, "step": 2}, -279.5]],
+            "control_behavior":
+            {
+              "circuit_enabled": true,
+              "circuit_condition":
+              {
+                "first_signal": {"type": "virtual", "name": "signal-check"},
+                "constant": 1,
+                "comparator": "="
+              },
+              "stack_control_input_signal": null
+            }
+          }
+        ]
+      },
+      {
+        "name": "steel-chest",
+        "positions":
+        [
+          [{"from": -287.5, "to": -281.5, "step": 2}, -316.5],
+          [-280.5, -316.5],
+          [-278.5, -316.5],
+          [-276.5, {"from": -302.5, "to": -300.5}],
+          [-276.5, {"from": -298.5, "to": -296.5}],
+          [-276.5, {"from": -294.5, "to": -292.5}],
+          [-276.5, -289.5]
+        ]
+      },
+      {
+        "name": "stone-wall",
+        "positions":
+        [
+          [{"from": -288.5, "to": -268.5}, -321.5],
+          [-288.5, {"from": -320.5, "to": -278.5}],
+          [{"from": -288.5, "to": -268.5}, -277.5],
+          [-268.5, {"from": -320.5, "to": -278.5}]
+        ]
+      },
+      {"name": "substation", "quality": "legendary", "positions": [[-279, -285], [-278, -306]]},
+      {
+        "name": "turbo-splitter",
+        "entities":
+        [
+          {
+            "position": [-287, -310.5],
+            "filter": {"name": "parameter-1", "quality": "normal", "comparator": "="},
+            "output_priority": "left"
+          },
+          {"position": [-287, -299.5], "filter": {"quality": "normal", "comparator": "="}, "output_priority": "left"},
+          {
+            "position": [-286.5, -314],
+            "direction": 4,
+            "filter": {"name": "parameter-2", "quality": "normal", "comparator": "="},
+            "output_priority": "left"
+          },
+          {
+            "position": [-284.5, -314],
+            "direction": 4,
+            "filter": {"name": "parameter-3", "quality": "normal", "comparator": "="},
+            "output_priority": "left"
+          },
+          {
+            "position": [-282.5, -314],
+            "direction": 4,
+            "filter": {"name": "parameter-4", "quality": "normal", "comparator": "="},
+            "output_priority": "left"
+          },
+          {
+            "position": [-280.5, -314],
+            "direction": 4,
+            "filter": {"name": "parameter-5", "quality": "normal", "comparator": "="},
+            "output_priority": "left"
+          },
+          {
+            "position": [-279, -302.5],
+            "direction": 8,
+            "filter": {"quality": "uncommon", "comparator": "="},
+            "output_priority": "left"
+          },
+          {
+            "position": [-279, -298.5],
+            "direction": 8,
+            "filter": {"quality": "rare", "comparator": "="},
+            "output_priority": "left"
+          },
+          {
+            "position": [-279, -294.5],
+            "direction": 8,
+            "filter": {"quality": "epic", "comparator": "="},
+            "output_priority": "left"
+          },
+          {
+            "position": [-276.5, -283],
+            "direction": 12,
+            "filter": {"quality": "uncommon", "comparator": "="},
+            "output_priority": "left"
+          },
+          {
+            "position": [-274.5, -283],
+            "direction": 12,
+            "filter": {"quality": "rare", "comparator": "="},
+            "output_priority": "left"
+          },
+          {
+            "position": [-272.5, -283],
+            "direction": 12,
+            "filter": {"quality": "epic", "comparator": "="},
+            "output_priority": "left"
+          },
+          {
+            "position": [-270.5, -283],
+            "direction": 12,
+            "filter": {"quality": "legendary", "comparator": "="},
+            "output_priority": "left"
+          }
+        ]
+      },
+      {
+        "name": "turbo-transport-belt",
+        "entities":
+        [
+          {
+            "positions":
+            [
+              [-287.5, -318.5],
+              [{"from": -287.5, "to": -279.5, "step": 2}, -313.5],
+              [-287.5, -297.5],
+              [-287.5, -285.5],
+              [{"from": -286.5, "to": -284.5}, -320.5],
+              [-286.5, -304.5],
+              [{"from": -283.5, "to": -277.5, "step": 3}, -318.5],
+              [{"from": -282.5, "to": -277.5}, -320.5],
+              [-279.5, -319.5],
+              [-279.5, -289.5],
+              [-278.5, -319.5],
+              [-278.5, {"from": -300.5, "to": -292.5, "step": 4}],
+              [-278.5, -289.5],
+              [-277.5, -308.5],
+              [-271.5, -320.5],
+              [-270.5, -320.5],
+              [-270.5, -302.5]
+            ],
+            "direction": 4
+          },
+          {
+            "positions":
+            [
+              [-287.5, -312.5],
+              [-287.5, {"from": -309.5, "to": -300.5}],
+              [-287.5, -296.5],
+              [-287.5, -295.5],
+              [-287.5, {"from": -293.5, "to": -288.5}],
+              [-287.5, -284.5],
+              [-287.5, -283.5],
+              [-286.5, -319.5],
+              [-286.5, -318.5],
+              [-286.5, -311.5],
+              [-286.5, {"from": -303.5, "to": -300.5}],
+              [-286.5, {"from": -298.5, "to": -296.5}],
+              [-286.5, {"from": -294.5, "to": -290.5}],
+              [-286.5, {"from": -287.5, "to": -284.5}],
+              [-286.5, {"from": -282.5, "to": -278.5}],
+              [{"from": -285.5, "to": -281.5, "step": 2}, -314.5],
+              [-282.5, -319.5],
+              [-282.5, -318.5],
+              [-280.5, {"from": -299.5, "to": -278.5}],
+              [-279.5, -318.5],
+              [-278.5, -314.5],
+              [-278.5, -313.5],
+              [-269.5, -314.5],
+              [-269.5, -306.5]
+            ]
+          },
+          {
+            "positions":
+            [
+              [-286.5, -312.5],
+              [-286.5, -295.5],
+              [-286.5, -288.5],
+              [-286.5, -283.5],
+              [-285.5, -318.5],
+              [-281.5, -318.5],
+              [{"from": -279.5, "to": -273.5}, -278.5],
+              [-278.5, -318.5],
+              [-278.5, -283.5],
+              [{"from": -277.5, "to": -271.5, "step": 2}, -283.5],
+              [-276.5, -313.5],
+              [-269.5, -316.5],
+              [-269.5, -315.5],
+              [-269.5, -308.5],
+              [-269.5, -307.5]
+            ],
+            "direction": 12
+          },
+          {
+            "positions":
+            [
+              [-279.5, -304.5],
+              [-279.5, -303.5],
+              [-279.5, {"from": -301.5, "to": -299.5}],
+              [-279.5, {"from": -297.5, "to": -295.5}],
+              [-279.5, {"from": -293.5, "to": -290.5}],
+              [-279.5, -283.5],
+              [{"from": -279.5, "to": -271.5, "step": 2}, -282.5],
+              [-278.5, {"from": -301.5, "to": -293.5, "step": 4}],
+              [-277.5, -319.5],
+              [-277.5, {"from": -313.5, "to": -309.5}],
+              [-276.5, -320.5],
+              [-276.5, {"from": -318.5, "to": -314.5}],
+              [-276.5, -308.5],
+              [-276.5, -307.5],
+              [-269.5, -320.5],
+              [-269.5, -319.5],
+              [-269.5, -317.5],
+              [-269.5, -312.5],
+              [-269.5, -311.5],
+              [-269.5, -309.5],
+              [-269.5, {"from": -302.5, "to": -284.5}]
+            ],
+            "direction": 8
+          },
+          {
+            "positions": [[-272.5, -278.5], [-269.5, -283.5]],
+            "direction": 12,
+            "control_behavior": {"circuit_read_hand_contents": true, "circuit_contents_read_mode": 2}
+          }
+        ]
+      },
+      {
+        "name": "turbo-underground-belt",
+        "entities":
+        [
+          {"positions": [[-287.5, -314.5], [-287.5, -298.5]], "type": "output"},
+          {"positions": [[-287.5, -311.5], [-287.5, -294.5]], "type": "input"},
+          {"positions": [[-285.5, -304.5], [-283.5, -320.5], [-280.5, -319.5]], "direction": 4, "type": "input"},
+          {"positions": [[-280.5, -304.5], [-272.5, -320.5]], "direction": 4, "type": "output"},
+          {
+            "positions":
+            [
+              [-276.5, -319.5],
+              [-276.5, -311.5],
+              [-270.5, -315.5],
+              [-270.5, -307.5],
+              [-269.5, -318.5],
+              [-269.5, -310.5]
+            ],
+            "direction": 8,
+            "type": "input"
+          },
+          {
+            "positions":
+            [
+              [-276.5, -312.5],
+              [-276.5, -304.5],
+              [-270.5, -316.5],
+              [-270.5, -308.5],
+              [-270.5, -303.5],
+              [-269.5, -313.5],
+              [-269.5, -305.5]
+            ],
+            "direction": 8,
+            "type": "output"
+          }
+        ]
+      }
     ],
     "wires":
     [
-      [233, 1, 259, 1],
-      [234, 1, 259, 3],
-      [240, 5, 262, 5],
-      [259, 2, 315, 2],
-      [286, 1, 315, 1],
-      [287, 1, 315, 3],
-      [315, 2, 347, 2],
-      [341, 1, 347, 1],
-      [342, 1, 347, 3],
-      [347, 2, 441, 4],
-      [354, 1, 369, 1],
-      [355, 1, 369, 3],
-      [369, 2, 441, 4],
-      [370, 1, 441, 1],
-      [377, 1, 378, 1],
-      [440, 1, 441, 1]
+      [[-279.5, -280.5], 1, [-278.5, -281], 1],
+      [[-279.5, -279.5], 1, [-278.5, -281], 3],
+      [[-279, -285], 5, [-278, -306], 5],
+      [[-278.5, -281], 2, [-276.5, -281], 2],
+      [[-277.5, -280.5], 1, [-276.5, -281], 1],
+      [[-277.5, -279.5], 1, [-276.5, -281], 3],
+      [[-276.5, -281], 2, [-274.5, -281], 2],
+      [[-275.5, -280.5], 1, [-274.5, -281], 1],
+      [[-275.5, -279.5], 1, [-274.5, -281], 3],
+      [[-274.5, -281], 2, [-269.5, -282], 4],
+      [[-273.5, -280.5], 1, [-272.5, -281], 1],
+      [[-273.5, -279.5], 1, [-272.5, -281], 3],
+      [[-272.5, -281], 2, [-269.5, -282], 4],
+      [[-272.5, -278.5], 1, [-269.5, -282], 1],
+      [[-271.5, -281.5], 1, [-271.5, -280.5], 1],
+      [[-269.5, -283.5], 1, [-269.5, -282], 1]
     ],
     "parameters":
     [
