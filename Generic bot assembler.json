@@ -104,7 +104,7 @@
       },
       {"entity_number": 5, "name": "bulk-inserter", "position": {"x": 22.5, "y": -232.5}, "quality": "legendary"}
     ],
-    "wires": [[2, 1, 1, 1]],
+    "wires": [[1, 1, 2, 1]],
     "parameters":
     [
       {"type": "id", "id": "parameter-0"},

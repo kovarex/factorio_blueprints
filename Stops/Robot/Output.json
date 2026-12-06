@@ -1323,18 +1323,18 @@
     ],
     "stock_connections":
     [
-      {"stock": 132, "back": 119},
-      {"stock": 119, "front": 104, "back": 132},
-      {"stock": 104, "front": 86, "back": 119},
-      {"stock": 86, "front": 73, "back": 104},
-      {"stock": 73, "front": 59, "back": 86},
-      {"stock": 59, "back": 73},
-      {"stock": 47, "back": 40},
-      {"stock": 40, "front": 33, "back": 47},
-      {"stock": 33, "front": 28, "back": 40},
-      {"stock": 28, "front": 23, "back": 33},
+      {"stock": 19, "back": 23},
       {"stock": 23, "front": 19, "back": 28},
-      {"stock": 19, "back": 23}
+      {"stock": 28, "front": 23, "back": 33},
+      {"stock": 33, "front": 28, "back": 40},
+      {"stock": 40, "front": 33, "back": 47},
+      {"stock": 47, "back": 40},
+      {"stock": 59, "back": 73},
+      {"stock": 73, "front": 59, "back": 86},
+      {"stock": 86, "front": 73, "back": 104},
+      {"stock": 104, "front": 86, "back": 119},
+      {"stock": 119, "front": 104, "back": 132},
+      {"stock": 132, "back": 119}
     ],
     "wires": [[63, 5, 97, 5], [97, 5, 134, 5]],
     "parameters":
@@ -2601,18 +2601,18 @@
       ],
       "stock_connections":
       [
+        {"stock": 5, "back": 19},
+        {"stock": 19, "front": 5, "back": 35},
+        {"stock": 35, "front": 19, "back": 52},
+        {"stock": 52, "front": 35, "back": 67},
+        {"stock": 67, "front": 52, "back": 81},
+        {"stock": 81, "back": 67},
+        {"stock": 98, "back": 106},
+        {"stock": 106, "front": 98, "back": 110},
         {"stock": 110, "front": 106, "back": 115},
         {"stock": 115, "front": 110, "back": 121},
         {"stock": 121, "front": 115, "back": 131},
-        {"stock": 106, "front": 98, "back": 110},
-        {"stock": 98, "back": 106},
-        {"stock": 81, "back": 67},
-        {"stock": 131, "back": 121},
-        {"stock": 67, "front": 52, "back": 81},
-        {"stock": 52, "front": 35, "back": 67},
-        {"stock": 35, "front": 19, "back": 52},
-        {"stock": 19, "front": 5, "back": 35},
-        {"stock": 5, "back": 19}
+        {"stock": 131, "back": 121}
       ],
       "parameters":
       [
