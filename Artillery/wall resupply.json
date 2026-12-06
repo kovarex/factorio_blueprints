@@ -60,9 +60,17 @@
       },
       {
         "name": "bulk-inserter",
+        "quality": "legendary",
         "entities":
         [
           {"positions": [[-152.5, 28.5], [-152.5, 41.5]], "direction": 12},
+          {
+            "position": [-152.5, 33.5],
+            "direction": 4,
+            "control_behavior": {"circuit_set_filters": true, "stack_control_input_signal": null},
+            "use_filters": true,
+            "override_stack_size": 1
+          },
           {
             "position": [-152.5, 34.5],
             "direction": 12,
@@ -79,6 +87,7 @@
       },
       {
         "name": "cargo-wagon",
+        "quality": "legendary",
         "position": [-151, 35],
         "enable_logistics_while_moving": false,
         "orientation": 0,
@@ -348,15 +357,8 @@
         ]
       },
       {
-        "name": "fast-inserter",
-        "position": [-152.5, 33.5],
-        "direction": 4,
-        "control_behavior": {"circuit_set_filters": true, "stack_control_input_signal": null},
-        "use_filters": true,
-        "override_stack_size": 1
-      },
-      {
         "name": "locomotive",
+        "quality": "legendary",
         "entities":
         [
           {
@@ -438,7 +440,7 @@
         ]
       },
       {"name": "straight-rail", "positions": [[-151, {"from": 25, "to": 45, "step": 2}]]},
-      {"name": "substation", "positions": [[-153, 27], [-153, 43]]},
+      {"name": "substation", "quality": "legendary", "positions": [[-153, 27], [-153, 43]]},
       {
         "name": "train-stop",
         "position": [-153, 45],

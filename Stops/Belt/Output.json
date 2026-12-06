@@ -33,6 +33,7 @@
       },
       {
         "name": "cargo-wagon",
+        "quality": "legendary",
         "entities":
         [
           {
@@ -88,6 +89,7 @@
       },
       {
         "name": "locomotive",
+        "quality": "legendary",
         "entities":
         [
           {
@@ -441,6 +443,7 @@
         },
         {
           "name": "cargo-wagon",
+          "quality": "legendary",
           "entities":
           [
             {
@@ -502,6 +505,7 @@
         },
         {
           "name": "locomotive",
+          "quality": "legendary",
           "entities":
           [
             {

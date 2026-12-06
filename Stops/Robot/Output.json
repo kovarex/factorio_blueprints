@@ -28,6 +28,7 @@
       },
       {
         "name": "cargo-wagon",
+        "quality": "legendary",
         "entities":
         [
           {
@@ -77,6 +78,7 @@
       {"name": "half-diagonal-rail", "position": [61, 19], "direction": 4},
       {
         "name": "locomotive",
+        "quality": "legendary",
         "entities":
         [
           {
@@ -728,6 +730,7 @@
         },
         {
           "name": "cargo-wagon",
+          "quality": "legendary",
           "entities":
           [
             {
@@ -779,6 +782,7 @@
         {"name": "half-diagonal-rail", "position": [-29, 19], "direction": 6},
         {
           "name": "locomotive",
+          "quality": "legendary",
           "entities":
           [
             {

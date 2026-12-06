@@ -6,14 +6,15 @@
     "icons":
     [
       {"signal": {"type": "virtual", "name": "signal-5"}, "index": 1},
-      {"signal": {"name": "locomotive"}, "index": 2},
-      {"signal": {"name": "fluid-wagon"}, "index": 3},
-      {"signal": {"name": "fluid-wagon"}, "index": 4}
+      {"signal": {"name": "locomotive", "quality": "legendary"}, "index": 2},
+      {"signal": {"name": "fluid-wagon", "quality": "legendary"}, "index": 3},
+      {"signal": {"name": "fluid-wagon", "quality": "legendary"}, "index": 4}
     ],
     "entities":
     [
       {
         "name": "fluid-wagon",
+        "quality": "legendary",
         "positions":
         [
           [{"from": 189.15625, "to": 210.15625, "step": 7}, -283],
@@ -27,6 +28,7 @@
       },
       {
         "name": "locomotive",
+        "quality": "legendary",
         "entities":
         [
           {

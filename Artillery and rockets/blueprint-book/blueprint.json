@@ -80,6 +80,7 @@
       },
       {
         "name": "rocket-turret",
+        "quality": "legendary",
         "positions": [[{"from": 3.5, "to": 12.5, "step": 3}, 5.5], [{"from": 19.5, "to": 28.5, "step": 3}, 5.5]]
       },
       {"name": "small-lamp", "positions": [[8.5, 7.5], [9.5, 7.5], [22.5, 7.5], [23.5, 7.5]]},

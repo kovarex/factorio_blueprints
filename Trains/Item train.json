@@ -3,11 +3,16 @@
   "id": 68,
   "blueprint":
   {
-    "icons": [{"signal": {"name": "locomotive"}, "index": 1}, {"signal": {"name": "cargo-wagon"}, "index": 2}],
+    "icons":
+    [
+      {"signal": {"name": "locomotive", "quality": "legendary"}, "index": 1},
+      {"signal": {"name": "cargo-wagon", "quality": "legendary"}, "index": 2}
+    ],
     "entities":
     [
       {
         "name": "cargo-wagon",
+        "quality": "legendary",
         "positions": [[115, {"from": -104.125, "to": -83.125, "step": 7}]],
         "enable_logistics_while_moving": false,
         "orientation": 0,
@@ -15,6 +20,7 @@
       },
       {
         "name": "locomotive",
+        "quality": "legendary",
         "entities":
         [
           {

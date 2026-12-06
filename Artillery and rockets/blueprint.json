@@ -7,8 +7,8 @@
     "absolute-snapping": true,
     "icons":
     [
-      {"signal": {"name": "locomotive"}, "index": 1},
-      {"signal": {"name": "cargo-wagon"}, "index": 2},
+      {"signal": {"name": "locomotive", "quality": "legendary"}, "index": 1},
+      {"signal": {"name": "cargo-wagon", "quality": "legendary"}, "index": 2},
       {"signal": {"name": "stone-wall"}, "index": 3},
       {"signal": {"name": "rocket"}, "index": 4}
     ],
@@ -542,6 +542,7 @@
       },
       {
         "name": "rocket-turret",
+        "quality": "legendary",
         "positions":
         [
           [-30.5, 23.5],

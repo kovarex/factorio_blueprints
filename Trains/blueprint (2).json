@@ -3,17 +3,23 @@
   "id": 70,
   "blueprint":
   {
-    "icons": [{"signal": {"name": "locomotive"}, "index": 1}, {"signal": {"name": "fluid-wagon"}, "index": 2}],
+    "icons":
+    [
+      {"signal": {"name": "locomotive", "quality": "legendary"}, "index": 1},
+      {"signal": {"name": "fluid-wagon", "quality": "legendary"}, "index": 2}
+    ],
     "entities":
     [
       {
         "name": "fluid-wagon",
+        "quality": "legendary",
         "positions": [[{"from": 189.25, "to": 210.25, "step": 7}, -243]],
         "enable_logistics_while_moving": false,
         "orientation": 0.25
       },
       {
         "name": "locomotive",
+        "quality": "legendary",
         "entities":
         [
           {

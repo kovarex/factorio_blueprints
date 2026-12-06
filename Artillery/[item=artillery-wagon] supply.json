@@ -19,6 +19,7 @@
       },
       {
         "name": "bulk-inserter",
+        "quality": "legendary",
         "positions":
         [
           [-142.5, 9.5],
@@ -32,6 +33,7 @@
       },
       {
         "name": "locomotive",
+        "quality": "legendary",
         "entities":
         [
           {
@@ -121,7 +123,7 @@
         ]
       },
       {"name": "straight-rail", "positions": [[-141, {"from": 7, "to": 45, "step": 2}]]},
-      {"name": "substation", "position": [-143, 43]},
+      {"name": "substation", "quality": "legendary", "position": [-143, 43]},
       {
         "name": "train-stop",
         "position": [-143, 45],
