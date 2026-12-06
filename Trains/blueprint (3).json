@@ -13,230 +13,53 @@
     "entities":
     [
       {
-        "entity_number": 1,
+        "name": "fluid-wagon",
+        "positions":
+        [
+          [{"from": 189.15625, "to": 210.15625, "step": 7}, -283],
+          [{"from": 189.15625, "to": 210.15625, "step": 7}, -253],
+          [{"from": 189.21875, "to": 210.21875, "step": 7}, -263],
+          [{"from": 189.25, "to": 210.25, "step": 7}, -243],
+          [{"from": 189.46875, "to": 210.46875, "step": 7}, -273]
+        ],
+        "enable_logistics_while_moving": false,
+        "orientation": 0.25
+      },
+      {
         "name": "locomotive",
-        "position": {"x": 182.15625, "y": -283},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.75,
-        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
-      },
-      {
-        "entity_number": 2,
-        "name": "locomotive",
-        "position": {"x": 182.15625, "y": -253},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.75,
-        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
-      },
-      {
-        "entity_number": 3,
-        "name": "locomotive",
-        "position": {"x": 182.21875, "y": -263},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.75,
-        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
-      },
-      {
-        "entity_number": 4,
-        "name": "locomotive",
-        "position": {"x": 182.25, "y": -243},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.75,
-        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
-      },
-      {
-        "entity_number": 5,
-        "name": "locomotive",
-        "position": {"x": 182.46875, "y": -273},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.75,
-        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
-      },
-      {
-        "entity_number": 6,
-        "name": "fluid-wagon",
-        "position": {"x": 189.15625, "y": -283},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 7,
-        "name": "fluid-wagon",
-        "position": {"x": 189.15625, "y": -253},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 8,
-        "name": "fluid-wagon",
-        "position": {"x": 189.21875, "y": -263},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 9,
-        "name": "fluid-wagon",
-        "position": {"x": 189.25, "y": -243},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 10,
-        "name": "fluid-wagon",
-        "position": {"x": 189.46875, "y": -273},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 11,
-        "name": "fluid-wagon",
-        "position": {"x": 196.15625, "y": -283},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 12,
-        "name": "fluid-wagon",
-        "position": {"x": 196.15625, "y": -253},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 13,
-        "name": "fluid-wagon",
-        "position": {"x": 196.21875, "y": -263},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 14,
-        "name": "fluid-wagon",
-        "position": {"x": 196.25, "y": -243},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 15,
-        "name": "fluid-wagon",
-        "position": {"x": 196.46875, "y": -273},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 16,
-        "name": "fluid-wagon",
-        "position": {"x": 203.15625, "y": -283},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 17,
-        "name": "fluid-wagon",
-        "position": {"x": 203.15625, "y": -253},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 18,
-        "name": "fluid-wagon",
-        "position": {"x": 203.21875, "y": -263},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 19,
-        "name": "fluid-wagon",
-        "position": {"x": 203.25, "y": -243},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 20,
-        "name": "fluid-wagon",
-        "position": {"x": 203.46875, "y": -273},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 21,
-        "name": "fluid-wagon",
-        "position": {"x": 210.15625, "y": -283},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 22,
-        "name": "fluid-wagon",
-        "position": {"x": 210.15625, "y": -253},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 23,
-        "name": "fluid-wagon",
-        "position": {"x": 210.21875, "y": -263},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 24,
-        "name": "fluid-wagon",
-        "position": {"x": 210.25, "y": -243},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 25,
-        "name": "fluid-wagon",
-        "position": {"x": 210.46875, "y": -273},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25
-      },
-      {
-        "entity_number": 26,
-        "name": "locomotive",
-        "position": {"x": 217.15625, "y": -283},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25,
-        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
-      },
-      {
-        "entity_number": 27,
-        "name": "locomotive",
-        "position": {"x": 217.15625, "y": -253},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25,
-        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
-      },
-      {
-        "entity_number": 28,
-        "name": "locomotive",
-        "position": {"x": 217.21875, "y": -263},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25,
-        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
-      },
-      {
-        "entity_number": 29,
-        "name": "locomotive",
-        "position": {"x": 217.25, "y": -243},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25,
-        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
-      },
-      {
-        "entity_number": 30,
-        "name": "locomotive",
-        "position": {"x": 217.46875, "y": -273},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.25,
-        "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+        "entities":
+        [
+          {
+            "positions": [[182.15625, -283], [182.15625, -253], [182.21875, -263], [182.25, -243], [182.46875, -273]],
+            "enable_logistics_while_moving": false,
+            "orientation": 0.75,
+            "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+          },
+          {
+            "positions": [[217.15625, -283], [217.15625, -253], [217.21875, -263], [217.25, -243], [217.46875, -273]],
+            "enable_logistics_while_moving": false,
+            "orientation": 0.25,
+            "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+          }
+        ]
       }
     ],
     "schedules":
     [
       {
-        "locomotives": [1, 26, 5, 30, 3, 28, 2, 27, 4, 29],
+        "locomotives":
+        [
+          [182.15625, -283],
+          [217.15625, -283],
+          [182.46875, -273],
+          [217.46875, -273],
+          [182.21875, -263],
+          [217.21875, -263],
+          [182.15625, -253],
+          [217.15625, -253],
+          [182.25, -243],
+          [217.25, -243]
+        ],
         "schedule":
         {
           "records": [{"station": "fluid input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
@@ -420,36 +243,36 @@
     ],
     "stock_connections":
     [
-      {"stock": 1, "back": 6},
-      {"stock": 6, "front": 11, "back": 1},
-      {"stock": 11, "front": 16, "back": 6},
-      {"stock": 16, "front": 21, "back": 11},
-      {"stock": 21, "front": 26, "back": 16},
-      {"stock": 26, "back": 21},
-      {"stock": 5, "back": 10},
-      {"stock": 10, "front": 15, "back": 5},
-      {"stock": 15, "front": 20, "back": 10},
-      {"stock": 20, "front": 25, "back": 15},
-      {"stock": 25, "front": 30, "back": 20},
-      {"stock": 30, "back": 25},
-      {"stock": 3, "back": 8},
-      {"stock": 8, "front": 13, "back": 3},
-      {"stock": 13, "front": 18, "back": 8},
-      {"stock": 18, "front": 23, "back": 13},
-      {"stock": 23, "front": 28, "back": 18},
-      {"stock": 28, "back": 23},
-      {"stock": 2, "back": 7},
-      {"stock": 7, "front": 12, "back": 2},
-      {"stock": 12, "front": 17, "back": 7},
-      {"stock": 17, "front": 22, "back": 12},
-      {"stock": 22, "front": 27, "back": 17},
-      {"stock": 27, "back": 22},
-      {"stock": 4, "back": 9},
-      {"stock": 9, "front": 14, "back": 4},
-      {"stock": 14, "front": 19, "back": 9},
-      {"stock": 19, "front": 24, "back": 14},
-      {"stock": 24, "front": 29, "back": 19},
-      {"stock": 29, "back": 24}
+      {"stock": [182.15625, -283], "back": [189.15625, -283]},
+      {"stock": [182.15625, -253], "back": [189.15625, -253]},
+      {"stock": [182.21875, -263], "back": [189.21875, -263]},
+      {"stock": [182.25, -243], "back": [189.25, -243]},
+      {"stock": [182.46875, -273], "back": [189.46875, -273]},
+      {"stock": [189.15625, -283], "front": [196.15625, -283], "back": [182.15625, -283]},
+      {"stock": [189.15625, -253], "front": [196.15625, -253], "back": [182.15625, -253]},
+      {"stock": [189.21875, -263], "front": [196.21875, -263], "back": [182.21875, -263]},
+      {"stock": [189.25, -243], "front": [196.25, -243], "back": [182.25, -243]},
+      {"stock": [189.46875, -273], "front": [196.46875, -273], "back": [182.46875, -273]},
+      {"stock": [196.15625, -283], "front": [203.15625, -283], "back": [189.15625, -283]},
+      {"stock": [196.15625, -253], "front": [203.15625, -253], "back": [189.15625, -253]},
+      {"stock": [196.21875, -263], "front": [203.21875, -263], "back": [189.21875, -263]},
+      {"stock": [196.25, -243], "front": [203.25, -243], "back": [189.25, -243]},
+      {"stock": [196.46875, -273], "front": [203.46875, -273], "back": [189.46875, -273]},
+      {"stock": [203.15625, -283], "front": [210.15625, -283], "back": [196.15625, -283]},
+      {"stock": [203.15625, -253], "front": [210.15625, -253], "back": [196.15625, -253]},
+      {"stock": [203.21875, -263], "front": [210.21875, -263], "back": [196.21875, -263]},
+      {"stock": [203.25, -243], "front": [210.25, -243], "back": [196.25, -243]},
+      {"stock": [203.46875, -273], "front": [210.46875, -273], "back": [196.46875, -273]},
+      {"stock": [210.15625, -283], "front": [217.15625, -283], "back": [203.15625, -283]},
+      {"stock": [210.15625, -253], "front": [217.15625, -253], "back": [203.15625, -253]},
+      {"stock": [210.21875, -263], "front": [217.21875, -263], "back": [203.21875, -263]},
+      {"stock": [210.25, -243], "front": [217.25, -243], "back": [203.25, -243]},
+      {"stock": [210.46875, -273], "front": [217.46875, -273], "back": [203.46875, -273]},
+      {"stock": [217.15625, -283], "back": [210.15625, -283]},
+      {"stock": [217.15625, -253], "back": [210.15625, -253]},
+      {"stock": [217.21875, -263], "back": [210.21875, -263]},
+      {"stock": [217.25, -243], "back": [210.25, -243]},
+      {"stock": [217.46875, -273], "back": [210.46875, -273]}
     ],
     "item": "blueprint"
   }

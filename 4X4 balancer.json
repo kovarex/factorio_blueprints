@@ -10,54 +10,43 @@
     ],
     "entities":
     [
-      {"entity_number": 1, "name": "turbo-transport-belt", "position": {"x": 71.5, "y": -281.5}, "direction": 8},
-      {"entity_number": 2, "name": "turbo-transport-belt", "position": {"x": 71.5, "y": -280.5}, "direction": 8},
-      {"entity_number": 3, "name": "turbo-transport-belt", "position": {"x": 71.5, "y": -279.5}, "direction": 4},
-      {"entity_number": 4, "name": "turbo-transport-belt", "position": {"x": 71.5, "y": -277.5}, "direction": 8},
-      {"entity_number": 5, "name": "turbo-transport-belt", "position": {"x": 71.5, "y": -276.5}, "direction": 8},
-      {"entity_number": 6, "name": "turbo-splitter", "position": {"x": 72, "y": -282.5}, "direction": 8},
-      {"entity_number": 7, "name": "turbo-splitter", "position": {"x": 72, "y": -275.5}, "direction": 8},
       {
-        "entity_number": 8,
-        "name": "turbo-underground-belt",
-        "position": {"x": 72.5, "y": -280.5},
-        "direction": 8,
-        "type": "input"
+        "name": "turbo-splitter",
+        "positions": [[72, -282.5], [72, -275.5], [73, -281.5], [73, -278.5], [74, -282.5], [74, -275.5]],
+        "direction": 8
       },
-      {"entity_number": 9, "name": "turbo-transport-belt", "position": {"x": 72.5, "y": -279.5}, "direction": 8},
-      {"entity_number": 10, "name": "turbo-transport-belt", "position": {"x": 72.5, "y": -277.5}, "direction": 12},
       {
-        "entity_number": 11,
-        "name": "turbo-underground-belt",
-        "position": {"x": 72.5, "y": -276.5},
-        "direction": 8,
-        "type": "output"
+        "name": "turbo-transport-belt",
+        "entities":
+        [
+          {
+            "positions":
+            [
+              [71.5, -281.5],
+              [71.5, -280.5],
+              [71.5, -277.5],
+              [71.5, -276.5],
+              [72.5, -279.5],
+              [73.5, -279.5],
+              [74.5, -281.5],
+              [74.5, -280.5],
+              [74.5, -277.5],
+              [74.5, -276.5]
+            ],
+            "direction": 8
+          },
+          {"positions": [[71.5, -279.5], [73.5, -277.5]], "direction": 4},
+          {"positions": [[72.5, -277.5], [74.5, -279.5]], "direction": 12}
+        ]
       },
-      {"entity_number": 12, "name": "turbo-splitter", "position": {"x": 73, "y": -281.5}, "direction": 8},
-      {"entity_number": 13, "name": "turbo-splitter", "position": {"x": 73, "y": -278.5}, "direction": 8},
       {
-        "entity_number": 14,
         "name": "turbo-underground-belt",
-        "position": {"x": 73.5, "y": -280.5},
-        "direction": 8,
-        "type": "input"
-      },
-      {"entity_number": 15, "name": "turbo-transport-belt", "position": {"x": 73.5, "y": -279.5}, "direction": 8},
-      {"entity_number": 16, "name": "turbo-transport-belt", "position": {"x": 73.5, "y": -277.5}, "direction": 4},
-      {
-        "entity_number": 17,
-        "name": "turbo-underground-belt",
-        "position": {"x": 73.5, "y": -276.5},
-        "direction": 8,
-        "type": "output"
-      },
-      {"entity_number": 18, "name": "turbo-splitter", "position": {"x": 74, "y": -282.5}, "direction": 8},
-      {"entity_number": 19, "name": "turbo-splitter", "position": {"x": 74, "y": -275.5}, "direction": 8},
-      {"entity_number": 20, "name": "turbo-transport-belt", "position": {"x": 74.5, "y": -281.5}, "direction": 8},
-      {"entity_number": 21, "name": "turbo-transport-belt", "position": {"x": 74.5, "y": -280.5}, "direction": 8},
-      {"entity_number": 22, "name": "turbo-transport-belt", "position": {"x": 74.5, "y": -279.5}, "direction": 12},
-      {"entity_number": 23, "name": "turbo-transport-belt", "position": {"x": 74.5, "y": -277.5}, "direction": 8},
-      {"entity_number": 24, "name": "turbo-transport-belt", "position": {"x": 74.5, "y": -276.5}, "direction": 8}
+        "entities":
+        [
+          {"positions": [[72.5, -280.5], [73.5, -280.5]], "direction": 8, "type": "input"},
+          {"positions": [[72.5, -276.5], [73.5, -276.5]], "direction": 8, "type": "output"}
+        ]
+      }
     ],
     "item": "blueprint",
     "label": "4X4 balancer"

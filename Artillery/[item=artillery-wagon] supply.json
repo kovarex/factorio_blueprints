@@ -11,360 +11,120 @@
     "entities":
     [
       {
-        "entity_number": 1,
+        "name": "artillery-wagon",
+        "positions": [[-141, 14], [-141, 21], [-141, 27.99609375], [-141, 35]],
+        "enable_logistics_while_moving": false,
+        "orientation": 0.5,
+        "artillery_auto_targeting": true
+      },
+      {
+        "name": "bulk-inserter",
+        "positions":
+        [
+          [-142.5, 9.5],
+          [-142.5, {"from": 13.5, "to": 15.5}],
+          [-142.5, {"from": 20.5, "to": 22.5}],
+          [-142.5, {"from": 27.5, "to": 29.5}],
+          [-142.5, {"from": 34.5, "to": 36.5}],
+          [-142.5, 41.5]
+        ],
+        "direction": 12
+      },
+      {
+        "name": "locomotive",
+        "entities":
+        [
+          {
+            "position": [-141, 7],
+            "enable_logistics_while_moving": false,
+            "orientation": 0,
+            "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
+            "items":
+            [
+              {
+                "id": {"name": "nuclear-fuel"},
+                "items": {"in_inventory": [{"inventory": 1, "stack": 1}, {"inventory": 1, "stack": 2}]}
+              }
+            ]
+          },
+          {
+            "position": [-141, 41.99609375],
+            "enable_logistics_while_moving": false,
+            "orientation": 0.5,
+            "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
+            "items":
+            [
+              {
+                "id": {"name": "nuclear-fuel"},
+                "items": {"in_inventory": [{"inventory": 1, "stack": 1}, {"inventory": 1, "stack": 2}]}
+              }
+            ]
+          }
+        ]
+      },
+      {
         "name": "requester-chest",
-        "position": {"x": -143.5, "y": 9.5},
-        "request_filters":
-        {
-          "sections":
-          [
+        "entities":
+        [
+          {
+            "positions": [[-143.5, 9.5], [-143.5, 41.5]],
+            "request_filters":
             {
-              "index": 1,
-              "filters":
+              "sections":
               [
                 {
                   "index": 1,
-                  "name": "nuclear-fuel",
-                  "quality": "normal",
-                  "comparator": "=",
-                  "count": 3,
-                  "import_from": "nauvis"
+                  "filters":
+                  [
+                    {
+                      "index": 1,
+                      "name": "nuclear-fuel",
+                      "quality": "normal",
+                      "comparator": "=",
+                      "count": 3,
+                      "import_from": "nauvis"
+                    }
+                  ]
                 }
               ]
             }
-          ]
-        }
-      },
-      {
-        "entity_number": 2,
-        "name": "requester-chest",
-        "position": {"x": -143.5, "y": 13.5},
-        "request_filters":
-        {
-          "sections":
-          [
+          },
+          {
+            "positions":
+            [
+              [-143.5, {"from": 13.5, "to": 15.5}],
+              [-143.5, {"from": 20.5, "to": 22.5}],
+              [-143.5, {"from": 27.5, "to": 29.5}],
+              [-143.5, {"from": 34.5, "to": 36.5}]
+            ],
+            "request_filters":
             {
-              "index": 1,
-              "filters":
+              "sections":
               [
                 {
                   "index": 1,
-                  "name": "artillery-shell",
-                  "quality": "normal",
-                  "comparator": "=",
-                  "count": 40,
-                  "import_from": "nauvis"
+                  "filters":
+                  [
+                    {
+                      "index": 1,
+                      "name": "artillery-shell",
+                      "quality": "normal",
+                      "comparator": "=",
+                      "count": 40,
+                      "import_from": "nauvis"
+                    }
+                  ]
                 }
               ]
             }
-          ]
-        }
+          }
+        ]
       },
+      {"name": "straight-rail", "positions": [[-141, {"from": 7, "to": 45, "step": 2}]]},
+      {"name": "substation", "position": [-143, 43]},
       {
-        "entity_number": 3,
-        "name": "requester-chest",
-        "position": {"x": -143.5, "y": 14.5},
-        "request_filters":
-        {
-          "sections":
-          [
-            {
-              "index": 1,
-              "filters":
-              [
-                {
-                  "index": 1,
-                  "name": "artillery-shell",
-                  "quality": "normal",
-                  "comparator": "=",
-                  "count": 40,
-                  "import_from": "nauvis"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {
-        "entity_number": 4,
-        "name": "requester-chest",
-        "position": {"x": -143.5, "y": 15.5},
-        "request_filters":
-        {
-          "sections":
-          [
-            {
-              "index": 1,
-              "filters":
-              [
-                {
-                  "index": 1,
-                  "name": "artillery-shell",
-                  "quality": "normal",
-                  "comparator": "=",
-                  "count": 40,
-                  "import_from": "nauvis"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {
-        "entity_number": 5,
-        "name": "requester-chest",
-        "position": {"x": -143.5, "y": 20.5},
-        "request_filters":
-        {
-          "sections":
-          [
-            {
-              "index": 1,
-              "filters":
-              [
-                {
-                  "index": 1,
-                  "name": "artillery-shell",
-                  "quality": "normal",
-                  "comparator": "=",
-                  "count": 40,
-                  "import_from": "nauvis"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {
-        "entity_number": 6,
-        "name": "requester-chest",
-        "position": {"x": -143.5, "y": 21.5},
-        "request_filters":
-        {
-          "sections":
-          [
-            {
-              "index": 1,
-              "filters":
-              [
-                {
-                  "index": 1,
-                  "name": "artillery-shell",
-                  "quality": "normal",
-                  "comparator": "=",
-                  "count": 40,
-                  "import_from": "nauvis"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {
-        "entity_number": 7,
-        "name": "requester-chest",
-        "position": {"x": -143.5, "y": 22.5},
-        "request_filters":
-        {
-          "sections":
-          [
-            {
-              "index": 1,
-              "filters":
-              [
-                {
-                  "index": 1,
-                  "name": "artillery-shell",
-                  "quality": "normal",
-                  "comparator": "=",
-                  "count": 40,
-                  "import_from": "nauvis"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {
-        "entity_number": 8,
-        "name": "requester-chest",
-        "position": {"x": -143.5, "y": 27.5},
-        "request_filters":
-        {
-          "sections":
-          [
-            {
-              "index": 1,
-              "filters":
-              [
-                {
-                  "index": 1,
-                  "name": "artillery-shell",
-                  "quality": "normal",
-                  "comparator": "=",
-                  "count": 40,
-                  "import_from": "nauvis"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {
-        "entity_number": 9,
-        "name": "requester-chest",
-        "position": {"x": -143.5, "y": 28.5},
-        "request_filters":
-        {
-          "sections":
-          [
-            {
-              "index": 1,
-              "filters":
-              [
-                {
-                  "index": 1,
-                  "name": "artillery-shell",
-                  "quality": "normal",
-                  "comparator": "=",
-                  "count": 40,
-                  "import_from": "nauvis"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {
-        "entity_number": 10,
-        "name": "requester-chest",
-        "position": {"x": -143.5, "y": 29.5},
-        "request_filters":
-        {
-          "sections":
-          [
-            {
-              "index": 1,
-              "filters":
-              [
-                {
-                  "index": 1,
-                  "name": "artillery-shell",
-                  "quality": "normal",
-                  "comparator": "=",
-                  "count": 40,
-                  "import_from": "nauvis"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {
-        "entity_number": 11,
-        "name": "requester-chest",
-        "position": {"x": -143.5, "y": 34.5},
-        "request_filters":
-        {
-          "sections":
-          [
-            {
-              "index": 1,
-              "filters":
-              [
-                {
-                  "index": 1,
-                  "name": "artillery-shell",
-                  "quality": "normal",
-                  "comparator": "=",
-                  "count": 40,
-                  "import_from": "nauvis"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {
-        "entity_number": 12,
-        "name": "requester-chest",
-        "position": {"x": -143.5, "y": 35.5},
-        "request_filters":
-        {
-          "sections":
-          [
-            {
-              "index": 1,
-              "filters":
-              [
-                {
-                  "index": 1,
-                  "name": "artillery-shell",
-                  "quality": "normal",
-                  "comparator": "=",
-                  "count": 40,
-                  "import_from": "nauvis"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {
-        "entity_number": 13,
-        "name": "requester-chest",
-        "position": {"x": -143.5, "y": 36.5},
-        "request_filters":
-        {
-          "sections":
-          [
-            {
-              "index": 1,
-              "filters":
-              [
-                {
-                  "index": 1,
-                  "name": "artillery-shell",
-                  "quality": "normal",
-                  "comparator": "=",
-                  "count": 40,
-                  "import_from": "nauvis"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {
-        "entity_number": 14,
-        "name": "requester-chest",
-        "position": {"x": -143.5, "y": 41.5},
-        "request_filters":
-        {
-          "sections":
-          [
-            {
-              "index": 1,
-              "filters":
-              [
-                {
-                  "index": 1,
-                  "name": "nuclear-fuel",
-                  "quality": "normal",
-                  "comparator": "=",
-                  "count": 3,
-                  "import_from": "nauvis"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      {"entity_number": 15, "name": "substation", "position": {"x": -143, "y": 43}},
-      {
-        "entity_number": 16,
         "name": "train-stop",
-        "position": {"x": -143, "y": 45},
+        "position": [-143, 45],
         "direction": 8,
         "control_behavior":
         {
@@ -374,108 +134,12 @@
         },
         "station": "[item=artillery-wagon] resupply",
         "manual_trains_limit": 2
-      },
-      {"entity_number": 17, "name": "bulk-inserter", "position": {"x": -142.5, "y": 9.5}, "direction": 12},
-      {"entity_number": 18, "name": "bulk-inserter", "position": {"x": -142.5, "y": 13.5}, "direction": 12},
-      {"entity_number": 19, "name": "bulk-inserter", "position": {"x": -142.5, "y": 14.5}, "direction": 12},
-      {"entity_number": 20, "name": "bulk-inserter", "position": {"x": -142.5, "y": 15.5}, "direction": 12},
-      {"entity_number": 21, "name": "bulk-inserter", "position": {"x": -142.5, "y": 20.5}, "direction": 12},
-      {"entity_number": 22, "name": "bulk-inserter", "position": {"x": -142.5, "y": 21.5}, "direction": 12},
-      {"entity_number": 23, "name": "bulk-inserter", "position": {"x": -142.5, "y": 22.5}, "direction": 12},
-      {"entity_number": 24, "name": "bulk-inserter", "position": {"x": -142.5, "y": 27.5}, "direction": 12},
-      {"entity_number": 25, "name": "bulk-inserter", "position": {"x": -142.5, "y": 28.5}, "direction": 12},
-      {"entity_number": 26, "name": "bulk-inserter", "position": {"x": -142.5, "y": 29.5}, "direction": 12},
-      {"entity_number": 27, "name": "bulk-inserter", "position": {"x": -142.5, "y": 34.5}, "direction": 12},
-      {"entity_number": 28, "name": "bulk-inserter", "position": {"x": -142.5, "y": 35.5}, "direction": 12},
-      {"entity_number": 29, "name": "bulk-inserter", "position": {"x": -142.5, "y": 36.5}, "direction": 12},
-      {"entity_number": 30, "name": "bulk-inserter", "position": {"x": -142.5, "y": 41.5}, "direction": 12},
-      {
-        "entity_number": 31,
-        "name": "locomotive",
-        "position": {"x": -141, "y": 7},
-        "enable_logistics_while_moving": false,
-        "orientation": 0,
-        "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
-        "items":
-        [
-          {
-            "id": {"name": "nuclear-fuel"},
-            "items": {"in_inventory": [{"inventory": 1, "stack": 1}, {"inventory": 1, "stack": 2}]}
-          }
-        ]
-      },
-      {"entity_number": 32, "name": "straight-rail", "position": {"x": -141, "y": 7}},
-      {"entity_number": 33, "name": "straight-rail", "position": {"x": -141, "y": 9}},
-      {"entity_number": 34, "name": "straight-rail", "position": {"x": -141, "y": 11}},
-      {"entity_number": 35, "name": "straight-rail", "position": {"x": -141, "y": 13}},
-      {
-        "entity_number": 36,
-        "name": "artillery-wagon",
-        "position": {"x": -141, "y": 14},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.5,
-        "artillery_auto_targeting": true
-      },
-      {"entity_number": 37, "name": "straight-rail", "position": {"x": -141, "y": 15}},
-      {"entity_number": 38, "name": "straight-rail", "position": {"x": -141, "y": 17}},
-      {"entity_number": 39, "name": "straight-rail", "position": {"x": -141, "y": 19}},
-      {
-        "entity_number": 40,
-        "name": "artillery-wagon",
-        "position": {"x": -141, "y": 21},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.5,
-        "artillery_auto_targeting": true
-      },
-      {"entity_number": 41, "name": "straight-rail", "position": {"x": -141, "y": 21}},
-      {"entity_number": 42, "name": "straight-rail", "position": {"x": -141, "y": 23}},
-      {"entity_number": 43, "name": "straight-rail", "position": {"x": -141, "y": 25}},
-      {"entity_number": 44, "name": "straight-rail", "position": {"x": -141, "y": 27}},
-      {
-        "entity_number": 45,
-        "name": "artillery-wagon",
-        "position": {"x": -141, "y": 27.99609375},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.5,
-        "artillery_auto_targeting": true
-      },
-      {"entity_number": 46, "name": "straight-rail", "position": {"x": -141, "y": 29}},
-      {"entity_number": 47, "name": "straight-rail", "position": {"x": -141, "y": 31}},
-      {"entity_number": 48, "name": "straight-rail", "position": {"x": -141, "y": 33}},
-      {
-        "entity_number": 49,
-        "name": "artillery-wagon",
-        "position": {"x": -141, "y": 35},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.5,
-        "artillery_auto_targeting": true
-      },
-      {"entity_number": 50, "name": "straight-rail", "position": {"x": -141, "y": 35}},
-      {"entity_number": 51, "name": "straight-rail", "position": {"x": -141, "y": 37}},
-      {"entity_number": 52, "name": "straight-rail", "position": {"x": -141, "y": 39}},
-      {"entity_number": 53, "name": "straight-rail", "position": {"x": -141, "y": 41}},
-      {
-        "entity_number": 54,
-        "name": "locomotive",
-        "position": {"x": -141, "y": 41.99609375},
-        "enable_logistics_while_moving": false,
-        "orientation": 0.5,
-        "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
-        "items":
-        [
-          {
-            "id": {"name": "nuclear-fuel"},
-            "items": {"in_inventory": [{"inventory": 1, "stack": 1}, {"inventory": 1, "stack": 2}]}
-          }
-        ]
-      },
-      {"entity_number": 55, "name": "straight-rail", "position": {"x": -141, "y": 43}},
-      {"entity_number": 56, "name": "straight-rail", "position": {"x": -141, "y": 45}}
+      }
     ],
     "schedules":
     [
       {
-        "locomotives": [31, 54],
+        "locomotives": [[-141, 7], [-141, 41.99609375]],
         "schedule":
         {
           "records":
@@ -495,12 +159,12 @@
     ],
     "stock_connections":
     [
-      {"stock": 31, "back": 36},
-      {"stock": 36, "front": 40, "back": 31},
-      {"stock": 40, "front": 45, "back": 36},
-      {"stock": 45, "front": 49, "back": 40},
-      {"stock": 49, "front": 54, "back": 45},
-      {"stock": 54, "back": 49}
+      {"stock": [-141, 7], "back": [-141, 14]},
+      {"stock": [-141, 14], "front": [-141, 21], "back": [-141, 7]},
+      {"stock": [-141, 21], "front": [-141, 27.99609375], "back": [-141, 14]},
+      {"stock": [-141, 27.99609375], "front": [-141, 35], "back": [-141, 21]},
+      {"stock": [-141, 35], "front": [-141, 41.99609375], "back": [-141, 27.99609375]},
+      {"stock": [-141, 41.99609375], "back": [-141, 35]}
     ],
     "item": "blueprint",
     "label": "[item=artillery-wagon] supply"

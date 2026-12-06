@@ -12,37 +12,43 @@
     ],
     "entities":
     [
-      {"entity_number": 1, "name": "rail-support", "position": {"x": 0, "y": 13}, "direction": 4},
-      {"entity_number": 2, "name": "rail-support", "position": {"x": 0, "y": 19}, "direction": 4},
+      {"name": "big-electric-pole", "position": [16, 16]},
       {
-        "entity_number": 3,
-        "name": "rail-signal",
-        "position": {"x": 0.5, "y": 11.5},
-        "direction": 4,
-        "rail_layer": "elevated"
+        "name": "elevated-curved-rail-a",
+        "entities": [{"positions": [[2, 19], [4, 13]], "direction": 6}, {"positions": [[13, 30], [19, 30]]}]
       },
-      {"entity_number": 4, "name": "elevated-straight-rail", "position": {"x": 1, "y": 13}, "direction": 4},
-      {"entity_number": 5, "name": "elevated-curved-rail-a", "position": {"x": 2, "y": 19}, "direction": 6},
-      {"entity_number": 6, "name": "elevated-curved-rail-a", "position": {"x": 4, "y": 13}, "direction": 6},
-      {"entity_number": 7, "name": "elevated-curved-rail-b", "position": {"x": 7, "y": 21}, "direction": 6},
-      {"entity_number": 8, "name": "elevated-curved-rail-b", "position": {"x": 9, "y": 15}, "direction": 6},
-      {"entity_number": 9, "name": "rail-support", "position": {"x": 11, "y": 17}, "direction": 6},
-      {"entity_number": 10, "name": "elevated-curved-rail-b", "position": {"x": 11, "y": 25}},
-      {"entity_number": 11, "name": "rail-signal", "position": {"x": 11.5, "y": 31.5}, "rail_layer": "elevated"},
-      {"entity_number": 12, "name": "elevated-straight-rail", "position": {"x": 12, "y": 18}, "direction": 6},
-      {"entity_number": 13, "name": "elevated-curved-rail-a", "position": {"x": 13, "y": 30}},
-      {"entity_number": 14, "name": "elevated-straight-rail", "position": {"x": 13, "y": 31}},
-      {"entity_number": 15, "name": "rail-support", "position": {"x": 13, "y": 32}},
-      {"entity_number": 16, "name": "small-lamp", "position": {"x": 14.5, "y": 15.5}},
-      {"entity_number": 17, "name": "small-lamp", "position": {"x": 14.5, "y": 16.5}},
-      {"entity_number": 18, "name": "elevated-curved-rail-b", "position": {"x": 15, "y": 21}},
-      {"entity_number": 19, "name": "big-electric-pole", "position": {"x": 16, "y": 16}},
-      {"entity_number": 20, "name": "elevated-half-diagonal-rail", "position": {"x": 17, "y": 25}},
-      {"entity_number": 21, "name": "small-lamp", "position": {"x": 17.5, "y": 15.5}},
-      {"entity_number": 22, "name": "small-lamp", "position": {"x": 17.5, "y": 16.5}},
-      {"entity_number": 23, "name": "elevated-curved-rail-a", "position": {"x": 19, "y": 30}},
-      {"entity_number": 24, "name": "elevated-straight-rail", "position": {"x": 19, "y": 31}},
-      {"entity_number": 25, "name": "rail-support", "position": {"x": 19, "y": 32}}
+      {
+        "name": "elevated-curved-rail-b",
+        "entities": [{"positions": [[7, 21], [9, 15]], "direction": 6}, {"positions": [[11, 25], [15, 21]]}]
+      },
+      {"name": "elevated-half-diagonal-rail", "position": [17, 25]},
+      {
+        "name": "elevated-straight-rail",
+        "entities":
+        [
+          {"position": [1, 13], "direction": 4},
+          {"position": [12, 18], "direction": 6},
+          {"positions": [[13, 31], [19, 31]]}
+        ]
+      },
+      {
+        "name": "rail-signal",
+        "entities":
+        [
+          {"position": [0.5, 11.5], "direction": 4, "rail_layer": "elevated"},
+          {"position": [11.5, 31.5], "rail_layer": "elevated"}
+        ]
+      },
+      {
+        "name": "rail-support",
+        "entities":
+        [
+          {"positions": [[0, 13], [0, 19]], "direction": 4},
+          {"position": [11, 17], "direction": 6},
+          {"positions": [[13, 32], [19, 32]]}
+        ]
+      },
+      {"name": "small-lamp", "positions": [[14.5, 15.5], [14.5, 16.5], [17.5, 15.5], [17.5, 16.5]]}
     ],
     "item": "blueprint"
   }
