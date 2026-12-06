@@ -195,7 +195,7 @@
               ]
             }
           ],
-          "group": "item trains",
+          "group": "Item trains",
           "interrupts":
           [
             {
@@ -352,7 +352,7 @@
               ]
             }
           ],
-          "group": "item trains",
+          "group": "Item trains",
           "interrupts":
           [
             {
@@ -1116,7 +1116,7 @@
                 ]
               }
             ],
-            "group": "item trains",
+            "group": "Item trains",
             "interrupts":
             [
               {
@@ -1278,7 +1278,7 @@
                 ]
               }
             ],
-            "group": "item trains",
+            "group": "Item trains",
             "interrupts":
             [
               {

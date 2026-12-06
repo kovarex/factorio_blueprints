@@ -39,7 +39,7 @@
         "schedule":
         {
           "records": [{"station": "Item Input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
-          "group": "item trains",
+          "group": "Item trains",
           "interrupts":
           [
             {
