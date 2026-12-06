@@ -1704,7 +1704,7 @@
             "records":
             [
               {
-                "station": "Input",
+                "station": "Item Input",
                 "wait_conditions":
                 [
                   {"type": "full", "compare_type": "and"},
@@ -1830,7 +1830,7 @@
             "records":
             [
               {
-                "station": "Input",
+                "station": "Item Input",
                 "wait_conditions":
                 [
                   {"type": "full", "compare_type": "and"},

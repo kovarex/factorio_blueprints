@@ -61,7 +61,7 @@
         "locomotives": [1, 6],
         "schedule":
         {
-          "records": [{"station": "Input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
+          "records": [{"station": "Item Input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
           "group": "item trains",
           "interrupts":
           [

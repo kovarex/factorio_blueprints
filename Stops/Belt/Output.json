@@ -620,7 +620,7 @@
         "name": "train-stop",
         "position": {"x": 109, "y": 19},
         "direction": 4,
-        "station": "Input",
+        "station": "Item Input",
         "color": {"r": 0, "g": 0.062745101749897003173828125, "b": 0.4235294163227081298828125, "a": 1},
         "manual_trains_limit": 2
       },
@@ -752,7 +752,7 @@
       {"stock": 208, "back": 174},
       {"stock": 47, "back": 40}
     ],
-    "wires": [[214, 5, 127, 5], [127, 5, 62, 5]],
+    "wires": [[62, 5, 127, 5], [127, 5, 214, 5]],
     "item": "blueprint",
     "label": "Output",
     "flipped_variant":
@@ -776,7 +776,7 @@
           "name": "train-stop",
           "position": {"x": -77, "y": 15},
           "direction": 12,
-          "station": "Input",
+          "station": "Item Input",
           "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
           "manual_trains_limit": 2
         },

@@ -778,7 +778,7 @@
         "name": "train-stop",
         "position": {"x": 109, "y": 19},
         "direction": 4,
-        "station": "Input",
+        "station": "Item Input",
         "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
         "manual_trains_limit": 2
       },
@@ -1013,7 +1013,7 @@
           "records":
           [
             {
-              "station": "Input",
+              "station": "Item Input",
               "wait_conditions":
               [
                 {"type": "full", "compare_type": "and"},
@@ -1170,7 +1170,7 @@
           "records":
           [
             {
-              "station": "Input",
+              "station": "Item Input",
               "wait_conditions":
               [
                 {"type": "full", "compare_type": "and"},
@@ -1336,7 +1336,7 @@
       {"stock": 23, "front": 19, "back": 28},
       {"stock": 19, "back": 23}
     ],
-    "wires": [[134, 5, 97, 5], [97, 5, 63, 5]],
+    "wires": [[63, 5, 97, 5], [97, 5, 134, 5]],
     "parameters":
     [
       {
@@ -1374,7 +1374,7 @@
           "name": "train-stop",
           "position": {"x": -77, "y": 15},
           "direction": 12,
-          "station": "Input",
+          "station": "Item Input",
           "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
           "manual_trains_limit": 2
         },
