@@ -76,6 +76,7 @@
       {"entity_number": 66, "name": "straight-rail", "position": {"x": 31, "y": 19}, "direction": 4},
       {"entity_number": 67, "name": "rail-signal", "position": {"x": 31.5, "y": 20.5}, "direction": 12}
     ],
-    "item": "blueprint"
+    "item": "blueprint",
+    "label": "Flat T"
   }
 }

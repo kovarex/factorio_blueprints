@@ -1,0 +1,18 @@
+{
+  "index": 0,
+  "id": 23,
+  "blueprint_book":
+  {
+    "item": "blueprint-book",
+    "label": "Two wayl rail planner",
+    "icons":
+    [
+      {"signal": {"name": "rail"}, "index": 1},
+      {"signal": {"type": "virtual", "name": "right-arrow"}, "index": 2},
+      {"signal": {"type": "virtual", "name": "left-arrow"}, "index": 3},
+      {"signal": {"type": "virtual", "name": "down-arrow"}, "index": 4}
+    ],
+    "active_index": 0,
+    "use_as_path_planner": true
+  }
+}
