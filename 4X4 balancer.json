@@ -10,6 +10,7 @@
     ],
     "entities":
     [
+      {"name": "blueprint-clear-marker", "positions": [[71.5, -278.5], [74.5, -278.5]], "variation": 1},
       {
         "name": "turbo-splitter",
         "positions": [[72, -282.5], [72, -275.5], [73, -281.5], [73, -278.5], [74, -282.5], [74, -275.5]],
