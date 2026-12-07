@@ -444,7 +444,7 @@
         "schedule":
         {
           "records": [{"station": "Item Input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
-          "group": "Item train",
+          "group": "Item trains",
           "interrupts":
           [
             {
@@ -551,7 +551,7 @@
         "schedule":
         {
           "records": [{"station": "Item Input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
-          "group": "Item train",
+          "group": "Item trains",
           "interrupts":
           [
             {
@@ -839,7 +839,7 @@
           "schedule":
           {
             "records": [{"station": "Item Input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
-            "group": "Item train",
+            "group": "Item trains",
             "interrupts":
             [
               {
@@ -946,7 +946,7 @@
           "schedule":
           {
             "records": [{"station": "Item Input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
-            "group": "Item train",
+            "group": "Item trains",
             "interrupts":
             [
               {
