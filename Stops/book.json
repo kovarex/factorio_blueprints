@@ -5,7 +5,6 @@
   {
     "item": "blueprint-book",
     "label": "Stops",
-    "icons": [{"signal": {"name": "train-stop"}, "index": 1}],
-    "active_index": 0
+    "icons": [{"signal": {"name": "train-stop"}, "index": 1}]
   }
 }

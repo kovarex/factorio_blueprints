@@ -1,11 +1,5 @@
 {
   "index": 1,
   "id": 22,
-  "blueprint_book":
-  {
-    "item": "blueprint-book",
-    "label": "Rails",
-    "icons": [{"signal": {"name": "rail"}, "index": 1}],
-    "active_index": 0
-  }
+  "blueprint_book": {"item": "blueprint-book", "label": "Rails", "icons": [{"signal": {"name": "rail"}, "index": 1}]}
 }

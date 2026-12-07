@@ -11,7 +11,6 @@
       {"signal": {"name": "locomotive", "quality": "legendary"}, "index": 2},
       {"signal": {"name": "locomotive", "quality": "legendary"}, "index": 3},
       {"signal": {"name": "locomotive", "quality": "legendary"}, "index": 4}
-    ],
-    "active_index": 1
+    ]
   }
 }

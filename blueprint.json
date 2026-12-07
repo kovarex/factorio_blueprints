@@ -1,0 +1,23 @@
+{
+  "index": 17,
+  "id": 72,
+  "blueprint":
+  {
+    "icons": [{"signal": {"name": "gun-turret"}, "index": 1}],
+    "entities":
+    [
+      {
+        "name": "gun-turret",
+        "positions": [[{"from": 407, "to": 437, "step": 2}, {"from": -261, "to": -231, "step": 2}]],
+        "items":
+        [
+          {
+            "id": {"name": "piercing-rounds-magazine"},
+            "items": {"in_inventory": [{"inventory": 1, "stack": 0, "count": 10}]}
+          }
+        ]
+      }
+    ],
+    "item": "blueprint"
+  }
+}
