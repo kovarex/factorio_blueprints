@@ -11,6 +11,6 @@
       {"signal": {"type": "virtual", "name": "signal-R"}, "index": 2},
       {"signal": {"type": "fluid", "name": "water"}, "index": 3}
     ],
-    "active_index": 0
+    "active_index": 1
   }
 }
