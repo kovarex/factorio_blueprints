@@ -1,0 +1,25 @@
+{
+  "index": 18,
+  "id": 86,
+  "blueprint":
+  {
+    "icons": [{"signal": {"name": "beacon", "quality": "legendary"}, "index": 1}],
+    "entities":
+    [
+      {
+        "name": "beacon",
+        "quality": "legendary",
+        "position": [-167.5, -34.5],
+        "items":
+        [
+          {
+            "id": {"name": "speed-module-3", "quality": "legendary"},
+            "items": {"in_inventory": [{"inventory": 1, "stack": 0}, {"inventory": 1, "stack": 1}]}
+          }
+        ]
+      }
+    ],
+    "item": "blueprint",
+    "label": "beacon"
+  }
+}
