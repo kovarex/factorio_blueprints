@@ -144,7 +144,7 @@
         "name": "train-stop",
         "position": [109, 19],
         "direction": 4,
-        "station": "[item=parameter-0]",
+        "station": "Fluid Input",
         "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
         "manual_trains_limit": 2
       }
