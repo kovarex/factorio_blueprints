@@ -5,10 +5,6 @@
   {
     "item": "blueprint-book",
     "label": "Artillery and rockets",
-    "icons":
-    [
-      {"signal": {"name": "artillery-wagon"}, "index": 1},
-      {"signal": {"name": "rocket-turret", "quality": "legendary"}, "index": 2}
-    ]
+    "icons": [{"signal": {"name": "artillery-wagon"}, "index": 1}, {"signal": {"name": "rocket-turret"}, "index": 2}]
   }
 }

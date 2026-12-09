@@ -191,7 +191,6 @@
       },
       {
         "name": "rocket-turret",
-        "quality": "legendary",
         "positions":
         [
           [{"from": -60.5, "to": -51.5, "step": 3}, 5.5],
