@@ -5,6 +5,13 @@
   {
     "item": "blueprint-book",
     "label": "Single belt planner",
+    "icons":
+    [
+      {"signal": {"name": "turbo-transport-belt"}, "index": 1},
+      {"signal": {"type": "virtual", "name": "right-arrow"}, "index": 2},
+      {"signal": {"type": "virtual", "name": "left-arrow"}, "index": 3},
+      {"signal": {"type": "virtual", "name": "down-arrow"}, "index": 4}
+    ],
     "use_as_path_planner": true,
     "allow_overbuild": false
   }
