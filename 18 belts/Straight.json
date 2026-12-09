@@ -13,6 +13,7 @@
       {"position": {"x": 1197, "y": 2251}, "direction": 4, "flow": "in"},
       {"position": {"x": 1196, "y": 2251}, "direction": 12, "flow": "out"}
     ],
-    "item": "blueprint"
+    "item": "blueprint",
+    "label": "Straight"
   }
 }

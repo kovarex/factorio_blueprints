@@ -9,7 +9,8 @@
     [
       {"signal": {"type": "virtual", "name": "signal-1"}, "index": 1},
       {"signal": {"type": "virtual", "name": "signal-8"}, "index": 2},
-      {"signal": {"name": "turbo-transport-belt"}, "index": 3}
+      {"signal": {"name": "turbo-transport-belt"}, "index": 3},
+      {"signal": {"type": "virtual", "name": "right-arrow"}, "index": 4}
     ],
     "use_as_path_planner": true
   }

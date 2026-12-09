@@ -63,9 +63,11 @@
     ],
     "connectors":
     [
-      {"position": {"x": 1207, "y": 2223}, "direction": 4, "flow": "in"},
-      {"position": {"x": 1197, "y": 2213}, "direction": 0, "flow": "out"}
+      {"position": {"x": 1207, "y": 2222}, "direction": 4, "flow": "in"},
+      {"position": {"x": 1198, "y": 2213}, "direction": 0, "flow": "out"}
     ],
-    "item": "blueprint"
+    "path_cost": 10,
+    "item": "blueprint",
+    "label": "Corner"
   }
 }

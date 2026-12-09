@@ -8,7 +8,9 @@
     "icons":
     [
       {"signal": {"type": "virtual", "name": "signal-4"}, "index": 1},
-      {"signal": {"name": "turbo-transport-belt"}, "index": 2}
+      {"signal": {"name": "turbo-transport-belt"}, "index": 2},
+      {"signal": {"type": "virtual", "name": "left-arrow"}, "index": 3},
+      {"signal": {"type": "virtual", "name": "down-arrow"}, "index": 4}
     ],
     "use_as_path_planner": true,
     "allow_overbuild": false
