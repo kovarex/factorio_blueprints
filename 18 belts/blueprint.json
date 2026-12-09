@@ -1,0 +1,18 @@
+{
+  "index": 0,
+  "id": 95,
+  "blueprint":
+  {
+    "icons": [{"signal": {"name": "turbo-transport-belt"}, "index": 1}],
+    "entities":
+    [
+      {"name": "turbo-transport-belt", "positions": [[1196.5, {"from": 2242.5, "to": 2259.5}]], "direction": 12}
+    ],
+    "connectors":
+    [
+      {"position": {"x": 1197, "y": 2251}, "direction": 4, "flow": "in"},
+      {"position": {"x": 1196, "y": 2251}, "direction": 12, "flow": "out"}
+    ],
+    "item": "blueprint"
+  }
+}
