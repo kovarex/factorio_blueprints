@@ -1,0 +1,16 @@
+{
+  "index": 14,
+  "id": 82,
+  "blueprint_book":
+  {
+    "item": "blueprint-book",
+    "label": "6 belts planner",
+    "icons":
+    [
+      {"signal": {"type": "virtual", "name": "signal-6"}, "index": 1},
+      {"signal": {"name": "turbo-transport-belt"}, "index": 2}
+    ],
+    "use_as_path_planner": true,
+    "allow_overbuild": false
+  }
+}
