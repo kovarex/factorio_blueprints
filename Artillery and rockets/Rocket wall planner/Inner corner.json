@@ -21,6 +21,7 @@
     ],
     "connectors": [{"position": {"x": 32, "y": 0.5}, "direction": 4}, {"position": {"x": 31, "y": 0}, "direction": 0}],
     "path_cost": 64,
-    "item": "blueprint"
+    "item": "blueprint",
+    "label": "Inner corner"
   }
 }

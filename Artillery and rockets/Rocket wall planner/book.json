@@ -1,0 +1,17 @@
+{
+  "index": 0,
+  "id": 63,
+  "blueprint_book":
+  {
+    "item": "blueprint-book",
+    "label": "Rocket wall planner",
+    "icons":
+    [
+      {"signal": {"name": "rocket-turret"}, "index": 1},
+      {"signal": {"name": "stone-wall"}, "index": 2},
+      {"signal": {"type": "virtual", "name": "left-arrow"}, "index": 3},
+      {"signal": {"type": "virtual", "name": "down-arrow"}, "index": 4}
+    ],
+    "use_as_path_planner": true
+  }
+}

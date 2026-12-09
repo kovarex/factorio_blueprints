@@ -308,6 +308,7 @@
       [[23, 55], 5, [23, 73], 5]
     ],
     "connectors": [{"position": {"x": 31, "y": 96}, "direction": 8}, {"position": {"x": -64, "y": 1}, "direction": 12}],
-    "item": "blueprint"
+    "item": "blueprint",
+    "label": "Corner with rail"
   }
 }

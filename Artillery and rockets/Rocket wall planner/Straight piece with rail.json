@@ -94,6 +94,7 @@
     ],
     "wires": [[[9, 9], 5, [16, 16], 5], [[16, 16], 5, [23, 9], 5]],
     "connectors": [{"position": {"x": 0, "y": 1}, "direction": 12}, {"position": {"x": 32, "y": 1}, "direction": 4}],
-    "item": "blueprint"
+    "item": "blueprint",
+    "label": "Straight piece with rail"
   }
 }
