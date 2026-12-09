@@ -156,7 +156,7 @@
         "schedule":
         {
           "records": [{"station": "Fluid input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
-          "group": "Fluid train",
+          "group": "Fluid trains",
           "interrupts":
           [
             {
@@ -263,7 +263,7 @@
         "schedule":
         {
           "records": [{"station": "Fluid input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
-          "group": "Fluid train",
+          "group": "Fluid trains",
           "interrupts":
           [
             {
@@ -538,7 +538,7 @@
           "schedule":
           {
             "records": [{"station": "Fluid input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
-            "group": "Fluid train",
+            "group": "Fluid trains",
             "interrupts":
             [
               {
