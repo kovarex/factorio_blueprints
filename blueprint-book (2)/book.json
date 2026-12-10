@@ -1,5 +1,5 @@
 {
   "index": 20,
   "id": 101,
-  "blueprint_book": {"item": "blueprint-book"}
+  "blueprint_book": {"item": "blueprint-book", "allow_overbuild": false}
 }

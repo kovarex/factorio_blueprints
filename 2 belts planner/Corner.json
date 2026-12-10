@@ -1,0 +1,26 @@
+{
+  "index": 1,
+  "id": 109,
+  "blueprint":
+  {
+    "icons": [{"signal": {"name": "turbo-transport-belt"}, "index": 1}],
+    "entities":
+    [
+      {
+        "name": "turbo-transport-belt",
+        "entities":
+        [
+          {"positions": [[-10.5, -235.5], [-10.5, -234.5], [-9.5, -235.5]]},
+          {"position": [-9.5, -234.5], "direction": 12}
+        ]
+      }
+    ],
+    "connectors":
+    [
+      {"position": {"x": -9, "y": -235}, "direction": 4, "flow": "in"},
+      {"position": {"x": -10, "y": -236}, "direction": 0, "flow": "out"}
+    ],
+    "item": "blueprint",
+    "label": "Corner"
+  }
+}
