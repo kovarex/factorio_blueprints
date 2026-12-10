@@ -1,0 +1,16 @@
+{
+  "index": 24,
+  "id": 112,
+  "blueprint_book":
+  {
+    "item": "blueprint-book",
+    "label": "The big wall",
+    "icons":
+    [
+      {"signal": {"name": "stone-wall"}, "index": 1},
+      {"signal": {"name": "stone-wall"}, "index": 2},
+      {"signal": {"name": "artillery-turret"}, "index": 3},
+      {"signal": {"name": "artillery-turret"}, "index": 4}
+    ]
+  }
+}
