@@ -13,7 +13,7 @@
       {
         "name": "cargo-wagon",
         "quality": "legendary",
-        "positions": [[115, {"from": -104.125, "to": -83.125, "step": 7}]],
+        "positions": [[1, {"from": 10.875, "to": 31.875, "step": 7}]],
         "enable_logistics_while_moving": false,
         "orientation": 0,
         "inventory": null
@@ -24,13 +24,13 @@
         "entities":
         [
           {
-            "position": [115, -111.125],
+            "position": [1, 3.875],
             "enable_logistics_while_moving": false,
             "orientation": 0,
             "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
           },
           {
-            "position": [115, -76.125],
+            "position": [1, 38.875],
             "enable_logistics_while_moving": false,
             "orientation": 0.5,
             "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
@@ -41,7 +41,7 @@
     "schedules":
     [
       {
-        "locomotives": [[115, -111.125], [115, -76.125]],
+        "locomotives": [[1, 3.875], [1, 38.875]],
         "schedule":
         {
           "records":
@@ -176,12 +176,12 @@
     ],
     "stock_connections":
     [
-      {"stock": [115, -111.125], "back": [115, -104.125]},
-      {"stock": [115, -104.125], "front": [115, -111.125], "back": [115, -97.125]},
-      {"stock": [115, -97.125], "front": [115, -104.125], "back": [115, -90.125]},
-      {"stock": [115, -90.125], "front": [115, -97.125], "back": [115, -83.125]},
-      {"stock": [115, -83.125], "front": [115, -90.125], "back": [115, -76.125]},
-      {"stock": [115, -76.125], "back": [115, -83.125]}
+      {"stock": [1, 3.875], "back": [1, 10.875]},
+      {"stock": [1, 10.875], "front": [1, 3.875], "back": [1, 17.875]},
+      {"stock": [1, 17.875], "front": [1, 10.875], "back": [1, 24.875]},
+      {"stock": [1, 24.875], "front": [1, 17.875], "back": [1, 31.875]},
+      {"stock": [1, 31.875], "front": [1, 24.875], "back": [1, 38.875]},
+      {"stock": [1, 38.875], "back": [1, 31.875]}
     ],
     "item": "blueprint",
     "label": "Item train"

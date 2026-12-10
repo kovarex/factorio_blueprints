@@ -8,14 +8,10 @@
     [
       {
         "name": "pipe-to-ground",
-        "entities": [{"position": [1601.5, 2110.5], "direction": 12}, {"position": [1602.5, 2110.5], "direction": 4}]
+        "entities": [{"position": [0.5, 0.5], "direction": 12}, {"position": [1.5, 0.5], "direction": 4}]
       }
     ],
-    "connectors":
-    [
-      {"position": {"x": 1601, "y": 2110.5}, "direction": 12},
-      {"position": {"x": 1603, "y": 2110.5}, "direction": 4}
-    ],
+    "connectors": [{"position": {"x": 0, "y": 0.5}, "direction": 12}, {"position": {"x": 2, "y": 0.5}, "direction": 4}],
     "variable_length": true,
     "gap_tile_cost": -10,
     "item": "blueprint",

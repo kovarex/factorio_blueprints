@@ -4,11 +4,11 @@
   "blueprint":
   {
     "icons": [{"signal": {"name": "turbo-transport-belt"}, "index": 1}],
-    "entities": [{"name": "turbo-transport-belt", "positions": [[-4.5, -235.5], [-4.5, -234.5]], "direction": 12}],
+    "entities": [{"name": "turbo-transport-belt", "positions": [[0.5, 0.5], [0.5, 1.5]], "direction": 12}],
     "connectors":
     [
-      {"position": {"x": -4, "y": -235}, "direction": 4, "flow": "in"},
-      {"position": {"x": -5, "y": -235}, "direction": 12, "flow": "out"}
+      {"position": {"x": 1, "y": 1}, "direction": 4, "flow": "in"},
+      {"position": {"x": 0, "y": 1}, "direction": 12, "flow": "out"}
     ],
     "item": "blueprint",
     "label": "Straight"

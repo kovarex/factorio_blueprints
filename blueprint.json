@@ -8,7 +8,7 @@
     [
       {
         "name": "gun-turret",
-        "positions": [[{"from": 407, "to": 437, "step": 2}, {"from": -261, "to": -231, "step": 2}]],
+        "positions": [[{"from": 1, "to": 31, "step": 2}, {"from": 1, "to": 31, "step": 2}]],
         "items":
         [
           {

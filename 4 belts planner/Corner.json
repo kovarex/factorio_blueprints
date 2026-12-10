@@ -13,24 +13,21 @@
           {
             "positions":
             [
-              [{"from": -12.5, "to": -9.5}, -235.5],
-              [{"from": -12.5, "to": -10.5}, -234.5],
-              [-12.5, -233.5],
-              [-12.5, -232.5],
-              [-11.5, -233.5]
+              [{"from": 0.5, "to": 3.5}, 0.5],
+              [{"from": 0.5, "to": 2.5}, 1.5],
+              [0.5, 2.5],
+              [0.5, 3.5],
+              [1.5, 2.5]
             ]
           },
-          {
-            "positions": [[{"from": -11.5, "to": -9.5}, -232.5], [-10.5, -233.5], [-9.5, -234.5], [-9.5, -233.5]],
-            "direction": 12
-          }
+          {"positions": [[{"from": 1.5, "to": 3.5}, 3.5], [2.5, 2.5], [3.5, 1.5], [3.5, 2.5]], "direction": 12}
         ]
       }
     ],
     "connectors":
     [
-      {"position": {"x": -9, "y": -234}, "direction": 4, "flow": "in"},
-      {"position": {"x": -11, "y": -236}, "direction": 0, "flow": "out"}
+      {"position": {"x": 4, "y": 2}, "direction": 4, "flow": "in"},
+      {"position": {"x": 2, "y": 0}, "direction": 0, "flow": "out"}
     ],
     "item": "blueprint",
     "label": "Corner"

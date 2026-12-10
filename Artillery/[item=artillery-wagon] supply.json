@@ -12,7 +12,7 @@
     [
       {
         "name": "artillery-wagon",
-        "positions": [[-141, 14], [-141, 21], [-141, 27.99609375], [-141, 35]],
+        "positions": [[3, 14], [3, 21], [3, 27.99609375], [3, 35]],
         "enable_logistics_while_moving": false,
         "orientation": 0.5,
         "artillery_auto_targeting": true
@@ -22,12 +22,12 @@
         "quality": "legendary",
         "positions":
         [
-          [-142.5, 9.5],
-          [-142.5, {"from": 13.5, "to": 15.5}],
-          [-142.5, {"from": 20.5, "to": 22.5}],
-          [-142.5, {"from": 27.5, "to": 29.5}],
-          [-142.5, {"from": 34.5, "to": 36.5}],
-          [-142.5, 41.5]
+          [1.5, 9.5],
+          [1.5, {"from": 13.5, "to": 15.5}],
+          [1.5, {"from": 20.5, "to": 22.5}],
+          [1.5, {"from": 27.5, "to": 29.5}],
+          [1.5, {"from": 34.5, "to": 36.5}],
+          [1.5, 41.5]
         ],
         "direction": 12
       },
@@ -37,7 +37,7 @@
         "entities":
         [
           {
-            "position": [-141, 7],
+            "position": [3, 7],
             "enable_logistics_while_moving": false,
             "orientation": 0,
             "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
@@ -50,7 +50,7 @@
             ]
           },
           {
-            "position": [-141, 41.99609375],
+            "position": [3, 41.99609375],
             "enable_logistics_while_moving": false,
             "orientation": 0.5,
             "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
@@ -69,7 +69,7 @@
         "entities":
         [
           {
-            "positions": [[-143.5, 9.5], [-143.5, 41.5]],
+            "positions": [[0.5, 9.5], [0.5, 41.5]],
             "request_filters":
             {
               "sections":
@@ -94,10 +94,10 @@
           {
             "positions":
             [
-              [-143.5, {"from": 13.5, "to": 15.5}],
-              [-143.5, {"from": 20.5, "to": 22.5}],
-              [-143.5, {"from": 27.5, "to": 29.5}],
-              [-143.5, {"from": 34.5, "to": 36.5}]
+              [0.5, {"from": 13.5, "to": 15.5}],
+              [0.5, {"from": 20.5, "to": 22.5}],
+              [0.5, {"from": 27.5, "to": 29.5}],
+              [0.5, {"from": 34.5, "to": 36.5}]
             ],
             "request_filters":
             {
@@ -122,11 +122,11 @@
           }
         ]
       },
-      {"name": "straight-rail", "positions": [[-141, {"from": 7, "to": 45, "step": 2}]]},
-      {"name": "substation", "quality": "legendary", "position": [-143, 43]},
+      {"name": "straight-rail", "positions": [[3, {"from": 7, "to": 45, "step": 2}]]},
+      {"name": "substation", "quality": "legendary", "position": [1, 43]},
       {
         "name": "train-stop",
-        "position": [-143, 45],
+        "position": [1, 45],
         "direction": 8,
         "control_behavior":
         {
@@ -141,7 +141,7 @@
     "schedules":
     [
       {
-        "locomotives": [[-141, 7], [-141, 41.99609375]],
+        "locomotives": [[3, 7], [3, 41.99609375]],
         "schedule":
         {
           "records":
@@ -161,12 +161,12 @@
     ],
     "stock_connections":
     [
-      {"stock": [-141, 7], "back": [-141, 14]},
-      {"stock": [-141, 14], "front": [-141, 21], "back": [-141, 7]},
-      {"stock": [-141, 21], "front": [-141, 27.99609375], "back": [-141, 14]},
-      {"stock": [-141, 27.99609375], "front": [-141, 35], "back": [-141, 21]},
-      {"stock": [-141, 35], "front": [-141, 41.99609375], "back": [-141, 27.99609375]},
-      {"stock": [-141, 41.99609375], "back": [-141, 35]}
+      {"stock": [3, 7], "back": [3, 14]},
+      {"stock": [3, 14], "front": [3, 21], "back": [3, 7]},
+      {"stock": [3, 21], "front": [3, 27.99609375], "back": [3, 14]},
+      {"stock": [3, 27.99609375], "front": [3, 35], "back": [3, 21]},
+      {"stock": [3, 35], "front": [3, 41.99609375], "back": [3, 27.99609375]},
+      {"stock": [3, 41.99609375], "back": [3, 35]}
     ],
     "item": "blueprint",
     "label": "[item=artillery-wagon] supply"

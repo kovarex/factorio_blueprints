@@ -10,15 +10,15 @@
         "name": "turbo-underground-belt",
         "entities":
         [
-          {"positions": [[3.5, {"from": -234.5, "to": -229.5}]], "direction": 12, "type": "output"},
-          {"positions": [[5.5, {"from": -234.5, "to": -229.5}]], "direction": 12, "type": "input"}
+          {"positions": [[3.5, {"from": 0.5, "to": 5.5}]], "direction": 12, "type": "output"},
+          {"positions": [[5.5, {"from": 0.5, "to": 5.5}]], "direction": 12, "type": "input"}
         ]
       }
     ],
     "connectors":
     [
-      {"position": {"x": 6, "y": -232}, "direction": 4, "flow": "in"},
-      {"position": {"x": 3, "y": -232}, "direction": 12, "flow": "out"}
+      {"position": {"x": 6, "y": 3}, "direction": 4, "flow": "in"},
+      {"position": {"x": 3, "y": 3}, "direction": 12, "flow": "out"}
     ],
     "variable_length": true,
     "gap_tile_cost": 1,

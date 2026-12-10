@@ -13,7 +13,7 @@
       {
         "name": "fluid-wagon",
         "quality": "legendary",
-        "positions": [[{"from": 189.25, "to": 210.25, "step": 7}, -243]],
+        "positions": [[{"from": 8.25, "to": 29.25, "step": 7}, 3]],
         "enable_logistics_while_moving": false,
         "orientation": 0.25
       },
@@ -23,13 +23,13 @@
         "entities":
         [
           {
-            "position": [182.25, -243],
+            "position": [1.25, 3],
             "enable_logistics_while_moving": false,
             "orientation": 0.75,
             "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
           },
           {
-            "position": [217.25, -243],
+            "position": [36.25, 3],
             "enable_logistics_while_moving": false,
             "orientation": 0.25,
             "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
@@ -40,7 +40,7 @@
     "schedules":
     [
       {
-        "locomotives": [[182.25, -243], [217.25, -243]],
+        "locomotives": [[1.25, 3], [36.25, 3]],
         "schedule":
         {
           "records": [{"station": "Fluid Input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
@@ -156,12 +156,12 @@
     ],
     "stock_connections":
     [
-      {"stock": [182.25, -243], "back": [189.25, -243]},
-      {"stock": [189.25, -243], "front": [196.25, -243], "back": [182.25, -243]},
-      {"stock": [196.25, -243], "front": [203.25, -243], "back": [189.25, -243]},
-      {"stock": [203.25, -243], "front": [210.25, -243], "back": [196.25, -243]},
-      {"stock": [210.25, -243], "front": [217.25, -243], "back": [203.25, -243]},
-      {"stock": [217.25, -243], "back": [210.25, -243]}
+      {"stock": [1.25, 3], "back": [8.25, 3]},
+      {"stock": [8.25, 3], "front": [15.25, 3], "back": [1.25, 3]},
+      {"stock": [15.25, 3], "front": [22.25, 3], "back": [8.25, 3]},
+      {"stock": [22.25, 3], "front": [29.25, 3], "back": [15.25, 3]},
+      {"stock": [29.25, 3], "front": [36.25, 3], "back": [22.25, 3]},
+      {"stock": [36.25, 3], "back": [29.25, 3]}
     ],
     "item": "blueprint"
   }

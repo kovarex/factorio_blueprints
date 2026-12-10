@@ -10,13 +10,13 @@
     ],
     "entities":
     [
-      {"name": "active-provider-chest", "positions": [[-153.5, 33.5], [-153.5, 35.5]]},
+      {"name": "active-provider-chest", "positions": [[2.5, 33.5], [2.5, 35.5]]},
       {
         "name": "arithmetic-combinator",
         "entities":
         [
           {
-            "position": [-154.5, 37],
+            "position": [1.5, 37],
             "direction": 8,
             "control_behavior":
             {
@@ -30,7 +30,7 @@
             }
           },
           {
-            "position": [-153, 32.5],
+            "position": [3, 32.5],
             "direction": 4,
             "control_behavior":
             {
@@ -44,7 +44,7 @@
             }
           },
           {
-            "position": [-152.5, 39],
+            "position": [3.5, 39],
             "control_behavior":
             {
               "arithmetic_conditions":
@@ -63,22 +63,22 @@
         "quality": "legendary",
         "entities":
         [
-          {"positions": [[-152.5, 28.5], [-152.5, 41.5]], "direction": 12},
+          {"positions": [[3.5, 28.5], [3.5, 41.5]], "direction": 12},
           {
-            "position": [-152.5, 33.5],
+            "position": [3.5, 33.5],
             "direction": 4,
             "control_behavior": {"circuit_set_filters": true, "stack_control_input_signal": null},
             "use_filters": true,
             "override_stack_size": 1
           },
           {
-            "position": [-152.5, 34.5],
+            "position": [3.5, 34.5],
             "direction": 12,
             "control_behavior": {"circuit_set_filters": true, "stack_control_input_signal": null},
             "use_filters": true
           },
           {
-            "position": [-152.5, 35.5],
+            "position": [3.5, 35.5],
             "direction": 4,
             "control_behavior": {"circuit_set_filters": true, "stack_control_input_signal": null},
             "use_filters": true
@@ -88,7 +88,7 @@
       {
         "name": "cargo-wagon",
         "quality": "legendary",
-        "position": [-151, 35],
+        "position": [5, 35],
         "enable_logistics_while_moving": false,
         "orientation": 0,
         "inventory": null
@@ -98,7 +98,7 @@
         "entities":
         [
           {
-            "position": [-155.5, 37.5],
+            "position": [0.5, 37.5],
             "control_behavior":
             {
               "sections":
@@ -132,7 +132,7 @@
             }
           },
           {
-            "positions": [[-154.5, 32.5], [-153.5, 37.5]],
+            "positions": [[1.5, 32.5], [2.5, 37.5]],
             "control_behavior":
             {
               "sections":
@@ -285,7 +285,7 @@
         "entities":
         [
           {
-            "position": [-154.5, 34],
+            "position": [1.5, 34],
             "direction": 8,
             "control_behavior":
             {
@@ -301,7 +301,7 @@
             }
           },
           {
-            "position": [-154.5, 39],
+            "position": [1.5, 39],
             "control_behavior":
             {
               "decider_conditions":
@@ -316,7 +316,7 @@
             }
           },
           {
-            "position": [-154.5, 41],
+            "position": [1.5, 41],
             "direction": 8,
             "control_behavior":
             {
@@ -330,7 +330,7 @@
             "player_description": "Send stop when there is an excess."
           },
           {
-            "position": [-153.5, 39],
+            "position": [2.5, 39],
             "direction": 8,
             "control_behavior":
             {
@@ -343,7 +343,7 @@
             }
           },
           {
-            "position": [-152.5, 37],
+            "position": [3.5, 37],
             "control_behavior":
             {
               "decider_conditions":
@@ -362,7 +362,7 @@
         "entities":
         [
           {
-            "position": [-151, 27.99609375],
+            "position": [5, 27.99609375],
             "enable_logistics_while_moving": false,
             "orientation": 0,
             "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
@@ -383,7 +383,7 @@
             ]
           },
           {
-            "position": [-151, 41.99609375],
+            "position": [5, 41.99609375],
             "enable_logistics_while_moving": false,
             "orientation": 0.5,
             "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
@@ -410,7 +410,7 @@
         "entities":
         [
           {
-            "positions": [[-153.5, 28.5], [-153.5, 41.5]],
+            "positions": [[2.5, 28.5], [2.5, 41.5]],
             "request_filters":
             {
               "sections":
@@ -433,17 +433,17 @@
             }
           },
           {
-            "position": [-153.5, 34.5],
+            "position": [2.5, 34.5],
             "control_behavior": {"read_contents": false, "set_requests": true, "circuit_condition_enabled": false},
             "request_filters": {"sections": [{"index": 1}]}
           }
         ]
       },
-      {"name": "straight-rail", "positions": [[-151, {"from": 25, "to": 45, "step": 2}]]},
-      {"name": "substation", "quality": "legendary", "positions": [[-153, 27], [-153, 43]]},
+      {"name": "straight-rail", "positions": [[5, {"from": 25, "to": 45, "step": 2}]]},
+      {"name": "substation", "quality": "legendary", "positions": [[3, 27], [3, 43]]},
       {
         "name": "train-stop",
-        "position": [-153, 45],
+        "position": [3, 45],
         "direction": 8,
         "control_behavior":
         {
@@ -458,7 +458,7 @@
     "schedules":
     [
       {
-        "locomotives": [[-151, 27.99609375], [-151, 41.99609375]],
+        "locomotives": [[5, 27.99609375], [5, 41.99609375]],
         "schedule":
         {
           "records":
@@ -488,31 +488,31 @@
     ],
     "stock_connections":
     [
-      {"stock": [-151, 27.99609375], "back": [-151, 35]},
-      {"stock": [-151, 35], "front": [-151, 27.99609375], "back": [-151, 41.99609375]},
-      {"stock": [-151, 41.99609375], "back": [-151, 35]}
+      {"stock": [5, 27.99609375], "back": [5, 35]},
+      {"stock": [5, 35], "front": [5, 27.99609375], "back": [5, 41.99609375]},
+      {"stock": [5, 41.99609375], "back": [5, 35]}
     ],
     "wires":
     [
-      [[-155.5, 37.5], 1, [-154.5, 39], 3],
-      [[-154.5, 32.5], 1, [-154.5, 34], 1],
-      [[-154.5, 34], 3, [-154.5, 37], 1],
-      [[-154.5, 37], 3, [-154.5, 39], 3],
-      [[-154.5, 39], 1, [-153, 43], 1],
-      [[-154.5, 39], 3, [-154.5, 41], 1],
-      [[-154.5, 39], 3, [-152.5, 35.5], 1],
-      [[-154.5, 41], 3, [-153, 45], 1],
-      [[-153.5, 34.5], 2, [-153.5, 37.5], 2],
-      [[-153.5, 37.5], 1, [-153.5, 39], 1],
-      [[-153.5, 37.5], 1, [-153, 32.5], 1],
-      [[-153.5, 37.5], 1, [-152.5, 37], 1],
-      [[-153.5, 37.5], 1, [-152.5, 39], 3],
-      [[-153.5, 39], 3, [-153, 43], 1],
-      [[-153, 27], 5, [-153, 43], 5],
-      [[-153, 32.5], 3, [-152.5, 33.5], 1],
-      [[-153, 43], 1, [-153, 45], 1],
-      [[-153, 43], 1, [-152.5, 39], 1],
-      [[-152.5, 34.5], 1, [-152.5, 37], 3]
+      [[0.5, 37.5], 1, [1.5, 39], 3],
+      [[1.5, 32.5], 1, [1.5, 34], 1],
+      [[1.5, 34], 3, [1.5, 37], 1],
+      [[1.5, 37], 3, [1.5, 39], 3],
+      [[1.5, 39], 1, [3, 43], 1],
+      [[1.5, 39], 3, [1.5, 41], 1],
+      [[1.5, 39], 3, [3.5, 35.5], 1],
+      [[1.5, 41], 3, [3, 45], 1],
+      [[2.5, 34.5], 2, [2.5, 37.5], 2],
+      [[2.5, 37.5], 1, [2.5, 39], 1],
+      [[2.5, 37.5], 1, [3, 32.5], 1],
+      [[2.5, 37.5], 1, [3.5, 37], 1],
+      [[2.5, 37.5], 1, [3.5, 39], 3],
+      [[2.5, 39], 3, [3, 43], 1],
+      [[3, 27], 5, [3, 43], 5],
+      [[3, 32.5], 3, [3.5, 33.5], 1],
+      [[3, 43], 1, [3, 45], 1],
+      [[3, 43], 1, [3.5, 39], 1],
+      [[3.5, 34.5], 1, [3.5, 37], 3]
     ],
     "item": "blueprint",
     "label": "wall resupply"
