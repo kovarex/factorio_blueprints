@@ -16,7 +16,10 @@
         [
           [{"from": -7.5, "to": 9.5}, 19.5],
           [{"from": -7.5, "to": -1.5}, 20.5],
+          [0.5, 11.5],
           [{"from": 0.5, "to": 9.5}, 20.5],
+          [32.5, 11.5],
+          [32.5, 12.5],
           [{"from": 32.5, "to": 41.5}, 13.5],
           [{"from": 32.5, "to": 41.5}, 14.5]
         ],
@@ -91,15 +94,15 @@
           {"positions": [[-31.5, 11.5], [-0.5, 11.5]], "direction": 4},
           {"position": [2.5, 14.5], "direction": 5},
           {"position": [5.5, 20.5], "direction": 12, "rail_layer": "elevated"},
-          {"position": [7.5, 21.5], "direction": 6, "rail_layer": "elevated"},
-          {"position": [14.5, 29.5], "direction": 7, "rail_layer": "elevated"},
-          {"position": [16.5, 32.5], "direction": 9, "rail_layer": "elevated"},
+          {"position": [5.5, 23.5], "direction": 14, "rail_layer": "elevated"},
+          {"position": [12.5, 30.5], "direction": 15, "rail_layer": "elevated"},
+          {"position": [15.5, 29.5], "direction": 1, "rail_layer": "elevated"},
           {"position": [19.5, 33.5], "direction": 7},
           {"position": [21.5, 34.5], "direction": 9},
+          {"position": [30.5, 15.5], "direction": 2, "rail_layer": "elevated"},
           {"positions": [[32.5, 20.5], [63.5, 20.5]], "direction": 12},
           {"position": [34.5, 11.5], "direction": 4, "rail_layer": "elevated"},
-          {"position": [34.5, 21.5], "direction": 11},
-          {"position": [36.5, 14.5], "direction": 11, "rail_layer": "elevated"}
+          {"position": [34.5, 21.5], "direction": 11}
         ]
       },
       {
