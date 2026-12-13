@@ -663,7 +663,7 @@
                     "name": "rocket",
                     "quality": "normal",
                     "comparator": "=",
-                    "count": 1000,
+                    "count": 2000,
                     "import_from": "nauvis"
                   },
                   {
@@ -1159,8 +1159,7 @@
               [{"from": 48, "to": 304, "step": 32}, -19],
               [336, 13],
               [{"from": 368, "to": 624, "step": 32}, -19],
-              [643, -19],
-              [656, -19]
+              [643, -19]
             ],
             "request_filters": {"sections": [{"index": 1}]}
           },
