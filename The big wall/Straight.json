@@ -861,6 +861,7 @@
       },
       {
         "name": "radar",
+        "quality": "legendary",
         "positions":
         [
           [{"from": 16.5, "to": 304.5, "step": 32}, -22.5],
