@@ -16,24 +16,44 @@
       {
         "name": "bulk-inserter",
         "quality": "legendary",
-        "positions":
+        "entities":
         [
-          [4.5, 7.5],
-          [5.5, 7.5],
-          [10.5, 7.5],
-          [11.5, 7.5],
-          [20.5, 7.5],
-          [21.5, 7.5],
-          [26.5, 7.5],
-          [27.5, 7.5]
-        ],
-        "direction": 8
+          {"position": [3.5, 8.5], "direction": 4},
+          {
+            "positions":
+            [
+              [4.5, 7.5],
+              [5.5, 7.5],
+              [10.5, 7.5],
+              [11.5, 7.5],
+              [20.5, 7.5],
+              [21.5, 7.5],
+              [26.5, 7.5],
+              [27.5, 7.5]
+            ],
+            "direction": 8
+          },
+          {
+            "positions":
+            [
+              [4.5, 9.5],
+              [5.5, 9.5],
+              [10.5, 9.5],
+              [11.5, 9.5],
+              [20.5, 9.5],
+              [21.5, 9.5],
+              [26.5, 9.5],
+              [27.5, 9.5]
+            ]
+          },
+          {"positions": [[12.5, 8.5], [28.5, 8.5]], "direction": 12}
+        ]
       },
       {
         "name": "laser-turret",
         "positions": [[{"from": 1, "to": 13, "step": 2}, 3], [1, 5], [{"from": 19, "to": 31, "step": 2}, 3], [31, 5]]
       },
-      {"name": "radar", "position": [16.5, 9.5]},
+      {"name": "radar", "position": [18.5, 8.5]},
       {
         "name": "rail-signal",
         "entities": [{"position": [0.5, 75.5], "direction": 4}, {"position": [31.5, 84.5], "direction": 12}]
@@ -64,7 +84,7 @@
                   "name": "rocket",
                   "quality": "normal",
                   "comparator": "=",
-                  "count": 20,
+                  "count": 50,
                   "import_from": "nauvis"
                 }
               ]
@@ -80,7 +100,22 @@
       },
       {
         "name": "rocket-turret",
-        "positions": [[{"from": 3.5, "to": 12.5, "step": 3}, 5.5], [{"from": 19.5, "to": 28.5, "step": 3}, 5.5]]
+        "positions":
+        [
+          [1.5, 8.5],
+          [{"from": 3.5, "to": 12.5, "step": 3}, 5.5],
+          [{"from": 3.5, "to": 12.5, "step": 3}, 11.5],
+          [14.5, 8.5],
+          [{"from": 19.5, "to": 28.5, "step": 3}, 5.5],
+          [{"from": 19.5, "to": 28.5, "step": 3}, 11.5],
+          [30.5, 8.5]
+        ],
+        "priority-list":
+        [
+          {"index": 1, "name": "big-stomper-pentapod"},
+          {"index": 2, "name": "medium-stomper-pentapod"},
+          {"index": 3, "name": "small-stomper-pentapod"}
+        ]
       },
       {"name": "small-lamp", "positions": [[8.5, 7.5], [9.5, 7.5], [22.5, 7.5], [23.5, 7.5]]},
       {"name": "stone-wall", "positions": [[{"from": 0.5, "to": 31.5}, 0.5], [{"from": 0.5, "to": 31.5}, 1.5]]},
