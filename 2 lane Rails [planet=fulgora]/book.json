@@ -8,7 +8,8 @@
     "icons":
     [
       {"signal": {"type": "virtual", "name": "signal-2"}, "index": 1},
-      {"signal": {"name": "rail"}, "index": 2}
+      {"signal": {"name": "rail"}, "index": 2},
+      {"signal": {"type": "space-location", "name": "fulgora"}, "index": 3}
     ]
   }
 }
