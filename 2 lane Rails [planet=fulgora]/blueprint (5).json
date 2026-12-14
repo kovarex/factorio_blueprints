@@ -1,0 +1,306 @@
+{
+  "index": 4,
+  "id": 122,
+  "blueprint":
+  {
+    "snap-to-grid": {"x": 32, "y": 32},
+    "absolute-snapping": true,
+    "icons":
+    [
+      {"signal": {"name": "rail-ramp"}, "index": 1},
+      {"signal": {"type": "virtual", "name": "shape-cross"}, "index": 2}
+    ],
+    "entities":
+    [
+      {"name": "big-electric-pole", "positions": [[{"from": -16, "to": 48, "step": 32}, 16], [16, -16], [16, 48]]},
+      {
+        "name": "curved-rail-a",
+        "entities":
+        [
+          {"positions": [[-30, 13], [10, 13], [12, 23]], "direction": 4},
+          {"positions": [[-30, 19], [10, 19], [12, 9]], "direction": 6},
+          {"position": [13, -30], "direction": 10},
+          {"position": [13, 62]},
+          {"position": [19, -30], "direction": 8},
+          {"position": [19, 62], "direction": 2},
+          {"positions": [[20, 9], [22, 19], [62, 19]], "direction": 12},
+          {"positions": [[20, 23], [22, 13], [62, 13]], "direction": 14}
+        ]
+      },
+      {
+        "name": "curved-rail-b",
+        "entities":
+        [
+          {"position": [-25, 11], "direction": 4},
+          {"position": [-25, 21], "direction": 6},
+          {"position": [11, -25], "direction": 10},
+          {"position": [11, 57]},
+          {"position": [21, -25], "direction": 8},
+          {"position": [21, 57], "direction": 2},
+          {"position": [57, 11], "direction": 14},
+          {"position": [57, 21], "direction": 12}
+        ]
+      },
+      {
+        "name": "elevated-curved-rail-a",
+        "entities":
+        [
+          {"positions": [[-19, -6], [-19, 34], [19, -2]], "direction": 2},
+          {"positions": [[-19, -2], [-19, 38], [19, 34]], "direction": 8},
+          {"positions": [[-8, -17], [-8, 23], [34, -17]], "direction": 12},
+          {"positions": [[-8, 9], [-8, 49], [34, 49]], "direction": 14},
+          {"positions": [[-2, -17], [40, -17], [40, 23]], "direction": 6},
+          {"positions": [[-2, 49], [40, 9], [40, 49]], "direction": 4},
+          {"positions": [[13, -2], [51, -6], [51, 34]]},
+          {"positions": [[13, 34], [51, -2], [51, 38]], "direction": 10}
+        ]
+      },
+      {
+        "name": "elevated-curved-rail-b",
+        "entities":
+        [
+          {"positions": [[-17, -11], [-17, 29], [21, -7]], "direction": 2},
+          {"positions": [[-17, 3], [-17, 43], [21, 39]], "direction": 8},
+          {"positions": [[-13, -15], [-13, 25], [29, -15]], "direction": 12},
+          {"positions": [[-13, 7], [-13, 47], [29, 47]], "direction": 14},
+          {"positions": [[3, -15], [45, -15], [45, 25]], "direction": 6},
+          {"positions": [[3, 47], [45, 7], [45, 47]], "direction": 4},
+          {"positions": [[11, -7], [49, -11], [49, 29]]},
+          {"positions": [[11, 39], [49, 3], [49, 43]], "direction": 10}
+        ]
+      },
+      {
+        "name": "elevated-straight-rail",
+        "entities":
+        [
+          {"positions": [[-5, -17], [-5, 49], [37, -17], [37, 49]], "direction": 4},
+          {"positions": [[6, -12], [8, -10], [24, 42], [26, 44]], "direction": 6},
+          {"positions": [[6, 44], [8, 42], [24, -10], [26, -12]], "direction": 2},
+          {"positions": [[13, {"from": -7, "to": 39, "step": 2}], [19, {"from": -7, "to": 39, "step": 2}]]}
+        ]
+      },
+      {
+        "name": "half-diagonal-rail",
+        "entities":
+        [
+          {"positions": [[15, 11], [17, 21]], "direction": 4},
+          {"positions": [[15, 21], [17, 11]], "direction": 6}
+        ]
+      },
+      {
+        "name": "rail-ramp",
+        "entities":
+        [
+          {"positions": [[2, 9], [2, 23]], "direction": 12},
+          {"positions": [[13, -16], [19, -16]], "direction": 8},
+          {"positions": [[13, 48], [19, 48]]},
+          {"positions": [[30, 9], [30, 23]], "direction": 4}
+        ]
+      },
+      {
+        "name": "rail-signal",
+        "entities":
+        [
+          {
+            "positions":
+            [
+              [-32.5, 20.5],
+              [-24.5, 20.5],
+              [8.5, 20.5],
+              [10.5, 24.5],
+              [21.5, 24.5],
+              [23.5, 20.5],
+              [56.5, 20.5]
+            ],
+            "direction": 12
+          },
+          {"position": [-28.5, 20.5], "direction": 13},
+          {"position": [-26.5, 10.5], "direction": 3},
+          {
+            "positions":
+            [
+              [-24.5, 11.5],
+              [8.5, 11.5],
+              [10.5, 7.5],
+              [21.5, 7.5],
+              [23.5, 11.5],
+              [56.5, 11.5],
+              [64.5, 11.5]
+            ],
+            "direction": 4
+          },
+          {"position": [8.5, -24.5], "direction": 2},
+          {"positions": [[11.5, -32.5], [11.5, -24.5], [11.5, 56.5]]},
+          {"positions": [[11.5, -7.5], [11.5, 39.5]], "rail_layer": "elevated"},
+          {"position": [11.5, -3.5], "direction": 15, "rail_layer": "elevated"},
+          {"position": [11.5, 35.5], "direction": 1, "rail_layer": "elevated"},
+          {"position": [11.5, 60.5], "direction": 15},
+          {"positions": [[20.5, -24.5], [20.5, 56.5], [20.5, 64.5]], "direction": 8},
+          {"positions": [[20.5, -7.5], [20.5, 39.5]], "direction": 8, "rail_layer": "elevated"},
+          {"position": [20.5, 35.5], "direction": 7, "rail_layer": "elevated"},
+          {"position": [21.5, -5.5], "direction": 9, "rail_layer": "elevated"},
+          {"position": [21.5, 58.5], "direction": 9},
+          {"position": [23.5, -24.5], "direction": 6},
+          {"position": [58.5, 10.5], "direction": 5},
+          {"position": [58.5, 21.5], "direction": 11}
+        ]
+      },
+      {
+        "name": "rail-support",
+        "entities":
+        [
+          {
+            "positions":
+            [
+              [-19, -4],
+              [-19, 36],
+              [13, -4],
+              [13, {"from": 4, "to": 28, "step": 12}],
+              [13, 36],
+              [19, -4],
+              [19, {"from": 4, "to": 28, "step": 12}],
+              [19, 36],
+              [51, -4],
+              [51, 36]
+            ]
+          },
+          {"positions": [[-11, 8], [43, 24]], "direction": 5},
+          {"positions": [[-11, 24], [43, 8]], "direction": 3},
+          {"positions": [[-6, -17], [-6, 49], [38, -17], [38, 49]], "direction": 4},
+          {"positions": [[9, -9], [23, 41]], "direction": 6},
+          {"positions": [[9, 41], [23, -9]], "direction": 2}
+        ]
+      },
+      {
+        "name": "small-lamp",
+        "positions":
+        [
+          [-17.5, 15.5],
+          [-17.5, 16.5],
+          [-14.5, 15.5],
+          [-14.5, 16.5],
+          [15.5, -17.5],
+          [15.5, -14.5],
+          [15.5, 14.5],
+          [15.5, 17.5],
+          [15.5, 46.5],
+          [15.5, 49.5],
+          [16.5, -17.5],
+          [16.5, -14.5],
+          [16.5, 14.5],
+          [16.5, 17.5],
+          [16.5, 46.5],
+          [16.5, 49.5],
+          [46.5, 15.5],
+          [46.5, 16.5],
+          [49.5, 15.5],
+          [49.5, 16.5]
+        ]
+      },
+      {
+        "name": "straight-rail",
+        "entities":
+        [
+          {
+            "positions": [[{"from": -33, "to": 65, "step": 2}, 13], [{"from": -33, "to": 65, "step": 2}, 19]],
+            "direction": 4
+          },
+          {
+            "positions":
+            [
+              [-22, 8],
+              [-20, 6],
+              [-18, 4],
+              [-16, 2],
+              [-14, 0],
+              [-12, -2],
+              [-10, -4],
+              [-8, -6],
+              [-6, -8],
+              [-4, -10],
+              [-2, -12],
+              [0, -14],
+              [2, -16],
+              [4, -18],
+              [6, -20],
+              [8, -22],
+              [24, 54],
+              [26, 52],
+              [28, 50],
+              [30, 48],
+              [32, 46],
+              [34, 44],
+              [36, 42],
+              [38, 40],
+              [40, 38],
+              [42, 36],
+              [44, 34],
+              [46, 32],
+              [48, 30],
+              [50, 28],
+              [52, 26],
+              [54, 24]
+            ],
+            "direction": 2
+          },
+          {
+            "positions":
+            [
+              [-22, 24],
+              [-20, 26],
+              [-18, 28],
+              [-16, 30],
+              [-14, 32],
+              [-12, 34],
+              [-10, 36],
+              [-8, 38],
+              [-6, 40],
+              [-4, 42],
+              [-2, 44],
+              [0, 46],
+              [2, 48],
+              [4, 50],
+              [6, 52],
+              [8, 54],
+              [24, -22],
+              [26, -20],
+              [28, -18],
+              [30, -16],
+              [32, -14],
+              [34, -12],
+              [36, -10],
+              [38, -8],
+              [40, -6],
+              [42, -4],
+              [44, -2],
+              [46, 0],
+              [48, 2],
+              [50, 4],
+              [52, 6],
+              [54, 8]
+            ],
+            "direction": 6
+          },
+          {
+            "positions":
+            [
+              [13, {"from": -33, "to": -25, "step": 2}],
+              [13, {"from": 57, "to": 65, "step": 2}],
+              [19, {"from": -33, "to": -25, "step": 2}],
+              [19, 39],
+              [19, {"from": 57, "to": 65, "step": 2}]
+            ]
+          }
+        ]
+      }
+    ],
+    "wires":
+    [
+      [[-16, 16], 5, [16, 16], 5],
+      [[16, -16], 5, [16, 16], 5],
+      [[16, 16], 5, [16, 48], 5],
+      [[16, 16], 5, [48, 16], 5]
+    ],
+    "item": "blueprint"
+  }
+}

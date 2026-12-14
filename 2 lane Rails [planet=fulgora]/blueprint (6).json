@@ -1,0 +1,38 @@
+{
+  "index": 5,
+  "id": 118,
+  "blueprint":
+  {
+    "snap-to-grid": {"x": 32, "y": 32},
+    "absolute-snapping": true,
+    "icons":
+    [
+      {"signal": {"name": "rail"}, "index": 1},
+      {"signal": {"type": "virtual", "name": "shape-horizontal"}, "index": 2}
+    ],
+    "entities":
+    [
+      {"name": "big-electric-pole", "position": [16, 16]},
+      {
+        "name": "rail-signal",
+        "entities":
+        [
+          {"positions": [[0.5, 7.5], [0.5, 11.5]], "direction": 4},
+          {"positions": [[31.5, 20.5], [31.5, 24.5]], "direction": 12}
+        ]
+      },
+      {
+        "name": "straight-rail",
+        "positions":
+        [
+          [{"from": 1, "to": 31, "step": 2}, 9],
+          [{"from": 1, "to": 31, "step": 2}, 13],
+          [{"from": 1, "to": 31, "step": 2}, 19],
+          [{"from": 1, "to": 31, "step": 2}, 23]
+        ],
+        "direction": 4
+      }
+    ],
+    "item": "blueprint"
+  }
+}

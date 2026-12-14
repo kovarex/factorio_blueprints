@@ -1,10 +1,10 @@
 {
-  "index": 3,
-  "id": 41,
+  "index": 7,
+  "id": 117,
   "blueprint_book":
   {
     "item": "blueprint-book",
-    "label": "Rails",
+    "label": "2 lane Rails [planet=fulgora]",
     "icons":
     [
       {"signal": {"type": "virtual", "name": "signal-2"}, "index": 1},

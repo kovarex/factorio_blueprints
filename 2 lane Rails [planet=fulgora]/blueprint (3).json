@@ -1,0 +1,75 @@
+{
+  "index": 2,
+  "id": 120,
+  "blueprint":
+  {
+    "snap-to-grid": {"x": 32, "y": 32},
+    "absolute-snapping": true,
+    "icons":
+    [
+      {"signal": {"name": "rail"}, "index": 1},
+      {"signal": {"type": "virtual", "name": "shape-curve"}, "index": 2}
+    ],
+    "entities":
+    [
+      {"name": "big-electric-pole", "positions": [[16, -16], [21, 9], [48, 16]]},
+      {
+        "name": "curved-rail-a",
+        "entities":
+        [
+          {"positions": [[9, 4], [13, 2], [19, 0], [23, -2]], "direction": 8},
+          {"positions": [[28, 23], [30, 19], [32, 13], [34, 9]], "direction": 14}
+        ]
+      },
+      {
+        "name": "curved-rail-b",
+        "entities":
+        [
+          {"positions": [[11, 9], [15, 7], [21, 5], [25, 3]], "direction": 8},
+          {"positions": [[23, 21], [25, 17], [27, 11], [29, 7]], "direction": 14}
+        ]
+      },
+      {
+        "name": "rail-signal",
+        "entities":
+        [
+          {"positions": [[14.5, 14.5], [17.5, 11.5]], "direction": 14},
+          {"positions": [[20.5, -31.5], [24.5, -31.5]], "direction": 8},
+          {"positions": [[25.5, 7.5], [28.5, 4.5]], "direction": 6},
+          {"positions": [[63.5, 20.5], [63.5, 24.5]], "direction": 12}
+        ]
+      },
+      {
+        "name": "straight-rail",
+        "entities":
+        [
+          {
+            "positions":
+            [
+              [9, {"from": -31, "to": 1, "step": 2}],
+              [13, {"from": -31, "to": -1, "step": 2}],
+              [19, {"from": -31, "to": -3, "step": 2}],
+              [23, {"from": -31, "to": -5, "step": 2}]
+            ]
+          },
+          {
+            "positions": [[14, 12], [16, 14], [18, 10], [18, 16], [20, 12], [20, 18], [22, 14], [24, 8]],
+            "direction": 6
+          },
+          {
+            "positions":
+            [
+              [{"from": 31, "to": 63, "step": 2}, 23],
+              [{"from": 33, "to": 63, "step": 2}, 19],
+              [{"from": 35, "to": 63, "step": 2}, 13],
+              [{"from": 37, "to": 63, "step": 2}, 9]
+            ],
+            "direction": 4
+          }
+        ]
+      }
+    ],
+    "wires": [[[16, -16], 5, [21, 9], 5], [[21, 9], 5, [48, 16], 5]],
+    "item": "blueprint"
+  }
+}

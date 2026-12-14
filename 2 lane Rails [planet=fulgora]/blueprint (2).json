@@ -1,0 +1,70 @@
+{
+  "index": 1,
+  "id": 119,
+  "blueprint":
+  {
+    "snap-to-grid": {"x": 32, "y": 32},
+    "absolute-snapping": true,
+    "icons": [{"signal": {"name": "rail"}, "index": 1}, {"signal": {"type": "virtual", "name": "shape-t"}, "index": 2}],
+    "entities":
+    [
+      {"name": "big-electric-pole", "position": [16, 16]},
+      {
+        "name": "curved-rail-a",
+        "entities":
+        [
+          {"positions": [[2, 19], [6, 13]], "direction": 6},
+          {"positions": [[13, 26], [19, 30]], "direction": 2},
+          {"positions": [[13, 30], [19, 26]]},
+          {"positions": [[26, 13], [30, 19]], "direction": 12}
+        ]
+      },
+      {
+        "name": "curved-rail-b",
+        "entities":
+        [
+          {"positions": [[7, 21], [11, 15]], "direction": 6},
+          {"positions": [[11, 25], [17, 21]]},
+          {"positions": [[15, 21], [21, 25]], "direction": 2},
+          {"positions": [[21, 15], [25, 21]], "direction": 12}
+        ]
+      },
+      {
+        "name": "rail-chain-signal",
+        "entities":
+        [
+          {"positions": [[10.5, 20.5], [21.5, 20.5]], "direction": 12},
+          {"position": [13.5, 15.5], "direction": 6},
+          {"position": [13.5, 21.5], "direction": 1},
+          {"position": [18.5, 15.5], "direction": 2},
+          {"position": [18.5, 21.5], "direction": 7}
+        ]
+      },
+      {
+        "name": "rail-signal",
+        "entities":
+        [
+          {"positions": [[0.5, 11.5], [15.5, 11.5]], "direction": 4},
+          {"position": [7.5, 23.5], "direction": 14},
+          {"position": [11.5, 31.5]},
+          {"position": [24.5, 23.5], "direction": 10},
+          {"position": [31.5, 20.5], "direction": 12}
+        ]
+      },
+      {
+        "name": "straight-rail",
+        "entities":
+        [
+          {
+            "positions": [[{"from": 1, "to": 31, "step": 2}, 13], [{"from": 1, "to": 31, "step": 2}, 19]],
+            "direction": 4
+          },
+          {"positions": [[13, 29], [13, 31], [19, 29], [19, 31]]},
+          {"position": [14, 18], "direction": 6},
+          {"position": [18, 18], "direction": 2}
+        ]
+      }
+    ],
+    "item": "blueprint"
+  }
+}
