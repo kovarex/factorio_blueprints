@@ -5,11 +5,16 @@
   {
     "snap-to-grid": {"x": 54, "y": 54},
     "absolute-snapping": true,
-    "icons": [{"signal": {"name": "accumulator"}, "index": 1}, {"signal": {"name": "solar-panel"}, "index": 2}],
+    "icons":
+    [
+      {"signal": {"name": "accumulator", "quality": "legendary"}, "index": 1},
+      {"signal": {"name": "solar-panel", "quality": "legendary"}, "index": 2}
+    ],
     "entities":
     [
       {
         "name": "accumulator",
+        "quality": "legendary",
         "positions":
         [
           [{"from": 3, "to": 7, "step": 2}, 27],
@@ -46,6 +51,7 @@
       },
       {
         "name": "solar-panel",
+        "quality": "legendary",
         "positions":
         [
           [{"from": 3.5, "to": 24.5, "step": 3}, 3.5],
@@ -98,7 +104,11 @@
           [50.5, 44.5]
         ]
       },
-      {"name": "substation", "positions": [[{"from": 9, "to": 45, "step": 18}, {"from": 9, "to": 45, "step": 18}]]}
+      {
+        "name": "substation",
+        "quality": "legendary",
+        "positions": [[{"from": 9, "to": 45, "step": 18}, {"from": 9, "to": 45, "step": 18}]]
+      }
     ],
     "wires":
     [
