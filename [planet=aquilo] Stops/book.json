@@ -1,0 +1,14 @@
+{
+  "index": 30,
+  "id": 124,
+  "blueprint_book":
+  {
+    "item": "blueprint-book",
+    "label": "[planet=aquilo] Stops",
+    "icons":
+    [
+      {"signal": {"name": "train-stop"}, "index": 1},
+      {"signal": {"type": "space-location", "name": "aquilo"}, "index": 2}
+    ]
+  }
+}

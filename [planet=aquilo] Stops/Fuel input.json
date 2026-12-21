@@ -1,0 +1,367 @@
+{
+  "index": 2,
+  "id": 148,
+  "blueprint":
+  {
+    "snap-to-grid": {"x": 32, "y": 16},
+    "absolute-snapping": true,
+    "position-relative-to-grid": {"x": 8, "y": 0},
+    "icons":
+    [
+      {"signal": {"name": "train-stop"}, "index": 1},
+      {"signal": {"name": "heat-pipe"}, "index": 2},
+      {"signal": {"name": "heating-tower"}, "index": 3},
+      {"signal": {"name": "solid-fuel"}, "index": 4}
+    ],
+    "entities":
+    [
+      {
+        "name": "bulk-inserter",
+        "quality": "legendary",
+        "entities":
+        [
+          {
+            "position": [70.5, 30.5],
+            "direction": 12,
+            "control_behavior":
+            {
+              "circuit_enabled": true,
+              "circuit_condition":
+              {
+                "first_signal": {"type": "virtual", "name": "signal-T"},
+                "constant": 500,
+                "comparator": "<"
+              }
+            }
+          },
+          {
+            "positions":
+            [
+              [75.5, 26.5],
+              [76.5, 26.5],
+              [78.5, 26.5],
+              [79.5, 26.5],
+              [82.5, 26.5],
+              [83.5, 26.5],
+              [85.5, 26.5],
+              [86.5, 26.5],
+              [89.5, 26.5],
+              [90.5, 26.5],
+              [92.5, 26.5],
+              [93.5, 26.5],
+              [96.5, 26.5],
+              [97.5, 26.5],
+              [99.5, 26.5],
+              [100.5, 26.5]
+            ],
+            "filters": [{"index": 1, "name": "parameter-1", "quality": "normal", "comparator": "="}],
+            "use_filters": true
+          },
+          {
+            "positions":
+            [
+              [75.5, 28.5],
+              [76.5, 28.5],
+              [78.5, 28.5],
+              [79.5, 28.5],
+              [82.5, 28.5],
+              [83.5, 28.5],
+              [85.5, 28.5],
+              [86.5, 28.5],
+              [89.5, 28.5],
+              [90.5, 28.5],
+              [92.5, 28.5],
+              [93.5, 28.5],
+              [96.5, 28.5],
+              [97.5, 28.5],
+              [99.5, 28.5],
+              [100.5, 28.5]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "curved-rail-a",
+        "entities":
+        [
+          {"position": [19, 18], "direction": 8},
+          {"position": [30, 29], "direction": 14},
+          {"position": [56, 29], "direction": 4},
+          {"position": [66, 25], "direction": 12}
+        ]
+      },
+      {
+        "name": "curved-rail-b",
+        "entities": [{"position": [21, 23], "direction": 8}, {"position": [25, 27], "direction": 14}]
+      },
+      {
+        "name": "elevated-curved-rail-a",
+        "entities": [{"position": [15, 14], "direction": 8}, {"position": [26, 25], "direction": 14}]
+      },
+      {
+        "name": "elevated-curved-rail-b",
+        "entities": [{"position": [17, 19], "direction": 8}, {"position": [21, 23], "direction": 14}]
+      },
+      {
+        "name": "elevated-straight-rail",
+        "entities": [{"positions": [[15, {"from": -3, "to": 11, "step": 2}]]}, {"position": [29, 25], "direction": 4}]
+      },
+      {"name": "half-diagonal-rail", "position": [61, 27], "direction": 4},
+      {
+        "name": "heat-pipe",
+        "positions":
+        [
+          [66.5, 34.5],
+          [{"from": 66.5, "to": 68.5}, 35.5],
+          [67.5, 26.5],
+          [67.5, {"from": 28.5, "to": 32.5}],
+          [68.5, 26.5],
+          [68.5, {"from": 28.5, "to": 30.5}],
+          [68.5, 32.5],
+          [69.5, {"from": 26.5, "to": 32.5, "step": 3}],
+          [69.5, {"from": 33.5, "to": 36.5}],
+          [70.5, {"from": 26.5, "to": 29.5}],
+          [{"from": 70.5, "to": 73.5}, 31.5],
+          [70.5, 32.5],
+          [70.5, 35.5],
+          [{"from": 70.5, "to": 73.5}, 36.5],
+          [74.5, {"from": 26.5, "to": 36.5}],
+          [{"from": 75.5, "to": 96.5, "step": 7}, {"from": 30.5, "to": 34.5}],
+          [76.5, 31.5],
+          [{"from": 77.5, "to": 98.5, "step": 7}, {"from": 26.5, "to": 32.5}],
+          [78.5, 31.5],
+          [79.5, {"from": 30.5, "to": 32.5}],
+          [80.5, {"from": 26.5, "to": 30.5}],
+          [81.5, {"from": 26.5, "to": 30.5}],
+          [83.5, 31.5],
+          [85.5, 31.5],
+          [86.5, {"from": 30.5, "to": 32.5}],
+          [87.5, {"from": 26.5, "to": 30.5}],
+          [88.5, {"from": 26.5, "to": 30.5}],
+          [90.5, 31.5],
+          [92.5, 31.5],
+          [93.5, {"from": 30.5, "to": 33.5}],
+          [94.5, {"from": 26.5, "to": 30.5}],
+          [94.5, {"from": 33.5, "to": 36.5}],
+          [95.5, {"from": 26.5, "to": 30.5}],
+          [{"from": 95.5, "to": 98.5}, 36.5],
+          [97.5, 31.5],
+          [98.5, 35.5],
+          [99.5, 31.5],
+          [100.5, 30.5],
+          [100.5, 31.5],
+          [101.5, {"from": 26.5, "to": 31.5}]
+        ]
+      },
+      {
+        "name": "heating-tower",
+        "position": [72.5, 29.5],
+        "control_behavior": {"read_temperature": true, "temperature_signal": {"type": "virtual", "name": "signal-T"}}
+      },
+      {
+        "name": "iron-chest",
+        "positions":
+        [
+          [75.5, 27.5],
+          [76.5, 27.5],
+          [78.5, 27.5],
+          [79.5, 27.5],
+          [82.5, 27.5],
+          [83.5, 27.5],
+          [85.5, 27.5],
+          [86.5, 27.5],
+          [89.5, 27.5],
+          [90.5, 27.5],
+          [92.5, 27.5],
+          [93.5, 27.5],
+          [96.5, 27.5],
+          [97.5, 27.5],
+          [99.5, 27.5],
+          [100.5, 27.5]
+        ]
+      },
+      {"name": "rail-ramp", "position": [38, 25], "direction": 12},
+      {
+        "name": "rail-signal",
+        "entities":
+        [
+          {"position": [13.5, 9.5], "rail_layer": "elevated"},
+          {"position": [16.5, 19.5], "direction": 15, "rail_layer": "elevated"},
+          {"position": [20.5, 16.5], "direction": 8},
+          {"position": [21.5, 21.5], "direction": 7},
+          {"position": [57.5, 27.5], "direction": 3},
+          {"position": [59.5, 26.5], "direction": 12}
+        ]
+      },
+      {
+        "name": "rail-support",
+        "entities": [{"positions": [[15, 4], [15, 12]]}, {"position": [28, 25], "direction": 4}]
+      },
+      {"name": "small-lamp", "positions": [[73.5, 26.5], [73.5, 27.5], [102.5, 26.5], [102.5, 27.5]]},
+      {
+        "name": "straight-rail",
+        "entities":
+        [
+          {"positions": [[19, {"from": 1, "to": 15, "step": 2}]]},
+          {
+            "positions": [[{"from": 33, "to": 53, "step": 2}, 29], [{"from": 47, "to": 109, "step": 2}, 25]],
+            "direction": 4
+          }
+        ]
+      },
+      {"name": "substation", "quality": "legendary", "positions": [[79, 35], [93, 35]]},
+      {
+        "name": "train-stop",
+        "position": [109, 27],
+        "direction": 4,
+        "station": "[item=parameter-1]",
+        "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
+        "manual_trains_limit": 2
+      },
+      {
+        "name": "turbo-splitter",
+        "entities":
+        [
+          {"positions": [[67.5, 34], [71.5, 34], [72.5, 33], [72.5, 35]], "direction": 12},
+          {"positions": [[{"from": 77, "to": 98, "step": 7}, 34.5]], "direction": 8}
+        ]
+      },
+      {
+        "name": "turbo-transport-belt",
+        "entities":
+        [
+          {
+            "positions": [[{"from": 66.5, "to": 68.5}, 27.5], [{"from": 75.5, "to": 96.5, "step": 7}, 29.5]],
+            "direction": 4
+          },
+          {
+            "positions":
+            [
+              [66.5, {"from": 28.5, "to": 33.5}],
+              [81.5, 35.5],
+              [88.5, 34.5],
+              [88.5, 35.5],
+              [95.5, {"from": 33.5, "to": 35.5}]
+            ]
+          },
+          {
+            "positions":
+            [
+              [69.5, 27.5],
+              [76.5, 29.5],
+              [76.5, 33.5],
+              [77.5, 33.5],
+              [78.5, 29.5],
+              [83.5, 29.5],
+              [83.5, 33.5],
+              [84.5, 33.5],
+              [85.5, 29.5],
+              [90.5, 29.5],
+              [90.5, 33.5],
+              [91.5, 33.5],
+              [92.5, 29.5],
+              [97.5, 29.5],
+              [97.5, 33.5],
+              [98.5, 33.5],
+              [99.5, 29.5]
+            ],
+            "direction": 8
+          },
+          {
+            "positions":
+            [
+              [76.5, 35.5],
+              [78.5, 33.5],
+              [{"from": 79.5, "to": 100.5, "step": 7}, 29.5],
+              [81.5, 34.5],
+              [82.5, 35.5],
+              [83.5, 35.5],
+              [85.5, 33.5],
+              [88.5, 33.5],
+              [89.5, 35.5],
+              [90.5, 35.5],
+              [92.5, 33.5],
+              [95.5, 32.5],
+              [96.5, 35.5],
+              [97.5, 35.5],
+              [99.5, 33.5]
+            ],
+            "direction": 12
+          }
+        ]
+      },
+      {
+        "name": "turbo-underground-belt",
+        "entities":
+        [
+          {
+            "positions":
+            [
+              [68.5, 33.5],
+              [68.5, 34.5],
+              [73.5, {"from": 32.5, "to": 35.5}],
+              [81.5, 32.5],
+              [81.5, 33.5],
+              [88.5, 32.5]
+            ],
+            "direction": 12,
+            "type": "output"
+          },
+          {
+            "positions":
+            [
+              [69.5, 28.5],
+              [69.5, 31.5],
+              [69.5, 38.5],
+              [76.5, 30.5],
+              [78.5, 30.5],
+              [83.5, 30.5],
+              [85.5, 30.5],
+              [90.5, 30.5],
+              [92.5, 30.5],
+              [97.5, 30.5],
+              [99.5, 30.5]
+            ],
+            "direction": 8,
+            "type": "input"
+          },
+          {
+            "positions":
+            [
+              [69.5, 30.5],
+              [69.5, 37.5],
+              [76.5, 32.5],
+              [78.5, 32.5],
+              [83.5, 32.5],
+              [85.5, 32.5],
+              [90.5, 32.5],
+              [92.5, 32.5],
+              [97.5, 32.5],
+              [99.5, 32.5]
+            ],
+            "direction": 8,
+            "type": "output"
+          },
+          {
+            "positions":
+            [
+              [70.5, 33.5],
+              [70.5, 34.5],
+              [75.5, 35.5],
+              [80.5, {"from": 32.5, "to": 34.5}],
+              [87.5, 32.5],
+              [87.5, 33.5],
+              [94.5, 32.5]
+            ],
+            "direction": 12,
+            "type": "input"
+          }
+        ]
+      }
+    ],
+    "wires": [[[70.5, 30.5], 1, [72.5, 29.5], 1], [[79, 35], 5, [93, 35], 5]],
+    "parameters": [{"type": "id", "id": "parameter-1"}],
+    "item": "blueprint",
+    "label": "Fuel input"
+  }
+}

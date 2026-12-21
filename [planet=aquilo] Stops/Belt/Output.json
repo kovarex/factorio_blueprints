@@ -1,0 +1,809 @@
+{
+  "index": 2,
+  "id": 141,
+  "flipped_variant_id": 142,
+  "blueprint":
+  {
+    "snap-to-grid": {"x": 32, "y": 8},
+    "absolute-snapping": true,
+    "icons":
+    [
+      {"signal": {"name": "train-stop"}, "index": 1},
+      {"signal": {"name": "turbo-transport-belt"}, "index": 2},
+      {"signal": {"type": "virtual", "name": "signal-R"}, "index": 3},
+      {"signal": {"type": "virtual", "name": "signal-O"}, "index": 4}
+    ],
+    "entities":
+    [
+      {
+        "name": "bulk-inserter",
+        "quality": "legendary",
+        "positions":
+        [
+          [{"from": 76.5, "to": 79.5}, 18.5],
+          [{"from": 76.5, "to": 79.5}, 20.5],
+          [{"from": 83.5, "to": 86.5}, 18.5],
+          [{"from": 83.5, "to": 86.5}, 20.5],
+          [{"from": 90.5, "to": 93.5}, 18.5],
+          [{"from": 90.5, "to": 93.5}, 20.5],
+          [{"from": 97.5, "to": 100.5}, 18.5],
+          [{"from": 97.5, "to": 100.5}, 20.5]
+        ],
+        "direction": 8
+      },
+      {
+        "name": "cargo-wagon",
+        "quality": "legendary",
+        "entities":
+        [
+          {
+            "position": [28.91796875, 20.47265625],
+            "enable_logistics_while_moving": false,
+            "orientation": 0.78876340389251708984375,
+            "inventory": null
+          },
+          {
+            "positions": [[{"from": 35.84375, "to": 49.84375, "step": 7}, 21], [{"from": 78, "to": 99, "step": 7}, 17]],
+            "enable_logistics_while_moving": false,
+            "orientation": 0.75,
+            "inventory": null
+          }
+        ]
+      },
+      {
+        "name": "curved-rail-a",
+        "entities":
+        [
+          {"position": [19, 10], "direction": 8},
+          {"position": [30, 21], "direction": 14},
+          {"position": [56, 21], "direction": 4},
+          {"position": [66, 17], "direction": 12}
+        ]
+      },
+      {
+        "name": "curved-rail-b",
+        "entities": [{"position": [21, 15], "direction": 8}, {"position": [25, 19], "direction": 14}]
+      },
+      {
+        "name": "elevated-curved-rail-a",
+        "entities": [{"position": [15, 6], "direction": 8}, {"position": [26, 17], "direction": 14}]
+      },
+      {
+        "name": "elevated-curved-rail-b",
+        "entities": [{"position": [17, 11], "direction": 8}, {"position": [21, 15], "direction": 14}]
+      },
+      {
+        "name": "elevated-straight-rail",
+        "entities": [{"positions": [[15, {"from": -3, "to": 3, "step": 2}]]}, {"position": [29, 17], "direction": 4}]
+      },
+      {"name": "half-diagonal-rail", "position": [61, 19], "direction": 4},
+      {
+        "name": "iron-chest",
+        "positions":
+        [
+          [{"from": 76.5, "to": 79.5}, 19.5],
+          [{"from": 83.5, "to": 86.5}, 19.5],
+          [{"from": 90.5, "to": 93.5}, 19.5],
+          [{"from": 97.5, "to": 100.5}, 19.5]
+        ]
+      },
+      {
+        "name": "locomotive",
+        "quality": "legendary",
+        "entities":
+        [
+          {
+            "position": [23.07421875, 17.01171875],
+            "enable_logistics_while_moving": false,
+            "orientation": 0.87444019317626953125,
+            "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+          },
+          {
+            "position": [56.8203125, 20.53515625],
+            "enable_logistics_while_moving": false,
+            "orientation": 0.214725196361541748046875,
+            "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+          },
+          {
+            "position": [71, 17],
+            "enable_logistics_while_moving": false,
+            "orientation": 0.75,
+            "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+          },
+          {
+            "position": [106, 17],
+            "enable_logistics_while_moving": false,
+            "orientation": 0.25,
+            "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+          }
+        ]
+      },
+      {"name": "rail-ramp", "position": [38, 17], "direction": 12},
+      {
+        "name": "rail-signal",
+        "entities":
+        [
+          {"position": [13.5, 1.5], "rail_layer": "elevated"},
+          {"position": [16.5, 11.5], "direction": 15, "rail_layer": "elevated"},
+          {"position": [20.5, 8.5], "direction": 8},
+          {"position": [21.5, 13.5], "direction": 7},
+          {"position": [57.5, 19.5], "direction": 3},
+          {"position": [59.5, 18.5], "direction": 12}
+        ]
+      },
+      {"name": "rail-support", "entities": [{"position": [15, 4]}, {"position": [28, 17], "direction": 4}]},
+      {
+        "name": "small-lamp",
+        "positions":
+        [
+          [75.5, 18.5],
+          [75.5, 19.5],
+          [87.5, 18.5],
+          [87.5, 19.5],
+          [95.5, 18.5],
+          [105.5, 18.5],
+          [105.5, 19.5]
+        ]
+      },
+      {
+        "name": "straight-rail",
+        "entities":
+        [
+          {"positions": [[19, {"from": 1, "to": 7, "step": 2}]]},
+          {
+            "positions": [[{"from": 33, "to": 53, "step": 2}, 21], [{"from": 47, "to": 109, "step": 2}, 17]],
+            "direction": 4
+          }
+        ]
+      },
+      {"name": "substation", "quality": "legendary", "positions": [[74, 19], [89, 19], [107, 19]]},
+      {
+        "name": "train-stop",
+        "position": [109, 19],
+        "direction": 4,
+        "station": "Item Input",
+        "color": {"r": 0, "g": 0.062745101749897003173828125, "b": 0.4235294163227081298828125, "a": 1},
+        "manual_trains_limit": 2
+      },
+      {
+        "name": "turbo-splitter",
+        "entities":
+        [
+          {"positions": [[{"from": 78, "to": 99, "step": 7}, 22.5]]},
+          {
+            "positions": [[102.5, 21], [102.5, 23], [105.5, 22], [108.5, 22], [109.5, 21], [109.5, 23]],
+            "direction": 12
+          }
+        ]
+      },
+      {
+        "name": "turbo-transport-belt",
+        "entities":
+        [
+          {
+            "positions":
+            [
+              [76.5, 21.5],
+              [77.5, 21.5],
+              [{"from": 79.5, "to": 81.5}, 23.5],
+              [83.5, 21.5],
+              [84.5, 21.5],
+              [{"from": 86.5, "to": 88.5}, 23.5],
+              [88.5, 20.5],
+              [90.5, 21.5],
+              [91.5, 21.5],
+              [93.5, 23.5],
+              [94.5, 23.5],
+              [95.5, {"from": 20.5, "to": 22.5}],
+              [{"from": 96.5, "to": 106.5, "step": 5}, 22.5],
+              [97.5, 21.5],
+              [98.5, 21.5],
+              [100.5, 23.5],
+              [101.5, 23.5],
+              [103.5, 20.5],
+              [103.5, 23.5],
+              [104.5, 20.5],
+              [104.5, 23.5],
+              [106.5, 21.5],
+              [107.5, 20.5],
+              [107.5, 23.5],
+              [108.5, 20.5],
+              [108.5, 23.5]
+            ],
+            "direction": 12
+          },
+          {
+            "positions":
+            [
+              [78.5, 21.5],
+              [79.5, 21.5],
+              [85.5, 21.5],
+              [86.5, 21.5],
+              [92.5, 21.5],
+              [93.5, 21.5],
+              [99.5, 21.5],
+              [100.5, 21.5]
+            ],
+            "direction": 4
+          },
+          {"positions": [[{"from": 78.5, "to": 106.5, "step": 7}, 23.5], [104.5, 21.5]]},
+          {
+            "positions":
+            [
+              [81.5, {"from": 20.5, "to": 22.5}],
+              [88.5, 21.5],
+              [88.5, 22.5],
+              [94.5, 22.5],
+              [104.5, 22.5],
+              [106.5, 20.5]
+            ],
+            "direction": 8
+          }
+        ]
+      },
+      {
+        "name": "turbo-underground-belt",
+        "entities":
+        [
+          {
+            "positions":
+            [
+              [{"from": 82.5, "to": 96.5, "step": 7}, 20.5],
+              [{"from": 89.5, "to": 103.5, "step": 7}, 21.5],
+              [97.5, 22.5],
+              [103.5, 22.5]
+            ],
+            "direction": 12,
+            "type": "output"
+          },
+          {
+            "positions":
+            [
+              [{"from": 87.5, "to": 101.5, "step": 7}, 20.5],
+              [94.5, 21.5],
+              [100.5, 22.5],
+              [101.5, 21.5],
+              [107.5, 21.5],
+              [107.5, 22.5]
+            ],
+            "direction": 12,
+            "type": "input"
+          }
+        ]
+      }
+    ],
+    "schedules":
+    [
+      {
+        "locomotives": [[106, 17], [71, 17], [56.8203125, 20.53515625], [23.07421875, 17.01171875]],
+        "schedule":
+        {
+          "records": [{"station": "Item Input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
+          "group": "Item trains",
+          "interrupts":
+          [
+            {
+              "name": "[virtual-signal=signal-item-parameter] deliver",
+              "conditions":
+              [
+                {
+                  "type": "item_count",
+                  "compare_type": "and",
+                  "condition":
+                  {
+                    "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
+                    "constant": 0,
+                    "comparator": ">"
+                  }
+                }
+              ],
+              "targets":
+              [
+                {
+                  "station": "[virtual-signal=signal-item-parameter]",
+                  "wait_conditions":
+                  [
+                    {
+                      "type": "item_count",
+                      "compare_type": "and",
+                      "condition":
+                      {
+                        "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
+                        "constant": 0,
+                        "comparator": "="
+                      }
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "Refuel",
+              "conditions":
+              [
+                {
+                  "type": "fuel_item_count_all",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 60, "comparator": "<"}
+                },
+                {
+                  "type": "fuel_item_count_any",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 2, "comparator": "<"}
+                },
+                {"type": "empty", "compare_type": "and"},
+                {
+                  "type": "fuel_item_count_any",
+                  "compare_type": "or",
+                  "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 2, "comparator": "<"}
+                },
+                {
+                  "type": "item_count",
+                  "compare_type": "and",
+                  "condition": {"first_signal": {"name": "artillery-shell"}, "constant": 0, "comparator": ">"}
+                }
+              ],
+              "targets":
+              [
+                {
+                  "station": "Refuel",
+                  "wait_conditions":
+                  [
+                    {
+                      "type": "fuel_item_count_all",
+                      "compare_type": "and",
+                      "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 3, "comparator": "="}
+                    },
+                    {
+                      "type": "fuel_item_count_all",
+                      "compare_type": "or",
+                      "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 60, "comparator": "="}
+                    }
+                  ]
+                }
+              ],
+              "inside_interrupt": false
+            },
+            {
+              "name": "Depo",
+              "conditions":
+              [
+                {"type": "empty", "compare_type": "and"},
+                {"type": "destination_full_or_no_path", "compare_type": "and"}
+              ],
+              "targets":
+              [
+                {"station": "Depo", "wait_conditions": [{"type": "time", "compare_type": "and", "ticks": 300}]}
+              ],
+              "inside_interrupt": false
+            }
+          ]
+        }
+      }
+    ],
+    "stock_connections":
+    [
+      {"stock": [23.07421875, 17.01171875], "back": [28.91796875, 20.47265625]},
+      {"stock": [28.91796875, 20.47265625], "front": [23.07421875, 17.01171875], "back": [35.84375, 21]},
+      {"stock": [35.84375, 21], "front": [28.91796875, 20.47265625], "back": [42.84375, 21]},
+      {"stock": [42.84375, 21], "front": [35.84375, 21], "back": [49.84375, 21]},
+      {"stock": [49.84375, 21], "front": [42.84375, 21], "back": [56.8203125, 20.53515625]},
+      {"stock": [56.8203125, 20.53515625], "back": [49.84375, 21]},
+      {"stock": [71, 17], "back": [78, 17]},
+      {"stock": [78, 17], "front": [71, 17], "back": [85, 17]},
+      {"stock": [85, 17], "front": [78, 17], "back": [92, 17]},
+      {"stock": [92, 17], "front": [85, 17], "back": [99, 17]},
+      {"stock": [99, 17], "front": [92, 17], "back": [106, 17]},
+      {"stock": [106, 17], "back": [99, 17]}
+    ],
+    "wires": [[[74, 19], 5, [89, 19], 5], [[89, 19], 5, [107, 19], 5]],
+    "item": "blueprint",
+    "label": "Output",
+    "flipped_variant":
+    {
+      "snap-to-grid": {"x": 32, "y": 8},
+      "absolute-snapping": true,
+      "position-relative-to-grid": {"x": 64, "y": 32},
+      "icons":
+      [
+        {"signal": {"name": "train-stop"}, "index": 1},
+        {"signal": {"type": "virtual", "name": "signal-L"}, "index": 2},
+        {"signal": {"name": "turbo-transport-belt"}, "index": 3},
+        {"signal": {"type": "virtual", "name": "signal-1"}, "index": 4}
+      ],
+      "entities":
+      [
+        {
+          "name": "bulk-inserter",
+          "quality": "legendary",
+          "entities":
+          [
+            {
+              "positions":
+              [
+                [{"from": -68.5, "to": -65.5}, 13.5],
+                [{"from": -61.5, "to": -58.5}, 13.5],
+                [{"from": -54.5, "to": -51.5}, 13.5],
+                [{"from": -47.5, "to": -44.5}, 13.5]
+              ]
+            },
+            {
+              "positions":
+              [
+                [{"from": -68.5, "to": -65.5}, 15.5],
+                [{"from": -61.5, "to": -58.5}, 15.5],
+                [{"from": -54.5, "to": -51.5}, 15.5],
+                [{"from": -47.5, "to": -44.5}, 15.5]
+              ],
+              "filters": [{"index": 1, "name": "parameter-0", "quality": "normal", "comparator": "="}],
+              "use_filters": true
+            }
+          ]
+        },
+        {
+          "name": "cargo-wagon",
+          "quality": "legendary",
+          "entities":
+          [
+            {
+              "positions":
+              [
+                [{"from": -66.75, "to": -45.75, "step": 7}, 17],
+                [-13.09765625, 17],
+                [-6.43359375, 17],
+                [0.1640625, 17]
+              ],
+              "enable_logistics_while_moving": false,
+              "orientation": 0.75,
+              "inventory": null
+            },
+            {
+              "position": [7.08203125, 16.47265625],
+              "enable_logistics_while_moving": false,
+              "orientation": 0.71127665042877197265625,
+              "inventory": null
+            }
+          ]
+        },
+        {
+          "name": "curved-rail-a",
+          "entities":
+          [
+            {"position": [-34, 17], "direction": 6},
+            {"position": [-24, 21], "direction": 14},
+            {"position": [2, 21], "direction": 4},
+            {"position": [13, 10], "direction": 10}
+          ]
+        },
+        {
+          "name": "curved-rail-b",
+          "entities": [{"position": [7, 19], "direction": 4}, {"position": [11, 15], "direction": 10}]
+        },
+        {
+          "name": "elevated-curved-rail-a",
+          "entities": [{"position": [6, 17], "direction": 4}, {"position": [17, 6], "direction": 10}]
+        },
+        {
+          "name": "elevated-curved-rail-b",
+          "entities": [{"position": [11, 15], "direction": 4}, {"position": [15, 11], "direction": 10}]
+        },
+        {
+          "name": "elevated-straight-rail",
+          "entities": [{"position": [3, 17], "direction": 4}, {"positions": [[17, {"from": -3, "to": 3, "step": 2}]]}]
+        },
+        {"name": "half-diagonal-rail", "position": [-29, 19], "direction": 6},
+        {
+          "name": "iron-chest",
+          "positions":
+          [
+            [{"from": -68.5, "to": -65.5}, 14.5],
+            [{"from": -61.5, "to": -58.5}, 14.5],
+            [{"from": -54.5, "to": -51.5}, 14.5],
+            [{"from": -47.5, "to": -44.5}, 14.5]
+          ]
+        },
+        {
+          "name": "locomotive",
+          "quality": "legendary",
+          "entities":
+          [
+            {
+              "positions": [[-73.75, 17], [-20.09375, 17]],
+              "enable_logistics_while_moving": false,
+              "orientation": 0.75,
+              "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+            },
+            {
+              "position": [-38.75, 17],
+              "enable_logistics_while_moving": false,
+              "orientation": 0.25,
+              "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 0}]}}]
+            },
+            {
+              "position": [12.92578125, 13.015625],
+              "enable_logistics_while_moving": false,
+              "orientation": 0.12544305622577667236328125,
+              "items": [{"id": {"name": "nuclear-fuel"}, "items": {"in_inventory": [{"inventory": 1, "stack": 1}]}}]
+            }
+          ]
+        },
+        {"name": "rail-ramp", "position": [-6, 17], "direction": 4},
+        {
+          "name": "rail-signal",
+          "entities":
+          [
+            {"position": [-27.5, 18.5], "direction": 12},
+            {"position": [-25.5, 19.5], "direction": 5},
+            {"position": [10.5, 13.5], "direction": 1},
+            {"position": [11.5, 7.5]},
+            {"position": [15.5, 11.5], "direction": 9, "rail_layer": "elevated"},
+            {"position": [18.5, 1.5], "direction": 8, "rail_layer": "elevated"}
+          ]
+        },
+        {"name": "rail-support", "entities": [{"position": [4, 17], "direction": 4}, {"position": [17, 4]}]},
+        {
+          "name": "small-lamp",
+          "positions": [[-63.5, 14.5], [-63.5, 15.5], [-49.5, 14.5], [-49.5, 15.5], [-43.5, 14.5], [-43.5, 15.5]]
+        },
+        {
+          "name": "straight-rail",
+          "entities":
+          [
+            {
+              "positions": [[{"from": -77, "to": -15, "step": 2}, 17], [{"from": -21, "to": -1, "step": 2}, 21]],
+              "direction": 4
+            },
+            {"positions": [[13, {"from": 1, "to": 7, "step": 2}]]}
+          ]
+        },
+        {"name": "substation", "quality": "legendary", "positions": [[-71, 15], [-57, 15], [-42, 15]]},
+        {
+          "name": "train-stop",
+          "position": [-77, 15],
+          "direction": 12,
+          "station": "Item Input",
+          "color": {"r": 0.949999988079071044921875, "g": 0, "b": 0, "a": 1},
+          "manual_trains_limit": 2
+        },
+        {
+          "name": "turbo-splitter",
+          "entities":
+          [
+            {
+              "positions": [[-77.5, 11], [-77.5, 13], [-76.5, 12], [-73.5, 12], [-70.5, 11], [-70.5, 13]],
+              "direction": 4
+            },
+            {"positions": [[{"from": -67, "to": -46, "step": 7}, 11.5]], "direction": 8}
+          ]
+        },
+        {
+          "name": "turbo-transport-belt",
+          "entities":
+          [
+            {
+              "positions":
+              [
+                [-76.5, 10.5],
+                [-76.5, 13.5],
+                [-75.5, 10.5],
+                [-75.5, 13.5],
+                [-74.5, 11.5],
+                [-74.5, 12.5],
+                [-72.5, 10.5],
+                [-72.5, 13.5],
+                [-71.5, 10.5],
+                [-71.5, 13.5],
+                [-69.5, 10.5],
+                [-69.5, 11.5],
+                [-68.5, 10.5],
+                [-66.5, 12.5],
+                [-65.5, 12.5],
+                [{"from": -63.5, "to": -61.5}, 10.5],
+                [-63.5, 12.5],
+                [-63.5, 13.5],
+                [-59.5, 12.5],
+                [-58.5, 12.5],
+                [{"from": -56.5, "to": -54.5}, 10.5],
+                [-56.5, 13.5],
+                [-52.5, 12.5],
+                [-51.5, 12.5],
+                [{"from": -49.5, "to": -47.5}, 10.5],
+                [-45.5, 12.5],
+                [-44.5, 12.5]
+              ],
+              "direction": 4
+            },
+            {"positions": [[{"from": -74.5, "to": -46.5, "step": 7}, 10.5], [-72.5, 12.5]], "direction": 8},
+            {
+              "positions":
+              [
+                [-74.5, 13.5],
+                [-72.5, 11.5],
+                [-63.5, 11.5],
+                [-56.5, 11.5],
+                [-56.5, 12.5],
+                [-49.5, {"from": 11.5, "to": 13.5}]
+              ]
+            },
+            {
+              "positions":
+              [
+                [-68.5, 12.5],
+                [-67.5, 12.5],
+                [-61.5, 12.5],
+                [-60.5, 12.5],
+                [-54.5, 12.5],
+                [-53.5, 12.5],
+                [-47.5, 12.5],
+                [-46.5, 12.5]
+              ],
+              "direction": 12
+            }
+          ]
+        },
+        {
+          "name": "turbo-underground-belt",
+          "entities":
+          [
+            {
+              "positions":
+              [
+                [-75.5, 11.5],
+                [-75.5, 12.5],
+                [-69.5, 12.5],
+                [{"from": -69.5, "to": -55.5, "step": 7}, 13.5],
+                [-68.5, 11.5],
+                [-62.5, 12.5]
+              ],
+              "direction": 4,
+              "type": "input"
+            },
+            {
+              "positions":
+              [
+                [-71.5, 11.5],
+                [-71.5, 12.5],
+                [-64.5, {"from": 11.5, "to": 13.5}],
+                [-57.5, 12.5],
+                [-57.5, 13.5],
+                [-50.5, 13.5]
+              ],
+              "direction": 4,
+              "type": "output"
+            }
+          ]
+        }
+      ],
+      "schedules":
+      [
+        {
+          "locomotives": [[-73.75, 17], [-38.75, 17], [-20.09375, 17], [12.92578125, 13.015625]],
+          "schedule":
+          {
+            "records": [{"station": "Item Input", "wait_conditions": [{"type": "full", "compare_type": "and"}]}],
+            "group": "Item trains",
+            "interrupts":
+            [
+              {
+                "name": "[virtual-signal=signal-item-parameter] deliver",
+                "conditions":
+                [
+                  {
+                    "type": "item_count",
+                    "compare_type": "and",
+                    "condition":
+                    {
+                      "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
+                      "constant": 0,
+                      "comparator": ">"
+                    }
+                  }
+                ],
+                "targets":
+                [
+                  {
+                    "station": "[virtual-signal=signal-item-parameter]",
+                    "wait_conditions":
+                    [
+                      {
+                        "type": "item_count",
+                        "compare_type": "and",
+                        "condition":
+                        {
+                          "first_signal": {"type": "virtual", "name": "signal-item-parameter"},
+                          "constant": 0,
+                          "comparator": "="
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "inside_interrupt": false
+              },
+              {
+                "name": "Refuel",
+                "conditions":
+                [
+                  {
+                    "type": "fuel_item_count_all",
+                    "compare_type": "and",
+                    "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 60, "comparator": "<"}
+                  },
+                  {
+                    "type": "fuel_item_count_any",
+                    "compare_type": "and",
+                    "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 2, "comparator": "<"}
+                  },
+                  {"type": "empty", "compare_type": "and"},
+                  {
+                    "type": "fuel_item_count_any",
+                    "compare_type": "or",
+                    "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 2, "comparator": "<"}
+                  },
+                  {
+                    "type": "item_count",
+                    "compare_type": "and",
+                    "condition": {"first_signal": {"name": "artillery-shell"}, "constant": 0, "comparator": ">"}
+                  }
+                ],
+                "targets":
+                [
+                  {
+                    "station": "Refuel",
+                    "wait_conditions":
+                    [
+                      {
+                        "type": "fuel_item_count_all",
+                        "compare_type": "and",
+                        "condition": {"first_signal": {"name": "nuclear-fuel"}, "constant": 3, "comparator": "="}
+                      },
+                      {
+                        "type": "fuel_item_count_all",
+                        "compare_type": "or",
+                        "condition": {"first_signal": {"name": "rocket-fuel"}, "constant": 60, "comparator": "="}
+                      }
+                    ]
+                  }
+                ],
+                "inside_interrupt": false
+              },
+              {
+                "name": "Depo",
+                "conditions":
+                [
+                  {"type": "empty", "compare_type": "and"},
+                  {"type": "destination_full_or_no_path", "compare_type": "and"}
+                ],
+                "targets":
+                [
+                  {"station": "Depo", "wait_conditions": [{"type": "time", "compare_type": "and", "ticks": 300}]}
+                ],
+                "inside_interrupt": false
+              }
+            ]
+          }
+        }
+      ],
+      "stock_connections":
+      [
+        {"stock": [-73.75, 17], "back": [-66.75, 17]},
+        {"stock": [-66.75, 17], "front": [-73.75, 17], "back": [-59.75, 17]},
+        {"stock": [-59.75, 17], "front": [-66.75, 17], "back": [-52.75, 17]},
+        {"stock": [-52.75, 17], "front": [-59.75, 17], "back": [-45.75, 17]},
+        {"stock": [-45.75, 17], "front": [-52.75, 17], "back": [-38.75, 17]},
+        {"stock": [-38.75, 17], "back": [-45.75, 17]},
+        {"stock": [-20.09375, 17], "back": [-13.09765625, 17]},
+        {"stock": [-13.09765625, 17], "front": [-20.09375, 17], "back": [-6.43359375, 17]},
+        {"stock": [-6.43359375, 17], "front": [-13.09765625, 17], "back": [0.1640625, 17]},
+        {"stock": [0.1640625, 17], "front": [-6.43359375, 17], "back": [7.08203125, 16.47265625]},
+        {"stock": [7.08203125, 16.47265625], "front": [0.1640625, 17], "back": [12.92578125, 13.015625]},
+        {"stock": [12.92578125, 13.015625], "back": [7.08203125, 16.47265625]}
+      ],
+      "wires": [[[-71, 15], 5, [-57, 15], 5], [[-57, 15], 5, [-42, 15], 5]],
+      "parameters": [{"type": "id", "id": "parameter-0"}],
+      "item": "blueprint",
+      "label": "Output"
+    }
+  }
+}
