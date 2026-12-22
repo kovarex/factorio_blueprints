@@ -201,6 +201,7 @@
       [[30, 11], 5, [31, 37], 5]
     ],
     "connectors": [{"position": {"x": 5, "y": 44}, "direction": 12, "flow": "in"}],
+    "forced_goal": true,
     "item": "blueprint",
     "label": "The mine"
   }

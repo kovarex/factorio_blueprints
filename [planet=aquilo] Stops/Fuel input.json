@@ -5,7 +5,7 @@
   {
     "snap-to-grid": {"x": 32, "y": 16},
     "absolute-snapping": true,
-    "position-relative-to-grid": {"x": 8, "y": 0},
+    "position-relative-to-grid": {"x": 96, "y": 0},
     "icons":
     [
       {"signal": {"name": "train-stop"}, "index": 1},
@@ -123,14 +123,16 @@
           [70.5, {"from": 26.5, "to": 29.5}],
           [{"from": 70.5, "to": 73.5}, 31.5],
           [70.5, 32.5],
-          [70.5, 35.5],
-          [{"from": 70.5, "to": 73.5}, 36.5],
+          [70.5, {"from": 35.5, "to": 37.5}],
+          [{"from": 71.5, "to": 73.5}, 36.5],
           [74.5, {"from": 26.5, "to": 36.5}],
           [{"from": 75.5, "to": 96.5, "step": 7}, {"from": 30.5, "to": 34.5}],
+          [75.5, 36.5],
           [76.5, 31.5],
+          [76.5, 36.5],
           [{"from": 77.5, "to": 98.5, "step": 7}, {"from": 26.5, "to": 32.5}],
           [78.5, 31.5],
-          [79.5, {"from": 30.5, "to": 32.5}],
+          [79.5, {"from": 30.5, "to": 33.5}],
           [80.5, {"from": 26.5, "to": 30.5}],
           [81.5, {"from": 26.5, "to": 30.5}],
           [83.5, 31.5],
@@ -180,6 +182,7 @@
           [100.5, 27.5]
         ]
       },
+      {"name": "radar", "quality": "legendary", "position": [78.5, 37.5]},
       {"name": "rail-ramp", "position": [38, 25], "direction": 12},
       {
         "name": "rail-signal",
