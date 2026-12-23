@@ -3114,6 +3114,7 @@
       [[256, 100], 5, [256, 132], 5]
     ],
     "connectors": [{"position": {"x": 69, "y": 23}, "direction": 0, "flow": "out"}],
+    "forced_start": true,
     "item": "blueprint"
   }
 }

@@ -104,6 +104,7 @@
           }
         ]
       },
+      {"name": "substation", "quality": "legendary", "position": [72, 33]},
       {
         "name": "train-stop",
         "position": [109, 27],
